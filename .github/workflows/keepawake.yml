@@ -1,0 +1,68 @@
+name: Keep screener awake
+
+# Keep-awake: GitHub's own timer often skips runs, so this run STAYS AWAKE and updates the
+# screener every 5 minutes by itself (the script only works 9:30 am - 4:30 pm ET on market days).
+# When the numbers change, it starts "Publish page" to put them on the website.
+# After ~5.5 hours it starts its own next run (passes the baton).
+# The hourly timer below is only a backup, to restart the chain if the baton ever drops.
+
+on:
+  schedule:
+    - cron: "3 * * * *"   # backup wake-up, every hour (GitHub can run late or skip some)
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "How long this run stays awake (minutes). Leave as is."
+        default: "330"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: screener-keepawake
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Run checks
+        run: python test_screener.py
+      - name: Update every 5 minutes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AWAKE_MIN: ${{ github.event.inputs.minutes || '330' }}
+        run: |
+          git config user.name "screener-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          end=$(( $(date +%s) + AWAKE_MIN * 60 ))
+          while true; do
+            python -W ignore screener.py || echo "this update had a hiccup"
+            git add docs/data.json
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Update screener data"
+              if git pull --rebase -q && git push -q; then
+                gh workflow run publish.yml --repo "$GITHUB_REPOSITORY" --ref main || echo "publish start skipped"
+                echo "== updated at $(TZ=America/New_York date '+%a %H:%M') New York time"
+              else
+                echo "save skipped this time"
+              fi
+            fi
+            now=$(date +%s)
+            next=$(( (now / 300 + 1) * 300 ))      # the next 5-minute mark
+            if [ "$next" -ge "$end" ]; then break; fi
+            sleep $(( next - now ))
+          done
+      - name: Pass the baton (start the next run)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run keepawake.yml --repo "$GITHUB_REPOSITORY" --ref main

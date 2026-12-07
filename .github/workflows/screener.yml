@@ -1,11 +1,8 @@
 name: Update screener
 
 on:
-  schedule:
-    # Every 5 minutes, 13:00-21:59 UTC on weekdays. The script itself checks
-    # New York time and only works 9:30 am - 4:30 pm ET on market days.
-    - cron: "*/5 13-21 * * 1-5"
-  # Also run right away when the program, stock list or page changes (and by hand from the Actions tab).
+  # The every-5-minutes timer moved to keepawake.yml (GitHub kept skipping timed runs).
+  # Run right away when the program, stock list or page changes (and by hand from the Actions tab).
   push:
     branches: [main]
     paths: ["screener.py", "data/tickers.csv", "docs/index.html", ".github/workflows/screener.yml"]
