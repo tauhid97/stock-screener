@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 16:15 ET",
+ "updated": "2026-12-08 16:20 ET",
  "session": "2026-12-08",
  "data_time": "15:55",
  "checked": 501,
@@ -289,6 +289,18 @@
     "off_high": -0.2
    },
    {
+    "symbol": "BNY",
+    "name": "BNY Mellon",
+    "sector": "Financials",
+    "price": 147.09,
+    "change": 2.44,
+    "gap": 0.35,
+    "relvol": 2.13,
+    "volume": 3803704,
+    "avg_volume": 3379470,
+    "off_high": -11.3
+   },
+   {
     "symbol": "AMP",
     "name": "Ameriprise Financial",
     "sector": "Financials",
@@ -335,18 +347,6 @@
     "volume": 1916095,
     "avg_volume": 941874,
     "off_high": -14.6
-   },
-   {
-    "symbol": "BNY",
-    "name": "BNY Mellon",
-    "sector": "Financials",
-    "price": 147.08,
-    "change": 2.43,
-    "gap": 0.35,
-    "relvol": 2.03,
-    "volume": 3640484,
-    "avg_volume": 3379470,
-    "off_high": -11.3
    },
    {
     "symbol": "NKE",
@@ -541,6 +541,18 @@
     "off_high": -17.8
    },
    {
+    "symbol": "DHR",
+    "name": "Danaher Corporation",
+    "sector": "Health Care",
+    "price": 235.59,
+    "change": 0.98,
+    "gap": -0.37,
+    "relvol": 1.6,
+    "volume": 3184542,
+    "avg_volume": 3861564,
+    "off_high": -1.2
+   },
+   {
     "symbol": "LDOS",
     "name": "Leidos",
     "sector": "Industrials",
@@ -563,18 +575,6 @@
     "volume": 1830471,
     "avg_volume": 1384136,
     "off_high": -40.2
-   },
-   {
-    "symbol": "DHR",
-    "name": "Danaher Corporation",
-    "sector": "Health Care",
-    "price": 235.62,
-    "change": 0.99,
-    "gap": -0.37,
-    "relvol": 1.55,
-    "volume": 3079387,
-    "avg_volume": 3861564,
-    "off_high": -1.2
    },
    {
     "symbol": "REGN",
@@ -625,16 +625,16 @@
     "off_high": -18.0
    },
    {
-    "symbol": "GS",
-    "name": "Goldman Sachs",
-    "sector": "Financials",
-    "price": 805.89,
-    "change": 0.55,
-    "gap": 0.92,
-    "relvol": 1.5,
-    "volume": 2716081,
-    "avg_volume": 2337030,
-    "off_high": -30.2
+    "symbol": "CVNA",
+    "name": "Carvana",
+    "sector": "Consumer Discretionary",
+    "price": 77.5,
+    "change": 4.05,
+    "gap": 0.62,
+    "relvol": 1.51,
+    "volume": 9725896,
+    "avg_volume": 9525264,
+    "off_high": -1.2
    }
   ],
   "down_busy": [
@@ -666,11 +666,11 @@
     "symbol": "C",
     "name": "Citigroup",
     "sector": "Financials",
-    "price": 113.36,
-    "change": -1.63,
+    "price": 113.34,
+    "change": -1.65,
     "gap": 0.71,
-    "relvol": 4.91,
-    "volume": 39223453,
+    "relvol": 4.95,
+    "volume": 39537298,
     "avg_volume": 9910840,
     "off_high": -23.4
    },
@@ -738,11 +738,11 @@
     "symbol": "WFC",
     "name": "Wells Fargo",
     "sector": "Financials",
-    "price": 79.4,
-    "change": -0.56,
+    "price": 79.41,
+    "change": -0.55,
     "gap": 0.24,
-    "relvol": 3.2,
-    "volume": 24535512,
+    "relvol": 3.24,
+    "volume": 24828087,
     "avg_volume": 13654230,
     "off_high": -13.7
    },
@@ -774,11 +774,11 @@
     "symbol": "CNC",
     "name": "Centene Corporation",
     "sector": "Health Care",
-    "price": 61.53,
-    "change": -1.79,
+    "price": 61.52,
+    "change": -1.8,
     "gap": 0.27,
-    "relvol": 2.88,
-    "volume": 9527219,
+    "relvol": 2.95,
+    "volume": 9754881,
     "avg_volume": 5201658,
     "off_high": -21.2
    },
@@ -855,6 +855,18 @@
     "off_high": -26.0
    },
    {
+    "symbol": "CHD",
+    "name": "Church & Dwight",
+    "sector": "Consumer Staples",
+    "price": 112.82,
+    "change": -0.67,
+    "gap": -0.54,
+    "relvol": 2.48,
+    "volume": 3030380,
+    "avg_volume": 2059712,
+    "off_high": -2.3
+   },
+   {
     "symbol": "TFC",
     "name": "Truist Financial",
     "sector": "Financials",
@@ -877,18 +889,6 @@
     "volume": 1960094,
     "avg_volume": 987186,
     "off_high": -18.2
-   },
-   {
-    "symbol": "CHD",
-    "name": "Church & Dwight",
-    "sector": "Consumer Staples",
-    "price": 112.83,
-    "change": -0.66,
-    "gap": -0.54,
-    "relvol": 2.43,
-    "volume": 2973273,
-    "avg_volume": 2059712,
-    "off_high": -2.3
    },
    {
     "symbol": "BALL",
@@ -1083,6 +1083,18 @@
     "off_high": -11.6
    },
    {
+    "symbol": "MAS",
+    "name": "Masco",
+    "sector": "Industrials",
+    "price": 85.25,
+    "change": -0.53,
+    "gap": -0.27,
+    "relvol": 1.89,
+    "volume": 2345853,
+    "avg_volume": 2114376,
+    "off_high": -3.8
+   },
+   {
     "symbol": "MOS",
     "name": "Mosaic Company (The)",
     "sector": "Materials",
@@ -1107,18 +1119,6 @@
     "off_high": -20.5
    },
    {
-    "symbol": "MAS",
-    "name": "Masco",
-    "sector": "Industrials",
-    "price": 85.24,
-    "change": -0.54,
-    "gap": -0.27,
-    "relvol": 1.82,
-    "volume": 2257805,
-    "avg_volume": 2114376,
-    "off_high": -3.8
-   },
-   {
     "symbol": "SYK",
     "name": "Stryker Corporation",
     "sector": "Health Care",
@@ -1131,6 +1131,18 @@
     "off_high": -13.3
    },
    {
+    "symbol": "PFE",
+    "name": "Pfizer",
+    "sector": "Health Care",
+    "price": 28.72,
+    "change": -0.71,
+    "gap": -0.28,
+    "relvol": 1.77,
+    "volume": 34795641,
+    "avg_volume": 32614494,
+    "off_high": -8.7
+   },
+   {
     "symbol": "EMR",
     "name": "Emerson Electric",
     "sector": "Industrials",
@@ -1141,18 +1153,6 @@
     "volume": 3824534,
     "avg_volume": 2891588,
     "off_high": -6.0
-   },
-   {
-    "symbol": "PFE",
-    "name": "Pfizer",
-    "sector": "Health Care",
-    "price": 28.73,
-    "change": -0.66,
-    "gap": -0.28,
-    "relvol": 1.74,
-    "volume": 34352205,
-    "avg_volume": 32614494,
-    "off_high": -8.6
    },
    {
     "symbol": "TPR",
@@ -1244,11 +1244,11 @@
     "symbol": "C",
     "name": "Citigroup",
     "sector": "Financials",
-    "price": 113.36,
-    "change": -1.63,
+    "price": 113.34,
+    "change": -1.65,
     "gap": 0.71,
-    "relvol": 4.91,
-    "volume": 39223453,
+    "relvol": 4.95,
+    "volume": 39537298,
     "avg_volume": 9910840,
     "off_high": -23.4
    },
@@ -1301,6 +1301,18 @@
     "off_high": -46.4
    },
    {
+    "symbol": "CNC",
+    "name": "Centene Corporation",
+    "sector": "Health Care",
+    "price": 61.52,
+    "change": -1.8,
+    "gap": 0.27,
+    "relvol": 2.95,
+    "volume": 9754881,
+    "avg_volume": 5201658,
+    "off_high": -21.2
+   },
+   {
     "symbol": "ORCL",
     "name": "Oracle Corporation",
     "sector": "Information Technology",
@@ -1323,18 +1335,6 @@
     "volume": 8908222,
     "avg_volume": 3518562,
     "off_high": -38.2
-   },
-   {
-    "symbol": "CNC",
-    "name": "Centene Corporation",
-    "sector": "Health Care",
-    "price": 61.53,
-    "change": -1.79,
-    "gap": 0.27,
-    "relvol": 2.88,
-    "volume": 9527219,
-    "avg_volume": 5201658,
-    "off_high": -21.2
    },
    {
     "symbol": "DECK",
