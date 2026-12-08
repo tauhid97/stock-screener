@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08 09:40 ET",
+ "updated": "2026-12-08 09:45 ET",
  "session": "2026-12-08",
- "data_time": "09:40",
+ "data_time": "09:45",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,208 +15,184 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 131.52,
-   "volume": 30854994,
-   "change": 0.5
+   "price": 131.31,
+   "volume": 34438461,
+   "change": 0.34
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 89.82,
-   "volume": 11143700,
-   "change": -1.11
+   "price": 90.45,
+   "volume": 13574277,
+   "change": -0.42
   },
   {
-   "symbol": "GDDY",
-   "name": "GoDaddy",
-   "price": 100.36,
-   "volume": 7835347,
-   "change": -0.11
+   "symbol": "T",
+   "name": "AT&T",
+   "price": 22.14,
+   "volume": 8528983,
+   "change": -3.68
   }
  ],
  "lists": {
   "up_busy": [
    {
+    "symbol": "GDDY",
+    "name": "GoDaddy",
+    "sector": "Information Technology",
+    "price": 101.03,
+    "change": 0.56,
+    "gap": 0.31,
+    "relvol": 93.03,
+    "volume": 8004090,
+    "avg_volume": 1605880,
+    "off_high": -18.1
+   },
+   {
     "symbol": "CI",
     "name": "Cigna",
     "sector": "Health Care",
-    "price": 270.68,
-    "change": 0.39,
+    "price": 269.93,
+    "change": 0.11,
     "gap": -0.3,
-    "relvol": 5.64,
-    "volume": 408989,
+    "relvol": 4.76,
+    "volume": 413157,
     "avg_volume": 1857934,
-    "off_high": -14.9
+    "off_high": -15.1
    },
    {
     "symbol": "CHTR",
     "name": "Charter Communications",
     "sector": "Communication Services",
-    "price": 175.33,
-    "change": 9.56,
+    "price": 175.5,
+    "change": 9.67,
     "gap": 4.61,
-    "relvol": 3.47,
-    "volume": 448720,
+    "relvol": 3.78,
+    "volume": 623839,
     "avg_volume": 3088902,
-    "off_high": -0.2
+    "off_high": -0.6
    },
    {
     "symbol": "CMCSA",
     "name": "Comcast",
     "sector": "Communication Services",
-    "price": 27.02,
-    "change": 7.39,
+    "price": 27.03,
+    "change": 7.43,
     "gap": 4.23,
-    "relvol": 3.27,
-    "volume": 5122760,
+    "relvol": 3.49,
+    "volume": 6626266,
     "avg_volume": 29848090,
     "off_high": -1.2
-   },
-   {
-    "symbol": "BAC",
-    "name": "Bank of America",
-    "sector": "Financials",
-    "price": 46.56,
-    "change": 0.03,
-    "gap": 0.52,
-    "relvol": 2.59,
-    "volume": 7201425,
-    "avg_volume": 38594832,
-    "off_high": -28.6
    },
    {
     "symbol": "KEY",
     "name": "KeyCorp",
     "sector": "Financials",
-    "price": 19.2,
-    "change": 0.81,
+    "price": 19.14,
+    "change": 0.45,
     "gap": 1.02,
-    "relvol": 2.41,
-    "volume": 1101504,
+    "relvol": 2.23,
+    "volume": 1284223,
     "avg_volume": 15858278,
-    "off_high": -20.2
-   },
-   {
-    "symbol": "VRSK",
-    "name": "Verisk Analytics",
-    "sector": "Industrials",
-    "price": 204.34,
-    "change": 0.92,
-    "gap": 0.07,
-    "relvol": 1.6,
-    "volume": 48733,
-    "avg_volume": 1256964,
-    "off_high": -9.6
+    "off_high": -20.5
    },
    {
     "symbol": "META",
     "name": "Meta Platforms",
     "sector": "Communication Services",
-    "price": 663.43,
-    "change": 1.97,
+    "price": 667.75,
+    "change": 2.64,
     "gap": 1.38,
-    "relvol": 1.53,
-    "volume": 2624979,
+    "relvol": 1.66,
+    "volume": 3235259,
     "avg_volume": 19317290,
-    "off_high": -14.9
+    "off_high": -14.4
    }
   ],
   "down_busy": [
    {
-    "symbol": "GDDY",
-    "name": "GoDaddy",
-    "sector": "Information Technology",
-    "price": 100.36,
-    "change": -0.11,
-    "gap": 0.31,
-    "relvol": 116.71,
-    "volume": 7835347,
-    "avg_volume": 1605880,
-    "off_high": -18.6
-   },
-   {
-    "symbol": "CRL",
-    "name": "Charles River Laboratories",
-    "sector": "Health Care",
-    "price": 336.61,
-    "change": -2.15,
-    "gap": -1.16,
-    "relvol": 4.05,
-    "volume": 138471,
-    "avg_volume": 1041948,
-    "off_high": -11.3
-   },
-   {
     "symbol": "T",
     "name": "AT&T",
     "sector": "Communication Services",
-    "price": 22.08,
-    "change": -3.92,
+    "price": 22.14,
+    "change": -3.68,
     "gap": -4.83,
-    "relvol": 3.15,
-    "volume": 6745575,
+    "relvol": 3.35,
+    "volume": 8528983,
     "avg_volume": 47595502,
-    "off_high": -18.0
+    "off_high": -17.8
    },
    {
     "symbol": "JKHY",
     "name": "Jack Henry & Associates",
     "sector": "Financials",
-    "price": 169.9,
-    "change": -2.15,
+    "price": 169.1,
+    "change": -2.61,
     "gap": -0.65,
-    "relvol": 2.64,
-    "volume": 42818,
+    "relvol": 2.78,
+    "volume": 60915,
     "avg_volume": 823492,
-    "off_high": -8.2
+    "off_high": -8.6
+   },
+   {
+    "symbol": "CRL",
+    "name": "Charles River Laboratories",
+    "sector": "Health Care",
+    "price": 336.87,
+    "change": -2.07,
+    "gap": -1.16,
+    "relvol": 2.55,
+    "volume": 156049,
+    "avg_volume": 1041948,
+    "off_high": -11.3
+   },
+   {
+    "symbol": "BAC",
+    "name": "Bank of America",
+    "sector": "Financials",
+    "price": 46.38,
+    "change": -0.34,
+    "gap": 0.52,
+    "relvol": 2.28,
+    "volume": 7604357,
+    "avg_volume": 38594832,
+    "off_high": -28.9
    },
    {
     "symbol": "DASH",
     "name": "DoorDash",
     "sector": "Consumer Discretionary",
-    "price": 173.3,
-    "change": -4.04,
+    "price": 172.88,
+    "change": -4.27,
     "gap": -3.09,
-    "relvol": 2.32,
-    "volume": 726951,
+    "relvol": 2.21,
+    "volume": 831529,
     "avg_volume": 4974968,
-    "off_high": -27.4
+    "off_high": -27.6
    },
    {
     "symbol": "LEN",
     "name": "Lennar",
     "sector": "Consumer Discretionary",
-    "price": 76.87,
-    "change": -2.16,
+    "price": 76.37,
+    "change": -2.8,
     "gap": -1.95,
-    "relvol": 1.87,
-    "volume": 349293,
+    "relvol": 2.18,
+    "volume": 407128,
     "avg_volume": 4362218,
-    "off_high": -20.0
+    "off_high": -20.5
    },
    {
-    "symbol": "DHI",
-    "name": "D. R. Horton",
-    "sector": "Consumer Discretionary",
-    "price": 146.42,
-    "change": -1.73,
-    "gap": -1.52,
-    "relvol": 1.56,
-    "volume": 145008,
-    "avg_volume": 3017168,
-    "off_high": -14.3
-   },
-   {
-    "symbol": "LULU",
-    "name": "Lululemon Athletica",
-    "sector": "Consumer Discretionary",
-    "price": 96.61,
-    "change": -0.28,
-    "gap": -0.45,
-    "relvol": 1.55,
-    "volume": 257094,
-    "avg_volume": 3465672,
-    "off_high": -25.0
+    "symbol": "FITB",
+    "name": "Fifth Third Bancorp",
+    "sector": "Financials",
+    "price": 49.24,
+    "change": -0.38,
+    "gap": 0.75,
+    "relvol": 2.02,
+    "volume": 543928,
+    "avg_volume": 6789720,
+    "off_high": -17.2
    }
   ],
   "beaten_down": [
@@ -224,61 +200,49 @@
     "symbol": "BAC",
     "name": "Bank of America",
     "sector": "Financials",
-    "price": 46.56,
-    "change": 0.03,
+    "price": 46.38,
+    "change": -0.34,
     "gap": 0.52,
-    "relvol": 2.59,
-    "volume": 7201425,
+    "relvol": 2.28,
+    "volume": 7604357,
     "avg_volume": 38594832,
-    "off_high": -28.6
+    "off_high": -28.9
    },
    {
     "symbol": "KEY",
     "name": "KeyCorp",
     "sector": "Financials",
-    "price": 19.2,
-    "change": 0.81,
+    "price": 19.14,
+    "change": 0.45,
     "gap": 1.02,
-    "relvol": 2.41,
-    "volume": 1101504,
+    "relvol": 2.23,
+    "volume": 1284223,
     "avg_volume": 15858278,
-    "off_high": -20.2
+    "off_high": -20.5
    },
    {
     "symbol": "DASH",
     "name": "DoorDash",
     "sector": "Consumer Discretionary",
-    "price": 173.3,
-    "change": -4.04,
+    "price": 172.88,
+    "change": -4.27,
     "gap": -3.09,
-    "relvol": 2.32,
-    "volume": 726951,
+    "relvol": 2.21,
+    "volume": 831529,
     "avg_volume": 4974968,
-    "off_high": -27.4
+    "off_high": -27.6
    },
    {
     "symbol": "LEN",
     "name": "Lennar",
     "sector": "Consumer Discretionary",
-    "price": 76.87,
-    "change": -2.16,
+    "price": 76.37,
+    "change": -2.8,
     "gap": -1.95,
-    "relvol": 1.87,
-    "volume": 349293,
+    "relvol": 2.18,
+    "volume": 407128,
     "avg_volume": 4362218,
-    "off_high": -20.0
-   },
-   {
-    "symbol": "LULU",
-    "name": "Lululemon Athletica",
-    "sector": "Consumer Discretionary",
-    "price": 96.61,
-    "change": -0.28,
-    "gap": -0.45,
-    "relvol": 1.55,
-    "volume": 257094,
-    "avg_volume": 3465672,
-    "off_high": -25.0
+    "off_high": -20.5
    }
   ],
   "big_gap": [
@@ -286,35 +250,35 @@
     "symbol": "T",
     "name": "AT&T",
     "sector": "Communication Services",
-    "price": 22.08,
-    "change": -3.92,
+    "price": 22.14,
+    "change": -3.68,
     "gap": -4.83,
-    "relvol": 3.15,
-    "volume": 6745575,
+    "relvol": 3.35,
+    "volume": 8528983,
     "avg_volume": 47595502,
-    "off_high": -18.0
+    "off_high": -17.8
    },
    {
     "symbol": "CHTR",
     "name": "Charter Communications",
     "sector": "Communication Services",
-    "price": 175.33,
-    "change": 9.56,
+    "price": 175.5,
+    "change": 9.67,
     "gap": 4.61,
-    "relvol": 3.47,
-    "volume": 448720,
+    "relvol": 3.78,
+    "volume": 623839,
     "avg_volume": 3088902,
-    "off_high": -0.2
+    "off_high": -0.6
    },
    {
     "symbol": "CMCSA",
     "name": "Comcast",
     "sector": "Communication Services",
-    "price": 27.02,
-    "change": 7.39,
+    "price": 27.03,
+    "change": 7.43,
     "gap": 4.23,
-    "relvol": 3.27,
-    "volume": 5122760,
+    "relvol": 3.49,
+    "volume": 6626266,
     "avg_volume": 29848090,
     "off_high": -1.2
    },
@@ -322,13 +286,13 @@
     "symbol": "DASH",
     "name": "DoorDash",
     "sector": "Consumer Discretionary",
-    "price": 173.3,
-    "change": -4.04,
+    "price": 172.88,
+    "change": -4.27,
     "gap": -3.09,
-    "relvol": 2.32,
-    "volume": 726951,
+    "relvol": 2.21,
+    "volume": 831529,
     "avg_volume": 4974968,
-    "off_high": -27.4
+    "off_high": -27.6
    }
   ]
  }
