@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15 09:30 ET",
+ "updated": "2026-12-15 09:35 ET",
  "session": "2026-12-15",
- "data_time": "09:30",
- "checked": 468,
+ "data_time": "09:35",
+ "checked": 501,
  "missing": 2,
  "settings": {
   "busy_relvol": 1.5,
@@ -13,79 +13,310 @@
  },
  "most_traded": [
   {
-   "symbol": "MMM",
-   "name": "3M",
-   "price": 181.74,
-   "volume": 0,
-   "change": 0.13
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "price": 122.53,
+   "volume": 20058562,
+   "change": -0.88
   },
   {
-   "symbol": "ABBV",
-   "name": "AbbVie",
-   "price": 287.92,
-   "volume": 0,
-   "change": 0.47
+   "symbol": "ORCL",
+   "name": "Oracle Corporation",
+   "price": 108.84,
+   "volume": 17048109,
+   "change": 10.39
   },
   {
-   "symbol": "ADBE",
-   "name": "Adobe Inc.",
-   "price": 203.23,
-   "volume": 0,
-   "change": -0.83
+   "symbol": "SNDK",
+   "name": "Sandisk",
+   "price": 87.17,
+   "volume": 10549074,
+   "change": 1.13
   }
  ],
  "lists": {
-  "up_busy": [],
-  "down_busy": [],
-  "beaten_down": [],
+  "up_busy": [
+   {
+    "symbol": "AWK",
+    "name": "American Water Works",
+    "sector": "Utilities",
+    "price": 158.32,
+    "change": 0.07,
+    "gap": -0.13,
+    "relvol": 4.57,
+    "volume": 207392,
+    "avg_volume": 2037316,
+    "off_high": -1.4
+   },
+   {
+    "symbol": "ORCL",
+    "name": "Oracle Corporation",
+    "sector": "Information Technology",
+    "price": 108.84,
+    "change": 10.39,
+    "gap": 4.39,
+    "relvol": 4.45,
+    "volume": 17048109,
+    "avg_volume": 35689546,
+    "off_high": -42.8
+   },
+   {
+    "symbol": "BKNG",
+    "name": "Booking Holdings",
+    "sector": "Consumer Discretionary",
+    "price": 152.18,
+    "change": 0.51,
+    "gap": 2.51,
+    "relvol": 3.36,
+    "volume": 669395,
+    "avg_volume": 6965148,
+    "off_high": -30.0
+   },
+   {
+    "symbol": "KMB",
+    "name": "Kimberly-Clark",
+    "sector": "Consumer Staples",
+    "price": 105.23,
+    "change": 0.73,
+    "gap": -0.06,
+    "relvol": 2.61,
+    "volume": 437455,
+    "avg_volume": 6261738,
+    "off_high": -9.9
+   },
+   {
+    "symbol": "MLM",
+    "name": "Martin Marietta Materials",
+    "sector": "Materials",
+    "price": 561.11,
+    "change": 0.2,
+    "gap": -0.04,
+    "relvol": 2.09,
+    "volume": 24203,
+    "avg_volume": 865820,
+    "off_high": -12.6
+   }
+  ],
+  "down_busy": [
+   {
+    "symbol": "CB",
+    "name": "Chubb Limited",
+    "sector": "Financials",
+    "price": 353.67,
+    "change": -0.35,
+    "gap": -0.27,
+    "relvol": 4.94,
+    "volume": 254793,
+    "avg_volume": 1641388,
+    "off_high": -8.0
+   },
+   {
+    "symbol": "VRSK",
+    "name": "Verisk Analytics",
+    "sector": "Industrials",
+    "price": 210.99,
+    "change": -0.4,
+    "gap": 0.14,
+    "relvol": 3.24,
+    "volume": 178703,
+    "avg_volume": 1433138,
+    "off_high": -6.7
+   },
+   {
+    "symbol": "VZ",
+    "name": "Verizon",
+    "sector": "Communication Services",
+    "price": 48.42,
+    "change": -0.25,
+    "gap": -1.22,
+    "relvol": 3.24,
+    "volume": 3073347,
+    "avg_volume": 24778476,
+    "off_high": -6.3
+   },
+   {
+    "symbol": "JKHY",
+    "name": "Jack Henry & Associates",
+    "sector": "Financials",
+    "price": 149.75,
+    "change": -2.28,
+    "gap": -1.07,
+    "relvol": 3.16,
+    "volume": 51373,
+    "avg_volume": 889630,
+    "off_high": -19.1
+   },
+   {
+    "symbol": "PFE",
+    "name": "Pfizer",
+    "sector": "Health Care",
+    "price": 26.95,
+    "change": -3.61,
+    "gap": -2.36,
+    "relvol": 2.92,
+    "volume": 6658702,
+    "avg_volume": 32534188,
+    "off_high": -14.3
+   },
+   {
+    "symbol": "PSX",
+    "name": "Phillips 66",
+    "sector": "Energy",
+    "price": 233.74,
+    "change": -0.25,
+    "gap": -1.85,
+    "relvol": 2.81,
+    "volume": 197406,
+    "avg_volume": 3151876,
+    "off_high": -21.9
+   },
+   {
+    "symbol": "CI",
+    "name": "Cigna",
+    "sector": "Health Care",
+    "price": 255.35,
+    "change": -0.03,
+    "gap": 0.04,
+    "relvol": 2.5,
+    "volume": 233040,
+    "avg_volume": 1856116,
+    "off_high": -19.7
+   },
+   {
+    "symbol": "GM",
+    "name": "General Motors",
+    "sector": "Consumer Discretionary",
+    "price": 81.64,
+    "change": -1.87,
+    "gap": 0.0,
+    "relvol": 1.96,
+    "volume": 396766,
+    "avg_volume": 7144544,
+    "off_high": -12.9
+   },
+   {
+    "symbol": "JPM",
+    "name": "JPMorgan Chase",
+    "sector": "Financials",
+    "price": 292.99,
+    "change": -0.37,
+    "gap": -0.61,
+    "relvol": 1.88,
+    "volume": 511430,
+    "avg_volume": 7266556,
+    "off_high": -20.1
+   },
+   {
+    "symbol": "CME",
+    "name": "CME Group",
+    "sector": "Financials",
+    "price": 313.23,
+    "change": -0.56,
+    "gap": -0.09,
+    "relvol": 1.73,
+    "volume": 128059,
+    "avg_volume": 2007562,
+    "off_high": -3.5
+   },
+   {
+    "symbol": "SLB",
+    "name": "Schlumberger",
+    "sector": "Energy",
+    "price": 42.65,
+    "change": -0.07,
+    "gap": -1.59,
+    "relvol": 1.65,
+    "volume": 556727,
+    "avg_volume": 11044476,
+    "off_high": -29.5
+   }
+  ],
+  "beaten_down": [
+   {
+    "symbol": "ORCL",
+    "name": "Oracle Corporation",
+    "sector": "Information Technology",
+    "price": 108.84,
+    "change": 10.39,
+    "gap": 4.39,
+    "relvol": 4.45,
+    "volume": 17048109,
+    "avg_volume": 35689546,
+    "off_high": -42.8
+   },
+   {
+    "symbol": "BKNG",
+    "name": "Booking Holdings",
+    "sector": "Consumer Discretionary",
+    "price": 152.18,
+    "change": 0.51,
+    "gap": 2.51,
+    "relvol": 3.36,
+    "volume": 669395,
+    "avg_volume": 6965148,
+    "off_high": -30.0
+   },
+   {
+    "symbol": "PSX",
+    "name": "Phillips 66",
+    "sector": "Energy",
+    "price": 233.74,
+    "change": -0.25,
+    "gap": -1.85,
+    "relvol": 2.81,
+    "volume": 197406,
+    "avg_volume": 3151876,
+    "off_high": -21.9
+   },
+   {
+    "symbol": "JPM",
+    "name": "JPMorgan Chase",
+    "sector": "Financials",
+    "price": 292.99,
+    "change": -0.37,
+    "gap": -0.61,
+    "relvol": 1.88,
+    "volume": 511430,
+    "avg_volume": 7266556,
+    "off_high": -20.1
+   },
+   {
+    "symbol": "SLB",
+    "name": "Schlumberger",
+    "sector": "Energy",
+    "price": 42.65,
+    "change": -0.07,
+    "gap": -1.59,
+    "relvol": 1.65,
+    "volume": 556727,
+    "avg_volume": 11044476,
+    "off_high": -29.5
+   }
+  ],
   "big_gap": [
    {
     "symbol": "ORCL",
     "name": "Oracle Corporation",
     "sector": "Information Technology",
-    "price": 105.35,
-    "change": 6.84,
-    "gap": 6.84,
-    "relvol": 0.0,
-    "volume": 0,
+    "price": 108.84,
+    "change": 10.39,
+    "gap": 4.39,
+    "relvol": 4.45,
+    "volume": 17048109,
     "avg_volume": 35689546,
-    "off_high": -44.6
+    "off_high": -42.8
    },
    {
     "symbol": "TSLA",
     "name": "Tesla, Inc.",
     "sector": "Consumer Discretionary",
-    "price": 376.88,
-    "change": 3.95,
-    "gap": 3.95,
-    "relvol": 0.0,
-    "volume": 0,
+    "price": 373.08,
+    "change": 2.9,
+    "gap": 3.63,
+    "relvol": 0.98,
+    "volume": 4109592,
     "avg_volume": 36509270,
-    "off_high": -12.9
-   },
-   {
-    "symbol": "LITE",
-    "name": "Lumentum",
-    "sector": "Information Technology",
-    "price": 595.51,
-    "change": 3.56,
-    "gap": 3.56,
-    "relvol": 0.0,
-    "volume": 0,
-    "avg_volume": 5291428,
-    "off_high": -47.9
-   },
-   {
-    "symbol": "MRVL",
-    "name": "Marvell Technology",
-    "sector": "Information Technology",
-    "price": 152.2,
-    "change": 3.18,
-    "gap": 3.18,
-    "relvol": 0.0,
-    "volume": 0,
-    "avg_volume": 28442092,
-    "off_high": -53.9
+    "off_high": -13.8
    }
   ]
  }
