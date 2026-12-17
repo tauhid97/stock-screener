@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 16:15 ET",
+ "updated": "2026-12-17 16:20 ET",
  "session": "2026-12-17",
  "data_time": "15:55",
  "checked": 501,
@@ -76,23 +76,23 @@
     "symbol": "JBL",
     "name": "Jabil",
     "sector": "Information Technology",
-    "price": 308.0,
-    "change": 7.16,
+    "price": 308.27,
+    "change": 7.25,
     "gap": 1.25,
-    "relvol": 4.1,
-    "volume": 5025547,
+    "relvol": 4.18,
+    "volume": 5115419,
     "avg_volume": 1294048,
-    "off_high": -20.4
+    "off_high": -20.3
    },
    {
     "symbol": "AMCR",
     "name": "Amcor",
     "sector": "Materials",
-    "price": 40.48,
-    "change": 0.97,
+    "price": 40.47,
+    "change": 0.96,
     "gap": -0.47,
-    "relvol": 3.98,
-    "volume": 10822513,
+    "relvol": 4.03,
+    "volume": 10950576,
     "avg_volume": 3568026,
     "off_high": -18.6
    },
@@ -112,11 +112,11 @@
     "symbol": "MCO",
     "name": "Moody's Corporation",
     "sector": "Financials",
-    "price": 465.82,
-    "change": 0.39,
+    "price": 466.02,
+    "change": 0.43,
     "gap": 0.17,
-    "relvol": 3.8,
-    "volume": 2104725,
+    "relvol": 3.87,
+    "volume": 2140649,
     "avg_volume": 850706,
     "off_high": -12.6
    },
@@ -124,23 +124,23 @@
     "symbol": "BRK-B",
     "name": "Berkshire Hathaway",
     "sector": "Financials",
-    "price": 566.62,
-    "change": 1.51,
+    "price": 567.12,
+    "change": 1.6,
     "gap": -0.35,
-    "relvol": 3.63,
-    "volume": 10597924,
+    "relvol": 3.72,
+    "volume": 10857876,
     "avg_volume": 4800916,
-    "off_high": -5.1
+    "off_high": -5.0
    },
    {
     "symbol": "CARR",
     "name": "Carrier Global",
     "sector": "Industrials",
     "price": 49.15,
-    "change": 0.12,
+    "change": 0.13,
     "gap": -0.29,
-    "relvol": 3.33,
-    "volume": 19062199,
+    "relvol": 3.38,
+    "volume": 19351927,
     "avg_volume": 6790742,
     "off_high": -36.0
    },
@@ -148,25 +148,49 @@
     "symbol": "CCI",
     "name": "Crown Castle",
     "sector": "Real Estate",
-    "price": 88.11,
-    "change": 0.38,
+    "price": 88.14,
+    "change": 0.41,
     "gap": -0.76,
-    "relvol": 3.2,
-    "volume": 5895469,
+    "relvol": 3.33,
+    "volume": 6133409,
     "avg_volume": 4502630,
-    "off_high": -5.8
+    "off_high": -5.7
    },
    {
     "symbol": "CCL",
     "name": "Carnival Corporation",
     "sector": "Consumer Discretionary",
-    "price": 29.33,
-    "change": 2.28,
+    "price": 29.34,
+    "change": 2.3,
     "gap": 0.17,
-    "relvol": 3.13,
-    "volume": 41813793,
+    "relvol": 3.22,
+    "volume": 43062147,
     "avg_volume": 17399550,
     "off_high": -7.1
+   },
+   {
+    "symbol": "CPT",
+    "name": "Camden Property Trust",
+    "sector": "Real Estate",
+    "price": 97.52,
+    "change": 0.76,
+    "gap": -0.87,
+    "relvol": 3.08,
+    "volume": 3369646,
+    "avg_volume": 1038410,
+    "off_high": -18.6
+   },
+   {
+    "symbol": "AOS",
+    "name": "A. O. Smith",
+    "sector": "Industrials",
+    "price": 60.5,
+    "change": 1.32,
+    "gap": -1.19,
+    "relvol": 3.04,
+    "volume": 3017681,
+    "avg_volume": 1548370,
+    "off_high": -11.4
    },
    {
     "symbol": "WMT",
@@ -193,28 +217,16 @@
     "off_high": -22.8
    },
    {
-    "symbol": "CPT",
-    "name": "Camden Property Trust",
-    "sector": "Real Estate",
-    "price": 97.54,
-    "change": 0.79,
-    "gap": -0.87,
-    "relvol": 2.99,
-    "volume": 3271689,
-    "avg_volume": 1038410,
-    "off_high": -18.6
-   },
-   {
-    "symbol": "AOS",
-    "name": "A. O. Smith",
-    "sector": "Industrials",
-    "price": 60.52,
-    "change": 1.36,
-    "gap": -1.19,
-    "relvol": 2.96,
-    "volume": 2943354,
-    "avg_volume": 1548370,
-    "off_high": -11.3
+    "symbol": "MRK",
+    "name": "Merck & Co.",
+    "sector": "Health Care",
+    "price": 137.94,
+    "change": 2.73,
+    "gap": 2.72,
+    "relvol": 2.85,
+    "volume": 16588955,
+    "avg_volume": 10513614,
+    "off_high": -12.1
    },
    {
     "symbol": "SKYD",
@@ -244,25 +256,13 @@
     "symbol": "AMP",
     "name": "Ameriprise Financial",
     "sector": "Financials",
-    "price": 464.43,
-    "change": 2.0,
+    "price": 464.63,
+    "change": 2.04,
     "gap": 0.8,
-    "relvol": 2.78,
-    "volume": 1028309,
+    "relvol": 2.8,
+    "volume": 1037447,
     "avg_volume": 548038,
     "off_high": -18.9
-   },
-   {
-    "symbol": "MRK",
-    "name": "Merck & Co.",
-    "sector": "Health Care",
-    "price": 137.89,
-    "change": 2.7,
-    "gap": 2.72,
-    "relvol": 2.78,
-    "volume": 16189964,
-    "avg_volume": 10513614,
-    "off_high": -12.1
    },
    {
     "symbol": "PFE",
@@ -301,6 +301,42 @@
     "off_high": -24.4
    },
    {
+    "symbol": "APH",
+    "name": "Amphenol",
+    "sector": "Information Technology",
+    "price": 77.46,
+    "change": 5.23,
+    "gap": 2.98,
+    "relvol": 2.6,
+    "volume": 26983009,
+    "avg_volume": 14685814,
+    "off_high": -13.9
+   },
+   {
+    "symbol": "ELV",
+    "name": "Elevance Health",
+    "sector": "Health Care",
+    "price": 366.98,
+    "change": 2.63,
+    "gap": -0.24,
+    "relvol": 2.58,
+    "volume": 2766336,
+    "avg_volume": 1547836,
+    "off_high": -18.6
+   },
+   {
+    "symbol": "APD",
+    "name": "Air Products",
+    "sector": "Materials",
+    "price": 288.93,
+    "change": 2.5,
+    "gap": 0.09,
+    "relvol": 2.57,
+    "volume": 1597595,
+    "avg_volume": 998016,
+    "off_high": -11.2
+   },
+   {
     "symbol": "META",
     "name": "Meta Platforms",
     "sector": "Communication Services",
@@ -325,18 +361,6 @@
     "off_high": -21.4
    },
    {
-    "symbol": "ELV",
-    "name": "Elevance Health",
-    "sector": "Health Care",
-    "price": 366.95,
-    "change": 2.62,
-    "gap": -0.24,
-    "relvol": 2.53,
-    "volume": 2719241,
-    "avg_volume": 1547836,
-    "off_high": -18.6
-   },
-   {
     "symbol": "UNP",
     "name": "Union Pacific Corporation",
     "sector": "Industrials",
@@ -347,18 +371,6 @@
     "volume": 4847718,
     "avg_volume": 2801446,
     "off_high": -11.8
-   },
-   {
-    "symbol": "APD",
-    "name": "Air Products",
-    "sector": "Materials",
-    "price": 288.83,
-    "change": 2.46,
-    "gap": 0.09,
-    "relvol": 2.5,
-    "volume": 1549541,
-    "avg_volume": 998016,
-    "off_high": -11.2
    },
    {
     "symbol": "GIS",
@@ -383,18 +395,6 @@
     "volume": 69297798,
     "avg_volume": 36295066,
     "off_high": -27.2
-   },
-   {
-    "symbol": "APH",
-    "name": "Amphenol",
-    "sector": "Information Technology",
-    "price": 77.4,
-    "change": 5.15,
-    "gap": 2.98,
-    "relvol": 2.47,
-    "volume": 25681191,
-    "avg_volume": 14685814,
-    "off_high": -13.9
    },
    {
     "symbol": "XYL",
@@ -445,6 +445,18 @@
     "off_high": -41.5
    },
    {
+    "symbol": "ES",
+    "name": "Eversource Energy",
+    "sector": "Utilities",
+    "price": 69.06,
+    "change": 0.82,
+    "gap": -0.31,
+    "relvol": 2.37,
+    "volume": 4430123,
+    "avg_volume": 3051874,
+    "off_high": -9.8
+   },
+   {
     "symbol": "KKR",
     "name": "KKR & Co.",
     "sector": "Financials",
@@ -481,16 +493,16 @@
     "off_high": -11.4
    },
    {
-    "symbol": "ES",
-    "name": "Eversource Energy",
-    "sector": "Utilities",
-    "price": 69.04,
-    "change": 0.79,
-    "gap": -0.31,
-    "relvol": 2.33,
-    "volume": 4350645,
-    "avg_volume": 3051874,
-    "off_high": -9.8
+    "symbol": "BE",
+    "name": "Bloom Energy",
+    "sector": "Industrials",
+    "price": 212.27,
+    "change": 10.55,
+    "gap": 5.88,
+    "relvol": 2.3,
+    "volume": 24548420,
+    "avg_volume": 16576294,
+    "off_high": -39.6
    },
    {
     "symbol": "ECHO",
@@ -505,18 +517,6 @@
     "off_high": -8.1
    },
    {
-    "symbol": "BE",
-    "name": "Bloom Energy",
-    "sector": "Industrials",
-    "price": 212.27,
-    "change": 10.55,
-    "gap": 5.88,
-    "relvol": 2.28,
-    "volume": 24270139,
-    "avg_volume": 16576294,
-    "off_high": -39.6
-   },
-   {
     "symbol": "AVGO",
     "name": "Broadcom",
     "sector": "Information Technology",
@@ -527,6 +527,18 @@
     "volume": 55345093,
     "avg_volume": 28723936,
     "off_high": -10.1
+   },
+   {
+    "symbol": "CNC",
+    "name": "Centene Corporation",
+    "sector": "Health Care",
+    "price": 62.23,
+    "change": 4.66,
+    "gap": -0.15,
+    "relvol": 2.27,
+    "volume": 8762492,
+    "avg_volume": 5343296,
+    "off_high": -20.3
    },
    {
     "symbol": "VRT",
@@ -541,16 +553,28 @@
     "off_high": -46.9
    },
    {
-    "symbol": "CNC",
-    "name": "Centene Corporation",
+    "symbol": "CIEN",
+    "name": "Ciena",
+    "sector": "Information Technology",
+    "price": 297.94,
+    "change": 6.63,
+    "gap": 4.25,
+    "relvol": 2.21,
+    "volume": 7082128,
+    "avg_volume": 3318402,
+    "off_high": -39.8
+   },
+   {
+    "symbol": "IQV",
+    "name": "IQVIA",
     "sector": "Health Care",
-    "price": 62.23,
-    "change": 4.66,
-    "gap": -0.15,
-    "relvol": 2.22,
-    "volume": 8540400,
-    "avg_volume": 5343296,
-    "off_high": -20.3
+    "price": 268.97,
+    "change": 0.53,
+    "gap": 0.89,
+    "relvol": 2.21,
+    "volume": 2020257,
+    "avg_volume": 1392714,
+    "off_high": -5.5
    },
    {
     "symbol": "TRMB",
@@ -577,6 +601,18 @@
     "off_high": -10.2
    },
    {
+    "symbol": "CL",
+    "name": "Colgate-Palmolive",
+    "sector": "Consumer Staples",
+    "price": 94.26,
+    "change": 0.01,
+    "gap": -0.63,
+    "relvol": 2.17,
+    "volume": 7377040,
+    "avg_volume": 5239160,
+    "off_high": -7.4
+   },
+   {
     "symbol": "NTAP",
     "name": "NetApp",
     "sector": "Information Technology",
@@ -589,52 +625,16 @@
     "off_high": -20.8
    },
    {
-    "symbol": "WEC",
-    "name": "WEC Energy Group",
-    "sector": "Utilities",
-    "price": 114.18,
-    "change": 1.06,
-    "gap": -0.17,
-    "relvol": 2.16,
-    "volume": 3445152,
-    "avg_volume": 2814726,
-    "off_high": -6.0
-   },
-   {
-    "symbol": "CIEN",
-    "name": "Ciena",
-    "sector": "Information Technology",
-    "price": 297.98,
-    "change": 6.64,
-    "gap": 4.25,
-    "relvol": 2.15,
-    "volume": 6901659,
-    "avg_volume": 3318402,
-    "off_high": -39.7
-   },
-   {
-    "symbol": "IQV",
-    "name": "IQVIA",
-    "sector": "Health Care",
-    "price": 268.89,
-    "change": 0.5,
-    "gap": 0.89,
-    "relvol": 2.15,
-    "volume": 1972491,
-    "avg_volume": 1392714,
-    "off_high": -5.5
-   },
-   {
-    "symbol": "HOOD",
-    "name": "Robinhood Markets",
+    "symbol": "CPAY",
+    "name": "Corpay",
     "sector": "Financials",
-    "price": 72.49,
-    "change": 12.21,
-    "gap": 4.45,
-    "relvol": 2.14,
-    "volume": 38149160,
-    "avg_volume": 19516790,
-    "off_high": -42.8
+    "price": 462.64,
+    "change": 2.8,
+    "gap": -0.01,
+    "relvol": 2.16,
+    "volume": 1024147,
+    "avg_volume": 529680,
+    "off_high": -3.5
    }
   ],
   "down_busy": [
@@ -666,13 +666,25 @@
     "symbol": "FDS",
     "name": "FactSet",
     "sector": "Financials",
-    "price": 295.31,
-    "change": -2.38,
+    "price": 295.35,
+    "change": -2.37,
     "gap": 8.27,
-    "relvol": 3.09,
-    "volume": 1204107,
+    "relvol": 3.19,
+    "volume": 1245482,
     "avg_volume": 607346,
     "off_high": -15.1
+   },
+   {
+    "symbol": "STZ",
+    "name": "Constellation Brands",
+    "sector": "Consumer Staples",
+    "price": 135.78,
+    "change": -1.55,
+    "gap": -1.4,
+    "relvol": 2.89,
+    "volume": 4198167,
+    "avg_volume": 2203790,
+    "off_high": -9.2
    },
    {
     "symbol": "MLM",
@@ -685,18 +697,6 @@
     "volume": 2457591,
     "avg_volume": 887440,
     "off_high": -16.3
-   },
-   {
-    "symbol": "STZ",
-    "name": "Constellation Brands",
-    "sector": "Consumer Staples",
-    "price": 135.76,
-    "change": -1.57,
-    "gap": -1.4,
-    "relvol": 2.82,
-    "volume": 4094032,
-    "avg_volume": 2203790,
-    "off_high": -9.2
    },
    {
     "symbol": "STLD",
@@ -741,10 +741,34 @@
     "price": 71.37,
     "change": -0.34,
     "gap": -1.82,
-    "relvol": 2.31,
-    "volume": 3480433,
+    "relvol": 2.4,
+    "volume": 3620946,
     "avg_volume": 2478976,
     "off_high": -9.5
+   },
+   {
+    "symbol": "DHI",
+    "name": "D. R. Horton",
+    "sector": "Consumer Discretionary",
+    "price": 132.38,
+    "change": -0.26,
+    "gap": -2.61,
+    "relvol": 2.33,
+    "volume": 3839903,
+    "avg_volume": 2867886,
+    "off_high": -22.5
+   },
+   {
+    "symbol": "ACN",
+    "name": "Accenture",
+    "sector": "Information Technology",
+    "price": 214.26,
+    "change": -3.01,
+    "gap": 2.76,
+    "relvol": 2.3,
+    "volume": 10294036,
+    "avg_volume": 5648190,
+    "off_high": -21.2
    },
    {
     "symbol": "VMC",
@@ -759,28 +783,16 @@
     "off_high": -13.6
    },
    {
-    "symbol": "ACN",
-    "name": "Accenture",
-    "sector": "Information Technology",
-    "price": 213.98,
-    "change": -3.13,
-    "gap": 2.76,
-    "relvol": 2.26,
-    "volume": 10108915,
-    "avg_volume": 5648190,
-    "off_high": -21.3
-   },
-   {
-    "symbol": "DHI",
-    "name": "D. R. Horton",
-    "sector": "Consumer Discretionary",
-    "price": 132.38,
-    "change": -0.26,
-    "gap": -2.61,
-    "relvol": 2.25,
-    "volume": 3700097,
-    "avg_volume": 2867886,
-    "off_high": -22.5
+    "symbol": "BSX",
+    "name": "Boston Scientific",
+    "sector": "Health Care",
+    "price": 45.37,
+    "change": -0.74,
+    "gap": -0.04,
+    "relvol": 2.09,
+    "volume": 24715203,
+    "avg_volume": 16982414,
+    "off_high": -14.4
    },
    {
     "symbol": "TPR",
@@ -795,18 +807,6 @@
     "off_high": -27.9
    },
    {
-    "symbol": "BSX",
-    "name": "Boston Scientific",
-    "sector": "Health Care",
-    "price": 45.37,
-    "change": -0.74,
-    "gap": -0.04,
-    "relvol": 2.04,
-    "volume": 24091890,
-    "avg_volume": 16982414,
-    "off_high": -14.4
-   },
-   {
     "symbol": "PG",
     "name": "Procter & Gamble",
     "sector": "Consumer Staples",
@@ -819,28 +819,28 @@
     "off_high": -3.5
    },
    {
-    "symbol": "BALL",
-    "name": "Ball Corporation",
-    "sector": "Materials",
-    "price": 61.98,
-    "change": -1.2,
-    "gap": -1.26,
-    "relvol": 1.89,
-    "volume": 2923419,
-    "avg_volume": 2209128,
-    "off_high": -10.9
-   },
-   {
     "symbol": "EFX",
     "name": "Equifax",
     "sector": "Industrials",
-    "price": 166.37,
-    "change": -0.63,
+    "price": 166.43,
+    "change": -0.6,
     "gap": -1.28,
-    "relvol": 1.88,
-    "volume": 1529427,
+    "relvol": 1.96,
+    "volume": 1596348,
     "avg_volume": 1555020,
     "off_high": -15.9
+   },
+   {
+    "symbol": "BALL",
+    "name": "Ball Corporation",
+    "sector": "Materials",
+    "price": 61.99,
+    "change": -1.18,
+    "gap": -1.26,
+    "relvol": 1.94,
+    "volume": 2999829,
+    "avg_volume": 2209128,
+    "off_high": -10.9
    },
    {
     "symbol": "TSN",
@@ -927,6 +927,42 @@
     "off_high": -22.6
    },
    {
+    "symbol": "FICO",
+    "name": "Fair Isaac",
+    "sector": "Information Technology",
+    "price": 633.18,
+    "change": -3.77,
+    "gap": -0.84,
+    "relvol": 1.65,
+    "volume": 851256,
+    "avg_volume": 747986,
+    "off_high": -55.1
+   },
+   {
+    "symbol": "COR",
+    "name": "Cencora",
+    "sector": "Health Care",
+    "price": 349.35,
+    "change": -0.02,
+    "gap": -1.16,
+    "relvol": 1.64,
+    "volume": 1680633,
+    "avg_volume": 1343668,
+    "off_high": -4.4
+   },
+   {
+    "symbol": "CMG",
+    "name": "Chipotle Mexican Grill",
+    "sector": "Consumer Discretionary",
+    "price": 34.6,
+    "change": -2.41,
+    "gap": -2.26,
+    "relvol": 1.63,
+    "volume": 25408657,
+    "avg_volume": 19323304,
+    "off_high": -15.7
+   },
+   {
     "symbol": "IT",
     "name": "Gartner",
     "sector": "Information Technology",
@@ -939,40 +975,28 @@
     "off_high": -28.7
    },
    {
-    "symbol": "CMG",
-    "name": "Chipotle Mexican Grill",
-    "sector": "Consumer Discretionary",
-    "price": 34.59,
-    "change": -2.45,
-    "gap": -2.26,
-    "relvol": 1.6,
-    "volume": 24875534,
-    "avg_volume": 19323304,
-    "off_high": -15.7
+    "symbol": "ESS",
+    "name": "Essex Property Trust",
+    "sector": "Real Estate",
+    "price": 270.57,
+    "change": -0.17,
+    "gap": -0.78,
+    "relvol": 1.62,
+    "volume": 550248,
+    "avg_volume": 537884,
+    "off_high": -10.8
    },
    {
-    "symbol": "FICO",
-    "name": "Fair Isaac",
-    "sector": "Information Technology",
-    "price": 633.13,
-    "change": -3.78,
-    "gap": -0.84,
+    "symbol": "EL",
+    "name": "Est\u00e9e Lauder Companies (The)",
+    "sector": "Consumer Staples",
+    "price": 105.08,
+    "change": -0.4,
+    "gap": -1.06,
     "relvol": 1.6,
-    "volume": 826049,
-    "avg_volume": 747986,
-    "off_high": -55.1
-   },
-   {
-    "symbol": "COR",
-    "name": "Cencora",
-    "sector": "Health Care",
-    "price": 349.36,
-    "change": -0.02,
-    "gap": -1.16,
-    "relvol": 1.58,
-    "volume": 1625553,
-    "avg_volume": 1343668,
-    "off_high": -4.4
+    "volume": 4016674,
+    "avg_volume": 3572738,
+    "off_high": -11.4
    },
    {
     "symbol": "TWLO",
@@ -997,30 +1021,6 @@
     "volume": 6770351,
     "avg_volume": 6438088,
     "off_high": -12.4
-   },
-   {
-    "symbol": "ESS",
-    "name": "Essex Property Trust",
-    "sector": "Real Estate",
-    "price": 270.56,
-    "change": -0.18,
-    "gap": -0.78,
-    "relvol": 1.52,
-    "volume": 515732,
-    "avg_volume": 537884,
-    "off_high": -10.8
-   },
-   {
-    "symbol": "EL",
-    "name": "Est\u00e9e Lauder Companies (The)",
-    "sector": "Consumer Staples",
-    "price": 105.07,
-    "change": -0.41,
-    "gap": -1.06,
-    "relvol": 1.52,
-    "volume": 3814534,
-    "avg_volume": 3572738,
-    "off_high": -11.4
    },
    {
     "symbol": "LYV",
@@ -1052,23 +1052,23 @@
     "symbol": "JBL",
     "name": "Jabil",
     "sector": "Information Technology",
-    "price": 308.0,
-    "change": 7.16,
+    "price": 308.27,
+    "change": 7.25,
     "gap": 1.25,
-    "relvol": 4.1,
-    "volume": 5025547,
+    "relvol": 4.18,
+    "volume": 5115419,
     "avg_volume": 1294048,
-    "off_high": -20.4
+    "off_high": -20.3
    },
    {
     "symbol": "CARR",
     "name": "Carrier Global",
     "sector": "Industrials",
     "price": 49.15,
-    "change": 0.12,
+    "change": 0.13,
     "gap": -0.29,
-    "relvol": 3.33,
-    "volume": 19062199,
+    "relvol": 3.38,
+    "volume": 19351927,
     "avg_volume": 6790742,
     "off_high": -36.0
    },
@@ -1241,40 +1241,52 @@
     "off_high": -23.3
    },
    {
-    "symbol": "BE",
-    "name": "Bloom Energy",
-    "sector": "Industrials",
-    "price": 212.27,
-    "change": 10.55,
-    "gap": 5.88,
-    "relvol": 2.28,
-    "volume": 24270139,
-    "avg_volume": 16576294,
-    "off_high": -39.6
-   },
-   {
-    "symbol": "ACN",
-    "name": "Accenture",
-    "sector": "Information Technology",
-    "price": 213.98,
-    "change": -3.13,
-    "gap": 2.76,
-    "relvol": 2.26,
-    "volume": 10108915,
-    "avg_volume": 5648190,
-    "off_high": -21.3
-   },
-   {
     "symbol": "DHI",
     "name": "D. R. Horton",
     "sector": "Consumer Discretionary",
     "price": 132.38,
     "change": -0.26,
     "gap": -2.61,
-    "relvol": 2.25,
-    "volume": 3700097,
+    "relvol": 2.33,
+    "volume": 3839903,
     "avg_volume": 2867886,
     "off_high": -22.5
+   },
+   {
+    "symbol": "ACN",
+    "name": "Accenture",
+    "sector": "Information Technology",
+    "price": 214.26,
+    "change": -3.01,
+    "gap": 2.76,
+    "relvol": 2.3,
+    "volume": 10294036,
+    "avg_volume": 5648190,
+    "off_high": -21.2
+   },
+   {
+    "symbol": "BE",
+    "name": "Bloom Energy",
+    "sector": "Industrials",
+    "price": 212.27,
+    "change": 10.55,
+    "gap": 5.88,
+    "relvol": 2.3,
+    "volume": 24548420,
+    "avg_volume": 16576294,
+    "off_high": -39.6
+   },
+   {
+    "symbol": "CNC",
+    "name": "Centene Corporation",
+    "sector": "Health Care",
+    "price": 62.23,
+    "change": 4.66,
+    "gap": -0.15,
+    "relvol": 2.27,
+    "volume": 8762492,
+    "avg_volume": 5343296,
+    "off_high": -20.3
    },
    {
     "symbol": "VRT",
@@ -1289,16 +1301,16 @@
     "off_high": -46.9
    },
    {
-    "symbol": "CNC",
-    "name": "Centene Corporation",
-    "sector": "Health Care",
-    "price": 62.23,
-    "change": 4.66,
-    "gap": -0.15,
-    "relvol": 2.22,
-    "volume": 8540400,
-    "avg_volume": 5343296,
-    "off_high": -20.3
+    "symbol": "CIEN",
+    "name": "Ciena",
+    "sector": "Information Technology",
+    "price": 297.94,
+    "change": 6.63,
+    "gap": 4.25,
+    "relvol": 2.21,
+    "volume": 7082128,
+    "avg_volume": 3318402,
+    "off_high": -39.8
    },
    {
     "symbol": "NTAP",
@@ -1313,18 +1325,6 @@
     "off_high": -20.8
    },
    {
-    "symbol": "CIEN",
-    "name": "Ciena",
-    "sector": "Information Technology",
-    "price": 297.98,
-    "change": 6.64,
-    "gap": 4.25,
-    "relvol": 2.15,
-    "volume": 6901659,
-    "avg_volume": 3318402,
-    "off_high": -39.7
-   },
-   {
     "symbol": "HOOD",
     "name": "Robinhood Markets",
     "sector": "Financials",
@@ -1335,6 +1335,18 @@
     "volume": 38149160,
     "avg_volume": 19516790,
     "off_high": -42.8
+   },
+   {
+    "symbol": "FIX",
+    "name": "Comfort Systems USA",
+    "sector": "Industrials",
+    "price": 1210.93,
+    "change": 5.03,
+    "gap": 4.42,
+    "relvol": 2.07,
+    "volume": 695567,
+    "avg_volume": 614778,
+    "off_high": -41.6
    },
    {
     "symbol": "TPR",
@@ -1361,18 +1373,6 @@
     "off_high": -31.3
    },
    {
-    "symbol": "FIX",
-    "name": "Comfort Systems USA",
-    "sector": "Industrials",
-    "price": 1210.93,
-    "change": 5.03,
-    "gap": 4.42,
-    "relvol": 2.03,
-    "volume": 683678,
-    "avg_volume": 614778,
-    "off_high": -41.6
-   },
-   {
     "symbol": "MRVL",
     "name": "Marvell Technology",
     "sector": "Information Technology",
@@ -1385,6 +1385,30 @@
     "off_high": -43.7
    },
    {
+    "symbol": "BX",
+    "name": "Blackstone Inc.",
+    "sector": "Financials",
+    "price": 111.72,
+    "change": 2.99,
+    "gap": 0.94,
+    "relvol": 1.91,
+    "volume": 6054476,
+    "avg_volume": 4987760,
+    "off_high": -25.6
+   },
+   {
+    "symbol": "BG",
+    "name": "Bunge Global",
+    "sector": "Consumer Staples",
+    "price": 87.89,
+    "change": 1.78,
+    "gap": 0.63,
+    "relvol": 1.91,
+    "volume": 1677362,
+    "avg_volume": 1598432,
+    "off_high": -31.1
+   },
+   {
     "symbol": "ROK",
     "name": "Rockwell Automation",
     "sector": "Industrials",
@@ -1395,30 +1419,6 @@
     "volume": 1422758,
     "avg_volume": 1038642,
     "off_high": -21.6
-   },
-   {
-    "symbol": "BX",
-    "name": "Blackstone Inc.",
-    "sector": "Financials",
-    "price": 111.69,
-    "change": 2.96,
-    "gap": 0.94,
-    "relvol": 1.84,
-    "volume": 5813024,
-    "avg_volume": 4987760,
-    "off_high": -25.7
-   },
-   {
-    "symbol": "BG",
-    "name": "Bunge Global",
-    "sector": "Consumer Staples",
-    "price": 87.87,
-    "change": 1.76,
-    "gap": 0.63,
-    "relvol": 1.84,
-    "volume": 1611006,
-    "avg_volume": 1598432,
-    "off_high": -31.1
    },
    {
     "symbol": "LVS",
@@ -1445,6 +1445,18 @@
     "off_high": -23.0
    },
    {
+    "symbol": "BA",
+    "name": "Boeing",
+    "sector": "Industrials",
+    "price": 152.26,
+    "change": 1.16,
+    "gap": 0.19,
+    "relvol": 1.83,
+    "volume": 13951131,
+    "avg_volume": 8572010,
+    "off_high": -36.8
+   },
+   {
     "symbol": "MGM",
     "name": "MGM Resorts",
     "sector": "Consumer Discretionary",
@@ -1457,28 +1469,28 @@
     "off_high": -32.5
    },
    {
-    "symbol": "BA",
-    "name": "Boeing",
-    "sector": "Industrials",
-    "price": 152.2,
-    "change": 1.12,
-    "gap": 0.19,
-    "relvol": 1.8,
-    "volume": 13749770,
-    "avg_volume": 8572010,
-    "off_high": -36.9
-   },
-   {
     "symbol": "ADM",
     "name": "Archer Daniels Midland",
     "sector": "Consumer Staples",
-    "price": 61.72,
-    "change": 1.46,
+    "price": 61.73,
+    "change": 1.48,
     "gap": 0.3,
-    "relvol": 1.77,
-    "volume": 4484544,
+    "relvol": 1.82,
+    "volume": 4606872,
     "avg_volume": 3544086,
-    "off_high": -30.5
+    "off_high": -30.4
+   },
+   {
+    "symbol": "CVS",
+    "name": "CVS Health",
+    "sector": "Health Care",
+    "price": 78.27,
+    "change": 1.99,
+    "gap": -0.23,
+    "relvol": 1.8,
+    "volume": 15726795,
+    "avg_volume": 11056024,
+    "off_high": -29.3
    },
    {
     "symbol": "WDC",
@@ -1493,16 +1505,52 @@
     "off_high": -51.3
    },
    {
-    "symbol": "CVS",
-    "name": "CVS Health",
-    "sector": "Health Care",
-    "price": 78.28,
-    "change": 2.01,
-    "gap": -0.23,
+    "symbol": "ARE",
+    "name": "Alexandria Real Estate Equities",
+    "sector": "Real Estate",
+    "price": 38.49,
+    "change": 0.1,
+    "gap": -1.25,
     "relvol": 1.75,
-    "volume": 15278277,
-    "avg_volume": 11056024,
-    "off_high": -29.3
+    "volume": 5341189,
+    "avg_volume": 2687826,
+    "off_high": -32.8
+   },
+   {
+    "symbol": "C",
+    "name": "Citigroup",
+    "sector": "Financials",
+    "price": 108.28,
+    "change": 2.67,
+    "gap": 1.49,
+    "relvol": 1.74,
+    "volume": 16989843,
+    "avg_volume": 10644332,
+    "off_high": -26.7
+   },
+   {
+    "symbol": "CRH",
+    "name": "CRH plc",
+    "sector": "Materials",
+    "price": 85.26,
+    "change": 1.13,
+    "gap": -0.02,
+    "relvol": 1.73,
+    "volume": 6132227,
+    "avg_volume": 5142920,
+    "off_high": -27.1
+   },
+   {
+    "symbol": "DECK",
+    "name": "Deckers Brands",
+    "sector": "Consumer Discretionary",
+    "price": 74.42,
+    "change": 0.83,
+    "gap": 0.51,
+    "relvol": 1.72,
+    "volume": 5529039,
+    "avg_volume": 3901898,
+    "off_high": -32.8
    },
    {
     "symbol": "QCOM",
@@ -1517,42 +1565,6 @@
     "off_high": -28.0
    },
    {
-    "symbol": "ARE",
-    "name": "Alexandria Real Estate Equities",
-    "sector": "Real Estate",
-    "price": 38.49,
-    "change": 0.1,
-    "gap": -1.25,
-    "relvol": 1.7,
-    "volume": 5195065,
-    "avg_volume": 2687826,
-    "off_high": -32.8
-   },
-   {
-    "symbol": "C",
-    "name": "Citigroup",
-    "sector": "Financials",
-    "price": 108.27,
-    "change": 2.66,
-    "gap": 1.49,
-    "relvol": 1.7,
-    "volume": 16641959,
-    "avg_volume": 10644332,
-    "off_high": -26.7
-   },
-   {
-    "symbol": "CRH",
-    "name": "CRH plc",
-    "sector": "Materials",
-    "price": 85.26,
-    "change": 1.13,
-    "gap": -0.02,
-    "relvol": 1.69,
-    "volume": 5978251,
-    "avg_volume": 5142920,
-    "off_high": -27.1
-   },
-   {
     "symbol": "MOS",
     "name": "Mosaic Company (The)",
     "sector": "Materials",
@@ -1565,16 +1577,16 @@
     "off_high": -23.5
    },
    {
-    "symbol": "DECK",
-    "name": "Deckers Brands",
-    "sector": "Consumer Discretionary",
-    "price": 74.42,
-    "change": 0.83,
-    "gap": 0.51,
-    "relvol": 1.66,
-    "volume": 5350434,
-    "avg_volume": 3901898,
-    "off_high": -32.8
+    "symbol": "HRL",
+    "name": "Hormel Foods",
+    "sector": "Consumer Staples",
+    "price": 18.49,
+    "change": 1.59,
+    "gap": -0.66,
+    "relvol": 1.68,
+    "volume": 11856391,
+    "avg_volume": 6081010,
+    "off_high": -30.5
    },
    {
     "symbol": "LUV",
@@ -1589,16 +1601,16 @@
     "off_high": -22.6
    },
    {
-    "symbol": "HRL",
-    "name": "Hormel Foods",
-    "sector": "Consumer Staples",
-    "price": 18.49,
-    "change": 1.59,
-    "gap": -0.66,
+    "symbol": "FICO",
+    "name": "Fair Isaac",
+    "sector": "Information Technology",
+    "price": 633.18,
+    "change": -3.77,
+    "gap": -0.84,
     "relvol": 1.65,
-    "volume": 11637672,
-    "avg_volume": 6081010,
-    "off_high": -30.5
+    "volume": 851256,
+    "avg_volume": 747986,
+    "off_high": -55.1
    },
    {
     "symbol": "BKNG",
@@ -1616,25 +1628,13 @@
     "symbol": "DELL",
     "name": "Dell Technologies",
     "sector": "Information Technology",
-    "price": 349.76,
-    "change": 8.39,
+    "price": 349.69,
+    "change": 8.36,
     "gap": 4.66,
-    "relvol": 1.63,
-    "volume": 11879823,
+    "relvol": 1.64,
+    "volume": 12006225,
     "avg_volume": 8570792,
     "off_high": -41.3
-   },
-   {
-    "symbol": "IT",
-    "name": "Gartner",
-    "sector": "Information Technology",
-    "price": 169.25,
-    "change": -1.93,
-    "gap": 0.24,
-    "relvol": 1.63,
-    "volume": 1100260,
-    "avg_volume": 1024942,
-    "off_high": -28.7
    }
   ],
   "big_gap": [
@@ -1666,11 +1666,11 @@
     "symbol": "FDS",
     "name": "FactSet",
     "sector": "Financials",
-    "price": 295.31,
-    "change": -2.38,
+    "price": 295.35,
+    "change": -2.37,
     "gap": 8.27,
-    "relvol": 3.09,
-    "volume": 1204107,
+    "relvol": 3.19,
+    "volume": 1245482,
     "avg_volume": 607346,
     "off_high": -15.1
    },
@@ -1729,8 +1729,8 @@
     "price": 212.27,
     "change": 10.55,
     "gap": 5.88,
-    "relvol": 2.28,
-    "volume": 24270139,
+    "relvol": 2.3,
+    "volume": 24548420,
     "avg_volume": 16576294,
     "off_high": -39.6
    },
@@ -1738,11 +1738,11 @@
     "symbol": "P",
     "name": "Everpure",
     "sector": "Information Technology",
-    "price": 127.02,
-    "change": 4.84,
+    "price": 127.04,
+    "change": 4.85,
     "gap": 5.54,
-    "relvol": 1.76,
-    "volume": 3254470,
+    "relvol": 1.83,
+    "volume": 3386851,
     "avg_volume": 3441902,
     "off_high": -19.4
    },
@@ -1810,11 +1810,11 @@
     "symbol": "DELL",
     "name": "Dell Technologies",
     "sector": "Information Technology",
-    "price": 349.76,
-    "change": 8.39,
+    "price": 349.69,
+    "change": 8.36,
     "gap": 4.66,
-    "relvol": 1.63,
-    "volume": 11879823,
+    "relvol": 1.64,
+    "volume": 12006225,
     "avg_volume": 8570792,
     "off_high": -41.3
    },
@@ -1858,11 +1858,11 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 50.49,
-    "change": 4.95,
+    "price": 50.5,
+    "change": 4.97,
     "gap": 4.45,
-    "relvol": 1.53,
-    "volume": 16309546,
+    "relvol": 1.56,
+    "volume": 16736467,
     "avg_volume": 14026142,
     "off_high": -37.1
    },
@@ -1885,8 +1885,8 @@
     "price": 1210.93,
     "change": 5.03,
     "gap": 4.42,
-    "relvol": 2.03,
-    "volume": 683678,
+    "relvol": 2.07,
+    "volume": 695567,
     "avg_volume": 614778,
     "off_high": -41.6
    },
@@ -1906,23 +1906,23 @@
     "symbol": "CIEN",
     "name": "Ciena",
     "sector": "Information Technology",
-    "price": 297.98,
-    "change": 6.64,
+    "price": 297.94,
+    "change": 6.63,
     "gap": 4.25,
-    "relvol": 2.15,
-    "volume": 6901659,
+    "relvol": 2.21,
+    "volume": 7082128,
     "avg_volume": 3318402,
-    "off_high": -39.7
+    "off_high": -39.8
    },
    {
     "symbol": "GLW",
     "name": "Corning Inc.",
     "sector": "Information Technology",
-    "price": 111.99,
-    "change": 6.06,
+    "price": 112.0,
+    "change": 6.07,
     "gap": 4.17,
-    "relvol": 0.93,
-    "volume": 5281043,
+    "relvol": 0.96,
+    "volume": 5486684,
     "avg_volume": 9242942,
     "off_high": -58.8
    },
@@ -1942,13 +1942,13 @@
     "symbol": "COHR",
     "name": "Coherent Corp.",
     "sector": "Information Technology",
-    "price": 287.37,
-    "change": 10.96,
+    "price": 287.28,
+    "change": 10.93,
     "gap": 4.06,
-    "relvol": 1.42,
-    "volume": 9171458,
+    "relvol": 1.45,
+    "volume": 9324402,
     "avg_volume": 8794748,
-    "off_high": -34.6
+    "off_high": -34.7
    },
    {
     "symbol": "HPE",
@@ -2062,11 +2062,11 @@
     "symbol": "Q",
     "name": "Qnity Electronics",
     "sector": "Information Technology",
-    "price": 116.21,
-    "change": 5.54,
+    "price": 116.23,
+    "change": 5.56,
     "gap": 3.58,
-    "relvol": 1.04,
-    "volume": 1315299,
+    "relvol": 1.08,
+    "volume": 1371282,
     "avg_volume": 2023192,
     "off_high": -34.4
    },
@@ -2089,8 +2089,8 @@
     "price": 331.65,
     "change": 5.21,
     "gap": 3.46,
-    "relvol": 1.49,
-    "volume": 3329990,
+    "relvol": 1.52,
+    "volume": 3397094,
     "avg_volume": 2991496,
     "off_high": -30.6
    },
@@ -2098,11 +2098,11 @@
     "symbol": "ANET",
     "name": "Arista Networks",
     "sector": "Information Technology",
-    "price": 219.67,
-    "change": 7.62,
+    "price": 219.71,
+    "change": 7.64,
     "gap": 3.38,
-    "relvol": 1.28,
-    "volume": 6692565,
+    "relvol": 1.34,
+    "volume": 7041967,
     "avg_volume": 7836494,
     "off_high": -0.1
    },
@@ -2146,11 +2146,11 @@
     "symbol": "KEYS",
     "name": "Keysight Technologies",
     "sector": "Information Technology",
-    "price": 330.58,
-    "change": 5.01,
+    "price": 330.7,
+    "change": 5.04,
     "gap": 3.23,
-    "relvol": 1.72,
-    "volume": 1918136,
+    "relvol": 1.8,
+    "volume": 2007393,
     "avg_volume": 1555764,
     "off_high": -15.2
    },
