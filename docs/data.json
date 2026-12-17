@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 16:05 ET",
+ "updated": "2026-12-17 16:10 ET",
  "session": "2026-12-17",
  "data_time": "15:55",
  "checked": 501,
@@ -80,7 +80,7 @@
     "change": 7.25,
     "gap": 1.25,
     "relvol": 4.16,
-    "volume": 5091657,
+    "volume": 5096591,
     "avg_volume": 1294048,
     "off_high": -20.3
    },
@@ -92,7 +92,7 @@
     "change": 0.95,
     "gap": -0.47,
     "relvol": 4.02,
-    "volume": 10931710,
+    "volume": 10919732,
     "avg_volume": 3568026,
     "off_high": -18.6
    },
@@ -103,8 +103,8 @@
     "price": 82.71,
     "change": 0.24,
     "gap": 0.36,
-    "relvol": 3.91,
-    "volume": 9973858,
+    "relvol": 3.89,
+    "volume": 9942678,
     "avg_volume": 4123420,
     "off_high": -9.9
    },
@@ -115,8 +115,8 @@
     "price": 465.91,
     "change": 0.41,
     "gap": 0.17,
-    "relvol": 3.86,
-    "volume": 2137083,
+    "relvol": 3.85,
+    "volume": 2133204,
     "avg_volume": 850706,
     "off_high": -12.6
    },
@@ -127,8 +127,8 @@
     "price": 567.12,
     "change": 1.6,
     "gap": -0.35,
-    "relvol": 3.72,
-    "volume": 10842306,
+    "relvol": 3.7,
+    "volume": 10807718,
     "avg_volume": 4800916,
     "off_high": -5.0
    },
@@ -140,7 +140,7 @@
     "change": 0.12,
     "gap": -0.29,
     "relvol": 3.37,
-    "volume": 19298103,
+    "volume": 19248795,
     "avg_volume": 6790742,
     "off_high": -36.0
    },
@@ -151,8 +151,8 @@
     "price": 88.14,
     "change": 0.41,
     "gap": -0.76,
-    "relvol": 3.32,
-    "volume": 6116411,
+    "relvol": 3.29,
+    "volume": 6068503,
     "avg_volume": 4502630,
     "off_high": -5.7
    },
@@ -164,7 +164,7 @@
     "change": 2.28,
     "gap": 0.17,
     "relvol": 3.21,
-    "volume": 42903255,
+    "volume": 42848938,
     "avg_volume": 17399550,
     "off_high": -7.1
    },
@@ -176,7 +176,7 @@
     "change": 0.71,
     "gap": -0.87,
     "relvol": 3.06,
-    "volume": 3357068,
+    "volume": 3349586,
     "avg_volume": 1038410,
     "off_high": -18.7
    },
@@ -199,8 +199,8 @@
     "price": 60.5,
     "change": 1.32,
     "gap": -1.19,
-    "relvol": 3.02,
-    "volume": 3001698,
+    "relvol": 3.01,
+    "volume": 2991808,
     "avg_volume": 1548370,
     "off_high": -11.4
    },
@@ -212,21 +212,9 @@
     "change": 2.6,
     "gap": 0.51,
     "relvol": 3.0,
-    "volume": 21807099,
+    "volume": 21753989,
     "avg_volume": 7988118,
     "off_high": -22.8
-   },
-   {
-    "symbol": "MRK",
-    "name": "Merck & Co.",
-    "sector": "Health Care",
-    "price": 137.93,
-    "change": 2.73,
-    "gap": 2.72,
-    "relvol": 2.84,
-    "volume": 16541792,
-    "avg_volume": 10513614,
-    "off_high": -12.1
    },
    {
     "symbol": "SKYD",
@@ -236,9 +224,21 @@
     "change": 10.54,
     "gap": 0.13,
     "relvol": 2.84,
-    "volume": 50591146,
+    "volume": 50585269,
     "avg_volume": 23141646,
     "off_high": -26.5
+   },
+   {
+    "symbol": "MRK",
+    "name": "Merck & Co.",
+    "sector": "Health Care",
+    "price": 137.93,
+    "change": 2.73,
+    "gap": 2.72,
+    "relvol": 2.83,
+    "volume": 16516222,
+    "avg_volume": 10513614,
+    "off_high": -12.1
    },
    {
     "symbol": "SW",
@@ -248,7 +248,7 @@
     "change": 0.33,
     "gap": 0.35,
     "relvol": 2.83,
-    "volume": 9023399,
+    "volume": 9012817,
     "avg_volume": 4853942,
     "off_high": -27.7
    },
@@ -259,8 +259,8 @@
     "price": 464.63,
     "change": 2.04,
     "gap": 0.8,
-    "relvol": 2.8,
-    "volume": 1035672,
+    "relvol": 2.79,
+    "volume": 1034081,
     "avg_volume": 548038,
     "off_high": -18.9
    },
@@ -284,7 +284,7 @@
     "change": 2.04,
     "gap": 0.12,
     "relvol": 2.76,
-    "volume": 89034816,
+    "volume": 88921491,
     "avg_volume": 34643740,
     "off_high": -17.2
    },
@@ -295,34 +295,10 @@
     "price": 34.05,
     "change": 1.37,
     "gap": 0.45,
-    "relvol": 2.71,
-    "volume": 49348692,
+    "relvol": 2.7,
+    "volume": 49139102,
     "avg_volume": 25028770,
     "off_high": -24.4
-   },
-   {
-    "symbol": "APH",
-    "name": "Amphenol",
-    "sector": "Information Technology",
-    "price": 77.48,
-    "change": 5.26,
-    "gap": 2.98,
-    "relvol": 2.58,
-    "volume": 26842527,
-    "avg_volume": 14685814,
-    "off_high": -13.8
-   },
-   {
-    "symbol": "ELV",
-    "name": "Elevance Health",
-    "sector": "Health Care",
-    "price": 366.95,
-    "change": 2.62,
-    "gap": -0.24,
-    "relvol": 2.57,
-    "volume": 2756968,
-    "avg_volume": 1547836,
-    "off_high": -18.6
    },
    {
     "symbol": "META",
@@ -337,14 +313,38 @@
     "off_high": -9.7
    },
    {
+    "symbol": "APH",
+    "name": "Amphenol",
+    "sector": "Information Technology",
+    "price": 77.48,
+    "change": 5.26,
+    "gap": 2.98,
+    "relvol": 2.56,
+    "volume": 26601049,
+    "avg_volume": 14685814,
+    "off_high": -13.8
+   },
+   {
+    "symbol": "ELV",
+    "name": "Elevance Health",
+    "sector": "Health Care",
+    "price": 366.95,
+    "change": 2.62,
+    "gap": -0.24,
+    "relvol": 2.56,
+    "volume": 2750557,
+    "avg_volume": 1547836,
+    "off_high": -18.6
+   },
+   {
     "symbol": "APD",
     "name": "Air Products",
     "sector": "Materials",
     "price": 288.89,
     "change": 2.48,
     "gap": 0.09,
-    "relvol": 2.56,
-    "volume": 1588416,
+    "relvol": 2.55,
+    "volume": 1583561,
     "avg_volume": 998016,
     "off_high": -11.2
    },
@@ -368,7 +368,7 @@
     "change": 1.11,
     "gap": -0.24,
     "relvol": 2.52,
-    "volume": 4826279,
+    "volume": 4822044,
     "avg_volume": 2801446,
     "off_high": -11.8
    },
@@ -391,8 +391,8 @@
     "price": 30.81,
     "change": 1.72,
     "gap": 0.46,
-    "relvol": 2.47,
-    "volume": 20806573,
+    "relvol": 2.46,
+    "volume": 20765809,
     "avg_volume": 9166074,
     "off_high": -27.0
    },
@@ -403,8 +403,8 @@
     "price": 94.68,
     "change": 4.28,
     "gap": -0.87,
-    "relvol": 2.47,
-    "volume": 3697385,
+    "relvol": 2.45,
+    "volume": 3679434,
     "avg_volume": 2846202,
     "off_high": -25.5
    },
@@ -415,8 +415,8 @@
     "price": 65.4,
     "change": 0.96,
     "gap": -1.1,
-    "relvol": 2.45,
-    "volume": 2720065,
+    "relvol": 2.44,
+    "volume": 2710187,
     "avg_volume": 2751980,
     "off_high": -16.1
    },
@@ -439,8 +439,8 @@
     "price": 343.68,
     "change": 0.25,
     "gap": -1.27,
-    "relvol": 2.42,
-    "volume": 1323159,
+    "relvol": 2.4,
+    "volume": 1316883,
     "avg_volume": 751194,
     "off_high": -41.5
    },
@@ -451,10 +451,22 @@
     "price": 69.04,
     "change": 0.79,
     "gap": -0.31,
-    "relvol": 2.36,
-    "volume": 4414335,
+    "relvol": 2.35,
+    "volume": 4401106,
     "avg_volume": 3051874,
     "off_high": -9.8
+   },
+   {
+    "symbol": "UPS",
+    "name": "United Parcel Service",
+    "sector": "Industrials",
+    "price": 109.18,
+    "change": 1.38,
+    "gap": 0.31,
+    "relvol": 2.35,
+    "volume": 8040068,
+    "avg_volume": 5272916,
+    "off_high": -10.0
    },
    {
     "symbol": "KKR",
@@ -463,8 +475,8 @@
     "price": 89.46,
     "change": 4.07,
     "gap": 0.99,
-    "relvol": 2.35,
-    "volume": 8527064,
+    "relvol": 2.34,
+    "volume": 8469107,
     "avg_volume": 5371454,
     "off_high": -23.3
    },
@@ -475,22 +487,10 @@
     "price": 37.21,
     "change": 0.4,
     "gap": -0.86,
-    "relvol": 2.34,
-    "volume": 6621479,
+    "relvol": 2.32,
+    "volume": 6588640,
     "avg_volume": 4175694,
     "off_high": -11.4
-   },
-   {
-    "symbol": "UPS",
-    "name": "United Parcel Service",
-    "sector": "Industrials",
-    "price": 109.18,
-    "change": 1.38,
-    "gap": 0.31,
-    "relvol": 2.34,
-    "volume": 8014376,
-    "avg_volume": 5272916,
-    "off_high": -10.0
    },
    {
     "symbol": "BE",
@@ -500,7 +500,7 @@
     "change": 10.55,
     "gap": 5.88,
     "relvol": 2.29,
-    "volume": 24469871,
+    "volume": 24451765,
     "avg_volume": 16576294,
     "off_high": -39.6
    },
@@ -517,18 +517,6 @@
     "off_high": -8.1
    },
    {
-    "symbol": "RTX",
-    "name": "RTX Corporation",
-    "sector": "Industrials",
-    "price": 196.63,
-    "change": 0.01,
-    "gap": -0.4,
-    "relvol": 2.29,
-    "volume": 5952549,
-    "avg_volume": 4869214,
-    "off_high": -13.3
-   },
-   {
     "symbol": "AVGO",
     "name": "Broadcom",
     "sector": "Information Technology",
@@ -541,14 +529,26 @@
     "off_high": -10.1
    },
    {
+    "symbol": "RTX",
+    "name": "RTX Corporation",
+    "sector": "Industrials",
+    "price": 196.63,
+    "change": 0.01,
+    "gap": -0.4,
+    "relvol": 2.27,
+    "volume": 5897005,
+    "avg_volume": 4869214,
+    "off_high": -13.3
+   },
+   {
     "symbol": "CNC",
     "name": "Centene Corporation",
     "sector": "Health Care",
     "price": 62.23,
     "change": 4.66,
     "gap": -0.15,
-    "relvol": 2.27,
-    "volume": 8745349,
+    "relvol": 2.26,
+    "volume": 8713817,
     "avg_volume": 5343296,
     "off_high": -20.3
    },
@@ -559,8 +559,8 @@
     "price": 190.33,
     "change": 5.08,
     "gap": 5.31,
-    "relvol": 2.23,
-    "volume": 10023050,
+    "relvol": 2.22,
+    "volume": 9981211,
     "avg_volume": 7108286,
     "off_high": -46.9
    },
@@ -572,7 +572,7 @@
     "change": 6.64,
     "gap": 4.25,
     "relvol": 2.2,
-    "volume": 7055324,
+    "volume": 7049938,
     "avg_volume": 3318402,
     "off_high": -39.7
    },
@@ -583,8 +583,8 @@
     "price": 268.92,
     "change": 0.51,
     "gap": 0.89,
-    "relvol": 2.2,
-    "volume": 2011870,
+    "relvol": 2.19,
+    "volume": 2005289,
     "avg_volume": 1392714,
     "off_high": -5.5
    },
@@ -599,18 +599,6 @@
     "volume": 4847351,
     "avg_volume": 2508426,
     "off_high": -16.2
-   },
-   {
-    "symbol": "GD",
-    "name": "General Dynamics",
-    "sector": "Industrials",
-    "price": 359.32,
-    "change": 0.09,
-    "gap": -0.81,
-    "relvol": 2.17,
-    "volume": 1597699,
-    "avg_volume": 1173204,
-    "off_high": -10.2
    },
    {
     "symbol": "NTAP",
@@ -631,10 +619,22 @@
     "price": 94.26,
     "change": 0.01,
     "gap": -0.63,
-    "relvol": 2.16,
-    "volume": 7354300,
+    "relvol": 2.15,
+    "volume": 7326250,
     "avg_volume": 5239160,
     "off_high": -7.4
+   },
+   {
+    "symbol": "CPAY",
+    "name": "Corpay",
+    "sector": "Financials",
+    "price": 462.65,
+    "change": 2.81,
+    "gap": -0.01,
+    "relvol": 2.15,
+    "volume": 1017851,
+    "avg_volume": 529680,
+    "off_high": -3.5
    }
   ],
   "down_busy": [
@@ -645,22 +645,10 @@
     "price": 253.01,
     "change": -0.19,
     "gap": -0.39,
-    "relvol": 4.69,
-    "volume": 25038160,
+    "relvol": 4.68,
+    "volume": 25015280,
     "avg_volume": 7998540,
     "off_high": -12.8
-   },
-   {
-    "symbol": "FDS",
-    "name": "FactSet",
-    "sector": "Financials",
-    "price": 295.35,
-    "change": -2.37,
-    "gap": 8.27,
-    "relvol": 3.18,
-    "volume": 1240452,
-    "avg_volume": 607346,
-    "off_high": -15.1
    },
    {
     "symbol": "LEN",
@@ -670,9 +658,21 @@
     "change": -5.49,
     "gap": -7.54,
     "relvol": 3.18,
-    "volume": 14481138,
+    "volume": 14445587,
     "avg_volume": 4121704,
     "off_high": -31.2
+   },
+   {
+    "symbol": "FDS",
+    "name": "FactSet",
+    "sector": "Financials",
+    "price": 295.35,
+    "change": -2.37,
+    "gap": 8.27,
+    "relvol": 3.14,
+    "volume": 1224933,
+    "avg_volume": 607346,
+    "off_high": -15.1
    },
    {
     "symbol": "STZ",
@@ -682,7 +682,7 @@
     "change": -1.57,
     "gap": -1.4,
     "relvol": 2.87,
-    "volume": 4161113,
+    "volume": 4170729,
     "avg_volume": 2203790,
     "off_high": -9.2
    },
@@ -694,7 +694,7 @@
     "change": -0.66,
     "gap": -0.39,
     "relvol": 2.86,
-    "volume": 2450326,
+    "volume": 2448383,
     "avg_volume": 887440,
     "off_high": -16.3
    },
@@ -718,7 +718,7 @@
     "change": -1.05,
     "gap": -1.7,
     "relvol": 2.48,
-    "volume": 1084842,
+    "volume": 1084326,
     "avg_volume": 583858,
     "off_high": -27.3
    },
@@ -729,8 +729,8 @@
     "price": 376.0,
     "change": -1.92,
     "gap": 0.13,
-    "relvol": 2.4,
-    "volume": 1434679,
+    "relvol": 2.39,
+    "volume": 1429934,
     "avg_volume": 608738,
     "off_high": -10.4
    },
@@ -741,8 +741,8 @@
     "price": 71.36,
     "change": -0.35,
     "gap": -1.82,
-    "relvol": 2.39,
-    "volume": 3606532,
+    "relvol": 2.38,
+    "volume": 3587103,
     "avg_volume": 2478976,
     "off_high": -9.5
    },
@@ -753,8 +753,8 @@
     "price": 132.38,
     "change": -0.26,
     "gap": -2.61,
-    "relvol": 2.32,
-    "volume": 3822521,
+    "relvol": 2.31,
+    "volume": 3814360,
     "avg_volume": 2867886,
     "off_high": -22.5
    },
@@ -765,8 +765,8 @@
     "price": 214.29,
     "change": -2.99,
     "gap": 2.76,
-    "relvol": 2.29,
-    "volume": 10248540,
+    "relvol": 2.28,
+    "volume": 10195055,
     "avg_volume": 5648190,
     "off_high": -21.1
    },
@@ -777,8 +777,8 @@
     "price": 277.26,
     "change": -0.43,
     "gap": -0.55,
-    "relvol": 2.28,
-    "volume": 2453959,
+    "relvol": 2.27,
+    "volume": 2446608,
     "avg_volume": 1244368,
     "off_high": -13.7
    },
@@ -790,7 +790,7 @@
     "change": -0.74,
     "gap": -0.04,
     "relvol": 2.08,
-    "volume": 24638298,
+    "volume": 24595696,
     "avg_volume": 16982414,
     "off_high": -14.4
    },
@@ -802,7 +802,7 @@
     "change": -0.16,
     "gap": 0.05,
     "relvol": 2.07,
-    "volume": 3068229,
+    "volume": 3061391,
     "avg_volume": 2565296,
     "off_high": -27.9
    },
@@ -814,21 +814,9 @@
     "change": -0.51,
     "gap": -1.29,
     "relvol": 1.97,
-    "volume": 11482240,
+    "volume": 11433677,
     "avg_volume": 9696284,
     "off_high": -3.6
-   },
-   {
-    "symbol": "EFX",
-    "name": "Equifax",
-    "sector": "Industrials",
-    "price": 166.44,
-    "change": -0.59,
-    "gap": -1.28,
-    "relvol": 1.94,
-    "volume": 1584040,
-    "avg_volume": 1555020,
-    "off_high": -15.9
    },
    {
     "symbol": "BALL",
@@ -838,9 +826,21 @@
     "change": -1.2,
     "gap": -1.26,
     "relvol": 1.92,
-    "volume": 2973313,
+    "volume": 2969040,
     "avg_volume": 2209128,
     "off_high": -10.9
+   },
+   {
+    "symbol": "EFX",
+    "name": "Equifax",
+    "sector": "Industrials",
+    "price": 166.44,
+    "change": -0.59,
+    "gap": -1.28,
+    "relvol": 1.92,
+    "volume": 1563410,
+    "avg_volume": 1555020,
+    "off_high": -15.9
    },
    {
     "symbol": "TSN",
@@ -849,8 +849,8 @@
     "price": 62.34,
     "change": -1.56,
     "gap": -1.01,
-    "relvol": 1.85,
-    "volume": 4697772,
+    "relvol": 1.84,
+    "volume": 4693554,
     "avg_volume": 3904958,
     "off_high": -5.2
    },
@@ -861,22 +861,10 @@
     "price": 389.6,
     "change": -0.07,
     "gap": 1.31,
-    "relvol": 1.84,
-    "volume": 1908248,
+    "relvol": 1.82,
+    "volume": 1893990,
     "avg_volume": 1503084,
     "off_high": -23.0
-   },
-   {
-    "symbol": "STE",
-    "name": "Steris",
-    "sector": "Health Care",
-    "price": 247.24,
-    "change": -1.05,
-    "gap": -1.8,
-    "relvol": 1.78,
-    "volume": 750671,
-    "avg_volume": 768198,
-    "off_high": -7.5
    },
    {
     "symbol": "TYL",
@@ -885,22 +873,22 @@
     "price": 400.15,
     "change": -0.7,
     "gap": -0.12,
-    "relvol": 1.75,
-    "volume": 936555,
+    "relvol": 1.74,
+    "volume": 935783,
     "avg_volume": 723154,
     "off_high": -8.5
    },
    {
-    "symbol": "MOS",
-    "name": "Mosaic Company (The)",
-    "sector": "Materials",
-    "price": 20.62,
-    "change": -1.25,
-    "gap": 0.57,
-    "relvol": 1.68,
-    "volume": 9703367,
-    "avg_volume": 9589512,
-    "off_high": -23.5
+    "symbol": "STE",
+    "name": "Steris",
+    "sector": "Health Care",
+    "price": 247.24,
+    "change": -1.05,
+    "gap": -1.8,
+    "relvol": 1.73,
+    "volume": 731342,
+    "avg_volume": 768198,
+    "off_high": -7.5
    },
    {
     "symbol": "OTIS",
@@ -910,21 +898,21 @@
     "change": -0.47,
     "gap": -0.87,
     "relvol": 1.67,
-    "volume": 5002719,
+    "volume": 4989447,
     "avg_volume": 4087914,
     "off_high": -15.8
    },
    {
-    "symbol": "LUV",
-    "name": "Southwest Airlines",
-    "sector": "Industrials",
-    "price": 41.12,
-    "change": -0.25,
-    "gap": -0.99,
-    "relvol": 1.65,
-    "volume": 7769308,
-    "avg_volume": 5872890,
-    "off_high": -22.6
+    "symbol": "MOS",
+    "name": "Mosaic Company (The)",
+    "sector": "Materials",
+    "price": 20.62,
+    "change": -1.25,
+    "gap": 0.57,
+    "relvol": 1.66,
+    "volume": 9613366,
+    "avg_volume": 9589512,
+    "off_high": -23.5
    },
    {
     "symbol": "FICO",
@@ -934,33 +922,21 @@
     "change": -3.78,
     "gap": -0.84,
     "relvol": 1.64,
-    "volume": 847822,
+    "volume": 846785,
     "avg_volume": 747986,
     "off_high": -55.1
    },
    {
-    "symbol": "COR",
-    "name": "Cencora",
-    "sector": "Health Care",
-    "price": 349.32,
-    "change": -0.03,
-    "gap": -1.16,
-    "relvol": 1.63,
-    "volume": 1670991,
-    "avg_volume": 1343668,
-    "off_high": -4.4
-   },
-   {
-    "symbol": "IT",
-    "name": "Gartner",
-    "sector": "Information Technology",
-    "price": 169.2,
-    "change": -1.96,
-    "gap": 0.24,
-    "relvol": 1.63,
-    "volume": 1094145,
-    "avg_volume": 1024942,
-    "off_high": -28.8
+    "symbol": "LUV",
+    "name": "Southwest Airlines",
+    "sector": "Industrials",
+    "price": 41.12,
+    "change": -0.25,
+    "gap": -0.99,
+    "relvol": 1.64,
+    "volume": 7735429,
+    "avg_volume": 5872890,
+    "off_high": -22.6
    },
    {
     "symbol": "CMG",
@@ -970,9 +946,33 @@
     "change": -2.41,
     "gap": -2.26,
     "relvol": 1.62,
-    "volume": 25258912,
+    "volume": 25282951,
     "avg_volume": 19323304,
     "off_high": -15.7
+   },
+   {
+    "symbol": "IT",
+    "name": "Gartner",
+    "sector": "Information Technology",
+    "price": 169.2,
+    "change": -1.96,
+    "gap": 0.24,
+    "relvol": 1.62,
+    "volume": 1091005,
+    "avg_volume": 1024942,
+    "off_high": -28.8
+   },
+   {
+    "symbol": "COR",
+    "name": "Cencora",
+    "sector": "Health Care",
+    "price": 349.32,
+    "change": -0.03,
+    "gap": -1.16,
+    "relvol": 1.61,
+    "volume": 1658087,
+    "avg_volume": 1343668,
+    "off_high": -4.4
    },
    {
     "symbol": "ESS",
@@ -981,8 +981,8 @@
     "price": 270.57,
     "change": -0.17,
     "gap": -0.78,
-    "relvol": 1.61,
-    "volume": 546018,
+    "relvol": 1.6,
+    "volume": 541595,
     "avg_volume": 537884,
     "off_high": -10.8
    },
@@ -993,8 +993,8 @@
     "price": 105.06,
     "change": -0.42,
     "gap": -1.06,
-    "relvol": 1.59,
-    "volume": 3996243,
+    "relvol": 1.58,
+    "volume": 3981421,
     "avg_volume": 3572738,
     "off_high": -11.4
    },
@@ -1006,7 +1006,7 @@
     "change": -1.06,
     "gap": 2.6,
     "relvol": 1.55,
-    "volume": 2825045,
+    "volume": 2825278,
     "avg_volume": 2374770,
     "off_high": -42.5
    },
@@ -1021,18 +1021,6 @@
     "volume": 6770351,
     "avg_volume": 6438088,
     "off_high": -12.4
-   },
-   {
-    "symbol": "LYV",
-    "name": "Live Nation Entertainment",
-    "sector": "Communication Services",
-    "price": 188.12,
-    "change": -2.28,
-    "gap": 0.25,
-    "relvol": 1.52,
-    "volume": 3344238,
-    "avg_volume": 2593130,
-    "off_high": -4.8
    }
   ],
   "beaten_down": [
@@ -1056,7 +1044,7 @@
     "change": 7.25,
     "gap": 1.25,
     "relvol": 4.16,
-    "volume": 5091657,
+    "volume": 5096591,
     "avg_volume": 1294048,
     "off_high": -20.3
    },
@@ -1068,7 +1056,7 @@
     "change": 0.12,
     "gap": -0.29,
     "relvol": 3.37,
-    "volume": 19298103,
+    "volume": 19248795,
     "avg_volume": 6790742,
     "off_high": -36.0
    },
@@ -1080,7 +1068,7 @@
     "change": -5.49,
     "gap": -7.54,
     "relvol": 3.18,
-    "volume": 14481138,
+    "volume": 14445587,
     "avg_volume": 4121704,
     "off_high": -31.2
    },
@@ -1092,7 +1080,7 @@
     "change": 2.6,
     "gap": 0.51,
     "relvol": 3.0,
-    "volume": 21807099,
+    "volume": 21753989,
     "avg_volume": 7988118,
     "off_high": -22.8
    },
@@ -1104,7 +1092,7 @@
     "change": 10.54,
     "gap": 0.13,
     "relvol": 2.84,
-    "volume": 50591146,
+    "volume": 50585269,
     "avg_volume": 23141646,
     "off_high": -26.5
    },
@@ -1116,7 +1104,7 @@
     "change": 0.33,
     "gap": 0.35,
     "relvol": 2.83,
-    "volume": 9023399,
+    "volume": 9012817,
     "avg_volume": 4853942,
     "off_high": -27.7
    },
@@ -1139,8 +1127,8 @@
     "price": 34.05,
     "change": 1.37,
     "gap": 0.45,
-    "relvol": 2.71,
-    "volume": 49348692,
+    "relvol": 2.7,
+    "volume": 49139102,
     "avg_volume": 25028770,
     "off_high": -24.4
    },
@@ -1164,7 +1152,7 @@
     "change": -1.05,
     "gap": -1.7,
     "relvol": 2.48,
-    "volume": 1084842,
+    "volume": 1084326,
     "avg_volume": 583858,
     "off_high": -27.3
    },
@@ -1187,8 +1175,8 @@
     "price": 30.81,
     "change": 1.72,
     "gap": 0.46,
-    "relvol": 2.47,
-    "volume": 20806573,
+    "relvol": 2.46,
+    "volume": 20765809,
     "avg_volume": 9166074,
     "off_high": -27.0
    },
@@ -1199,8 +1187,8 @@
     "price": 94.68,
     "change": 4.28,
     "gap": -0.87,
-    "relvol": 2.47,
-    "volume": 3697385,
+    "relvol": 2.45,
+    "volume": 3679434,
     "avg_volume": 2846202,
     "off_high": -25.5
    },
@@ -1223,8 +1211,8 @@
     "price": 343.68,
     "change": 0.25,
     "gap": -1.27,
-    "relvol": 2.42,
-    "volume": 1323159,
+    "relvol": 2.4,
+    "volume": 1316883,
     "avg_volume": 751194,
     "off_high": -41.5
    },
@@ -1235,8 +1223,8 @@
     "price": 89.46,
     "change": 4.07,
     "gap": 0.99,
-    "relvol": 2.35,
-    "volume": 8527064,
+    "relvol": 2.34,
+    "volume": 8469107,
     "avg_volume": 5371454,
     "off_high": -23.3
    },
@@ -1247,22 +1235,10 @@
     "price": 132.38,
     "change": -0.26,
     "gap": -2.61,
-    "relvol": 2.32,
-    "volume": 3822521,
+    "relvol": 2.31,
+    "volume": 3814360,
     "avg_volume": 2867886,
     "off_high": -22.5
-   },
-   {
-    "symbol": "ACN",
-    "name": "Accenture",
-    "sector": "Information Technology",
-    "price": 214.29,
-    "change": -2.99,
-    "gap": 2.76,
-    "relvol": 2.29,
-    "volume": 10248540,
-    "avg_volume": 5648190,
-    "off_high": -21.1
    },
    {
     "symbol": "BE",
@@ -1272,9 +1248,21 @@
     "change": 10.55,
     "gap": 5.88,
     "relvol": 2.29,
-    "volume": 24469871,
+    "volume": 24451765,
     "avg_volume": 16576294,
     "off_high": -39.6
+   },
+   {
+    "symbol": "ACN",
+    "name": "Accenture",
+    "sector": "Information Technology",
+    "price": 214.29,
+    "change": -2.99,
+    "gap": 2.76,
+    "relvol": 2.28,
+    "volume": 10195055,
+    "avg_volume": 5648190,
+    "off_high": -21.1
    },
    {
     "symbol": "CNC",
@@ -1283,8 +1271,8 @@
     "price": 62.23,
     "change": 4.66,
     "gap": -0.15,
-    "relvol": 2.27,
-    "volume": 8745349,
+    "relvol": 2.26,
+    "volume": 8713817,
     "avg_volume": 5343296,
     "off_high": -20.3
    },
@@ -1295,8 +1283,8 @@
     "price": 190.33,
     "change": 5.08,
     "gap": 5.31,
-    "relvol": 2.23,
-    "volume": 10023050,
+    "relvol": 2.22,
+    "volume": 9981211,
     "avg_volume": 7108286,
     "off_high": -46.9
    },
@@ -1308,7 +1296,7 @@
     "change": 6.64,
     "gap": 4.25,
     "relvol": 2.2,
-    "volume": 7055324,
+    "volume": 7049938,
     "avg_volume": 3318402,
     "off_high": -39.7
    },
@@ -1344,7 +1332,7 @@
     "change": -0.16,
     "gap": 0.05,
     "relvol": 2.07,
-    "volume": 3068229,
+    "volume": 3061391,
     "avg_volume": 2565296,
     "off_high": -27.9
    },
@@ -1356,7 +1344,7 @@
     "change": 5.03,
     "gap": 4.42,
     "relvol": 2.06,
-    "volume": 693323,
+    "volume": 691952,
     "avg_volume": 614778,
     "off_high": -41.6
    },
@@ -1391,22 +1379,10 @@
     "price": 111.7,
     "change": 2.97,
     "gap": 0.94,
-    "relvol": 1.91,
-    "volume": 6030785,
+    "relvol": 1.9,
+    "volume": 6004318,
     "avg_volume": 4987760,
     "off_high": -25.7
-   },
-   {
-    "symbol": "BG",
-    "name": "Bunge Global",
-    "sector": "Consumer Staples",
-    "price": 87.88,
-    "change": 1.77,
-    "gap": 0.63,
-    "relvol": 1.89,
-    "volume": 1657122,
-    "avg_volume": 1598432,
-    "off_high": -31.1
    },
    {
     "symbol": "ROK",
@@ -1416,45 +1392,21 @@
     "change": 2.5,
     "gap": 1.72,
     "relvol": 1.89,
-    "volume": 1418264,
+    "volume": 1416116,
     "avg_volume": 1038642,
     "off_high": -21.6
    },
    {
-    "symbol": "TT",
-    "name": "Trane Technologies",
-    "sector": "Industrials",
-    "price": 389.6,
-    "change": -0.07,
-    "gap": 1.31,
-    "relvol": 1.84,
-    "volume": 1908248,
-    "avg_volume": 1503084,
-    "off_high": -23.0
-   },
-   {
-    "symbol": "LVS",
-    "name": "Las Vegas Sands",
-    "sector": "Consumer Discretionary",
-    "price": 35.47,
-    "change": 3.59,
-    "gap": -0.55,
-    "relvol": 1.83,
-    "volume": 9930462,
-    "avg_volume": 6591500,
-    "off_high": -29.2
-   },
-   {
-    "symbol": "ADM",
-    "name": "Archer Daniels Midland",
+    "symbol": "BG",
+    "name": "Bunge Global",
     "sector": "Consumer Staples",
-    "price": 61.74,
-    "change": 1.5,
-    "gap": 0.3,
-    "relvol": 1.82,
-    "volume": 4594591,
-    "avg_volume": 3544086,
-    "off_high": -30.4
+    "price": 87.88,
+    "change": 1.77,
+    "gap": 0.63,
+    "relvol": 1.87,
+    "volume": 1645608,
+    "avg_volume": 1598432,
+    "off_high": -31.1
    },
    {
     "symbol": "BA",
@@ -1464,9 +1416,45 @@
     "change": 1.16,
     "gap": 0.19,
     "relvol": 1.82,
-    "volume": 13885414,
+    "volume": 13897343,
     "avg_volume": 8572010,
     "off_high": -36.8
+   },
+   {
+    "symbol": "LVS",
+    "name": "Las Vegas Sands",
+    "sector": "Consumer Discretionary",
+    "price": 35.47,
+    "change": 3.59,
+    "gap": -0.55,
+    "relvol": 1.82,
+    "volume": 9892041,
+    "avg_volume": 6591500,
+    "off_high": -29.2
+   },
+   {
+    "symbol": "TT",
+    "name": "Trane Technologies",
+    "sector": "Industrials",
+    "price": 389.6,
+    "change": -0.07,
+    "gap": 1.31,
+    "relvol": 1.82,
+    "volume": 1893990,
+    "avg_volume": 1503084,
+    "off_high": -23.0
+   },
+   {
+    "symbol": "ADM",
+    "name": "Archer Daniels Midland",
+    "sector": "Consumer Staples",
+    "price": 61.74,
+    "change": 1.5,
+    "gap": 0.3,
+    "relvol": 1.81,
+    "volume": 4579700,
+    "avg_volume": 3544086,
+    "off_high": -30.4
    },
    {
     "symbol": "MGM",
@@ -1475,8 +1463,8 @@
     "price": 34.12,
     "change": 4.79,
     "gap": -0.49,
-    "relvol": 1.81,
-    "volume": 4670753,
+    "relvol": 1.8,
+    "volume": 4637147,
     "avg_volume": 4786838,
     "off_high": -32.5
    },
@@ -1488,7 +1476,7 @@
     "change": 2.01,
     "gap": -0.23,
     "relvol": 1.79,
-    "volume": 15674225,
+    "volume": 15661613,
     "avg_volume": 11056024,
     "off_high": -29.3
    },
@@ -1512,7 +1500,7 @@
     "change": 0.1,
     "gap": -1.25,
     "relvol": 1.73,
-    "volume": 5303256,
+    "volume": 5294054,
     "avg_volume": 2687826,
     "off_high": -32.8
    },
@@ -1523,8 +1511,8 @@
     "price": 108.27,
     "change": 2.66,
     "gap": 1.49,
-    "relvol": 1.73,
-    "volume": 16914757,
+    "relvol": 1.72,
+    "volume": 16877805,
     "avg_volume": 10644332,
     "off_high": -26.7
    },
@@ -1536,7 +1524,7 @@
     "change": 1.13,
     "gap": -0.02,
     "relvol": 1.72,
-    "volume": 6097913,
+    "volume": 6074767,
     "avg_volume": 5142920,
     "off_high": -27.1
    },
@@ -1548,7 +1536,7 @@
     "change": 0.87,
     "gap": 0.51,
     "relvol": 1.71,
-    "volume": 5503193,
+    "volume": 5489998,
     "avg_volume": 3901898,
     "off_high": -32.8
    },
@@ -1565,18 +1553,6 @@
     "off_high": -28.0
    },
    {
-    "symbol": "MOS",
-    "name": "Mosaic Company (The)",
-    "sector": "Materials",
-    "price": 20.62,
-    "change": -1.25,
-    "gap": 0.57,
-    "relvol": 1.68,
-    "volume": 9703367,
-    "avg_volume": 9589512,
-    "off_high": -23.5
-   },
-   {
     "symbol": "HRL",
     "name": "Hormel Foods",
     "sector": "Consumer Staples",
@@ -1584,21 +1560,21 @@
     "change": 1.59,
     "gap": -0.66,
     "relvol": 1.67,
-    "volume": 11821966,
+    "volume": 11814187,
     "avg_volume": 6081010,
     "off_high": -30.5
    },
    {
-    "symbol": "LUV",
-    "name": "Southwest Airlines",
-    "sector": "Industrials",
-    "price": 41.12,
-    "change": -0.25,
-    "gap": -0.99,
-    "relvol": 1.65,
-    "volume": 7769308,
-    "avg_volume": 5872890,
-    "off_high": -22.6
+    "symbol": "MOS",
+    "name": "Mosaic Company (The)",
+    "sector": "Materials",
+    "price": 20.62,
+    "change": -1.25,
+    "gap": 0.57,
+    "relvol": 1.66,
+    "volume": 9613366,
+    "avg_volume": 9589512,
+    "off_high": -23.5
    },
    {
     "symbol": "BKNG",
@@ -1620,7 +1596,7 @@
     "change": 8.35,
     "gap": 4.66,
     "relvol": 1.64,
-    "volume": 11983552,
+    "volume": 11971596,
     "avg_volume": 8570792,
     "off_high": -41.3
    },
@@ -1632,9 +1608,21 @@
     "change": -3.78,
     "gap": -0.84,
     "relvol": 1.64,
-    "volume": 847822,
+    "volume": 846785,
     "avg_volume": 747986,
     "off_high": -55.1
+   },
+   {
+    "symbol": "LUV",
+    "name": "Southwest Airlines",
+    "sector": "Industrials",
+    "price": 41.12,
+    "change": -0.25,
+    "gap": -0.99,
+    "relvol": 1.64,
+    "volume": 7735429,
+    "avg_volume": 5872890,
+    "off_high": -22.6
    }
   ],
   "big_gap": [
@@ -1658,7 +1646,7 @@
     "change": 0.24,
     "gap": 11.01,
     "relvol": 1.99,
-    "volume": 4463942,
+    "volume": 4461436,
     "avg_volume": 3441716,
     "off_high": -12.5
    },
@@ -1669,8 +1657,8 @@
     "price": 295.35,
     "change": -2.37,
     "gap": 8.27,
-    "relvol": 3.18,
-    "volume": 1240452,
+    "relvol": 3.14,
+    "volume": 1224933,
     "avg_volume": 607346,
     "off_high": -15.1
    },
@@ -1682,7 +1670,7 @@
     "change": -5.49,
     "gap": -7.54,
     "relvol": 3.18,
-    "volume": 14481138,
+    "volume": 14445587,
     "avg_volume": 4121704,
     "off_high": -31.2
    },
@@ -1730,7 +1718,7 @@
     "change": 10.55,
     "gap": 5.88,
     "relvol": 2.29,
-    "volume": 24469871,
+    "volume": 24451765,
     "avg_volume": 16576294,
     "off_high": -39.6
    },
@@ -1741,8 +1729,8 @@
     "price": 127.08,
     "change": 4.89,
     "gap": 5.54,
-    "relvol": 1.83,
-    "volume": 3374466,
+    "relvol": 1.82,
+    "volume": 3354644,
     "avg_volume": 3441902,
     "off_high": -19.3
    },
@@ -1777,8 +1765,8 @@
     "price": 190.33,
     "change": 5.08,
     "gap": 5.31,
-    "relvol": 2.23,
-    "volume": 10023050,
+    "relvol": 2.22,
+    "volume": 9981211,
     "avg_volume": 7108286,
     "off_high": -46.9
    },
@@ -1814,7 +1802,7 @@
     "change": 8.35,
     "gap": 4.66,
     "relvol": 1.64,
-    "volume": 11983552,
+    "volume": 11971596,
     "avg_volume": 8570792,
     "off_high": -41.3
    },
@@ -1861,8 +1849,8 @@
     "price": 50.49,
     "change": 4.95,
     "gap": 4.45,
-    "relvol": 1.56,
-    "volume": 16637912,
+    "relvol": 1.55,
+    "volume": 16609056,
     "avg_volume": 14026142,
     "off_high": -37.1
    },
@@ -1886,7 +1874,7 @@
     "change": 5.03,
     "gap": 4.42,
     "relvol": 2.06,
-    "volume": 693323,
+    "volume": 691952,
     "avg_volume": 614778,
     "off_high": -41.6
    },
@@ -1910,7 +1898,7 @@
     "change": 6.64,
     "gap": 4.25,
     "relvol": 2.2,
-    "volume": 7055324,
+    "volume": 7049938,
     "avg_volume": 3318402,
     "off_high": -39.7
    },
@@ -1921,8 +1909,8 @@
     "price": 111.99,
     "change": 6.06,
     "gap": 4.17,
-    "relvol": 0.96,
-    "volume": 5450057,
+    "relvol": 0.95,
+    "volume": 5427467,
     "avg_volume": 9242942,
     "off_high": -58.8
    },
@@ -1946,7 +1934,7 @@
     "change": 10.93,
     "gap": 4.06,
     "relvol": 1.44,
-    "volume": 9265421,
+    "volume": 9264922,
     "avg_volume": 8794748,
     "off_high": -34.7
    },
@@ -1958,7 +1946,7 @@
     "change": 6.35,
     "gap": 3.97,
     "relvol": 1.34,
-    "volume": 17204720,
+    "volume": 17155096,
     "avg_volume": 19049826,
     "off_high": -35.9
    },
@@ -1970,7 +1958,7 @@
     "change": 6.81,
     "gap": 3.94,
     "relvol": 0.92,
-    "volume": 38093251,
+    "volume": 37988509,
     "avg_volume": 38072424,
     "off_high": -34.9
    },
@@ -2005,8 +1993,8 @@
     "price": 253.78,
     "change": 4.15,
     "gap": 3.73,
-    "relvol": 1.88,
-    "volume": 1654018,
+    "relvol": 1.87,
+    "volume": 1646320,
     "avg_volume": 1425332,
     "off_high": -11.8
    },
@@ -2018,7 +2006,7 @@
     "change": 7.68,
     "gap": 3.72,
     "relvol": 1.11,
-    "volume": 1265332,
+    "volume": 1267774,
     "avg_volume": 1521300,
     "off_high": -12.1
    },
@@ -2065,8 +2053,8 @@
     "price": 116.21,
     "change": 5.54,
     "gap": 3.58,
-    "relvol": 1.07,
-    "volume": 1353961,
+    "relvol": 1.06,
+    "volume": 1344786,
     "avg_volume": 2023192,
     "off_high": -34.4
    },
@@ -2090,7 +2078,7 @@
     "change": 5.21,
     "gap": 3.46,
     "relvol": 1.51,
-    "volume": 3378846,
+    "volume": 3375217,
     "avg_volume": 2991496,
     "off_high": -30.6
    },
@@ -2101,8 +2089,8 @@
     "price": 219.71,
     "change": 7.64,
     "gap": 3.38,
-    "relvol": 1.33,
-    "volume": 6995194,
+    "relvol": 1.32,
+    "volume": 6946291,
     "avg_volume": 7836494,
     "off_high": -0.1
    },
@@ -2138,7 +2126,7 @@
     "change": 5.0,
     "gap": 3.25,
     "relvol": 1.55,
-    "volume": 4651823,
+    "volume": 4646487,
     "avg_volume": 3758436,
     "off_high": -32.7
    },
@@ -2149,8 +2137,8 @@
     "price": 330.7,
     "change": 5.05,
     "gap": 3.23,
-    "relvol": 1.7,
-    "volume": 1894700,
+    "relvol": 1.77,
+    "volume": 1975330,
     "avg_volume": 1555764,
     "off_high": -15.2
    },
