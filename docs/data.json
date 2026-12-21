@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 16:15 ET",
+ "updated": "2026-12-21 16:20 ET",
  "session": "2026-12-21",
  "data_time": "15:55",
  "checked": 501,
@@ -52,11 +52,11 @@
     "symbol": "AMT",
     "name": "American Tower",
     "sector": "Real Estate",
-    "price": 199.07,
-    "change": 0.41,
+    "price": 199.1,
+    "change": 0.43,
     "gap": -0.46,
-    "relvol": 2.93,
-    "volume": 5793570,
+    "relvol": 2.97,
+    "volume": 5882644,
     "avg_volume": 3089148,
     "off_high": -1.7
    },
@@ -65,10 +65,10 @@
     "name": "Baxter International",
     "sector": "Health Care",
     "price": 25.76,
-    "change": 0.04,
+    "change": 0.06,
     "gap": 0.04,
-    "relvol": 2.8,
-    "volume": 9076090,
+    "relvol": 2.85,
+    "volume": 9243481,
     "avg_volume": 6050024,
     "off_high": -14.1
    },
@@ -77,10 +77,10 @@
     "name": "Alexandria Real Estate Equities",
     "sector": "Real Estate",
     "price": 39.4,
-    "change": 2.56,
+    "change": 2.55,
     "gap": 0.03,
-    "relvol": 2.71,
-    "volume": 8955248,
+    "relvol": 2.75,
+    "volume": 9087009,
     "avg_volume": 3617430,
     "off_high": -31.2
    },
@@ -112,23 +112,23 @@
     "symbol": "TEL",
     "name": "TE Connectivity",
     "sector": "Information Technology",
-    "price": 217.94,
-    "change": 1.65,
+    "price": 217.88,
+    "change": 1.62,
     "gap": 0.75,
-    "relvol": 2.33,
-    "volume": 3143798,
+    "relvol": 2.37,
+    "volume": 3198840,
     "avg_volume": 2084968,
-    "off_high": -5.2
+    "off_high": -5.3
    },
    {
     "symbol": "BLK",
     "name": "BlackRock",
     "sector": "Financials",
-    "price": 1117.8,
-    "change": 1.04,
+    "price": 1117.36,
+    "change": 1.0,
     "gap": 0.49,
-    "relvol": 2.29,
-    "volume": 1212925,
+    "relvol": 2.35,
+    "volume": 1239884,
     "avg_volume": 733888,
     "off_high": -10.0
    },
@@ -376,13 +376,25 @@
     "symbol": "APTV",
     "name": "Aptiv",
     "sector": "Consumer Discretionary",
-    "price": 37.59,
-    "change": 3.7,
+    "price": 37.6,
+    "change": 3.72,
     "gap": 1.05,
-    "relvol": 1.71,
-    "volume": 5378719,
+    "relvol": 1.76,
+    "volume": 5516147,
     "avg_volume": 3494020,
     "off_high": -40.3
+   },
+   {
+    "symbol": "BG",
+    "name": "Bunge Global",
+    "sector": "Consumer Staples",
+    "price": 87.49,
+    "change": 0.53,
+    "gap": 0.15,
+    "relvol": 1.7,
+    "volume": 1693821,
+    "avg_volume": 1649504,
+    "off_high": -31.4
    },
    {
     "symbol": "MSFT",
@@ -409,16 +421,16 @@
     "off_high": -15.8
    },
    {
-    "symbol": "BG",
-    "name": "Bunge Global",
-    "sector": "Consumer Staples",
-    "price": 87.5,
-    "change": 0.54,
-    "gap": 0.15,
-    "relvol": 1.65,
-    "volume": 1645196,
-    "avg_volume": 1649504,
-    "off_high": -31.4
+    "symbol": "BXP",
+    "name": "BXP, Inc.",
+    "sector": "Real Estate",
+    "price": 62.99,
+    "change": 0.38,
+    "gap": -0.25,
+    "relvol": 1.67,
+    "volume": 1348838,
+    "avg_volume": 1356318,
+    "off_high": -15.9
    },
    {
     "symbol": "CRWD",
@@ -479,18 +491,6 @@
     "volume": 2304026,
     "avg_volume": 2128948,
     "off_high": -17.5
-   },
-   {
-    "symbol": "BXP",
-    "name": "BXP, Inc.",
-    "sector": "Real Estate",
-    "price": 62.99,
-    "change": 0.38,
-    "gap": -0.25,
-    "relvol": 1.62,
-    "volume": 1313358,
-    "avg_volume": 1356318,
-    "off_high": -15.9
    },
    {
     "symbol": "GM",
@@ -565,6 +565,18 @@
     "off_high": -7.0
    },
    {
+    "symbol": "CMS",
+    "name": "CMS Energy",
+    "sector": "Utilities",
+    "price": 69.1,
+    "change": 0.25,
+    "gap": -0.3,
+    "relvol": 1.54,
+    "volume": 4236576,
+    "avg_volume": 3851716,
+    "off_high": -12.4
+   },
+   {
     "symbol": "HPE",
     "name": "Hewlett Packard Enterprise",
     "sector": "Information Technology",
@@ -589,28 +601,40 @@
     "off_high": -21.6
    },
    {
-    "symbol": "CMS",
-    "name": "CMS Energy",
-    "sector": "Utilities",
-    "price": 69.1,
-    "change": 0.26,
-    "gap": -0.3,
-    "relvol": 1.51,
-    "volume": 4162573,
-    "avg_volume": 3851716,
-    "off_high": -12.4
+    "symbol": "BALL",
+    "name": "Ball Corporation",
+    "sector": "Materials",
+    "price": 62.7,
+    "change": 0.58,
+    "gap": -0.13,
+    "relvol": 1.5,
+    "volume": 2676819,
+    "avg_volume": 2240004,
+    "off_high": -9.9
    },
    {
-    "symbol": "OMC",
-    "name": "Omnicom Group",
-    "sector": "Communication Services",
-    "price": 87.49,
-    "change": 1.39,
-    "gap": 0.74,
+    "symbol": "BRO",
+    "name": "Brown & Brown",
+    "sector": "Financials",
+    "price": 72.81,
+    "change": 0.18,
+    "gap": -0.48,
     "relvol": 1.5,
-    "volume": 3392319,
-    "avg_volume": 2912478,
-    "off_high": -9.4
+    "volume": 2392667,
+    "avg_volume": 2469422,
+    "off_high": -7.7
+   },
+   {
+    "symbol": "CF",
+    "name": "CF Industries",
+    "sector": "Materials",
+    "price": 110.9,
+    "change": 1.79,
+    "gap": -0.39,
+    "relvol": 1.5,
+    "volume": 2665063,
+    "avg_volume": 2193492,
+    "off_high": -21.7
    }
   ],
   "down_busy": [
@@ -690,11 +714,11 @@
     "symbol": "AXP",
     "name": "American Express",
     "sector": "Financials",
-    "price": 299.53,
+    "price": 299.52,
     "change": -0.89,
     "gap": 0.75,
-    "relvol": 2.28,
-    "volume": 5057628,
+    "relvol": 2.33,
+    "volume": 5168803,
     "avg_volume": 2920596,
     "off_high": -17.5
    },
@@ -702,11 +726,11 @@
     "symbol": "BF-B",
     "name": "Brown\u2013Forman",
     "sector": "Consumer Staples",
-    "price": 27.28,
-    "change": -0.29,
+    "price": 27.27,
+    "change": -0.31,
     "gap": -0.48,
-    "relvol": 2.21,
-    "volume": 3797549,
+    "relvol": 2.3,
+    "volume": 3945261,
     "avg_volume": 2672220,
     "off_high": -13.8
    },
@@ -714,11 +738,11 @@
     "symbol": "COR",
     "name": "Cencora",
     "sector": "Health Care",
-    "price": 350.14,
+    "price": 350.12,
     "change": -0.51,
     "gap": 0.0,
-    "relvol": 2.14,
-    "volume": 2399340,
+    "relvol": 2.2,
+    "volume": 2465356,
     "avg_volume": 1397140,
     "off_high": -4.2
    },
@@ -807,6 +831,18 @@
     "off_high": -22.7
    },
    {
+    "symbol": "TT",
+    "name": "Trane Technologies",
+    "sector": "Industrials",
+    "price": 395.65,
+    "change": -0.16,
+    "gap": 0.07,
+    "relvol": 1.91,
+    "volume": 2238679,
+    "avg_volume": 1527570,
+    "off_high": -21.8
+   },
+   {
     "symbol": "TTWO",
     "name": "Take-Two Interactive",
     "sector": "Communication Services",
@@ -819,26 +855,14 @@
     "off_high": -21.1
    },
    {
-    "symbol": "TT",
-    "name": "Trane Technologies",
-    "sector": "Industrials",
-    "price": 395.77,
-    "change": -0.13,
-    "gap": 0.07,
-    "relvol": 1.86,
-    "volume": 2174774,
-    "avg_volume": 1527570,
-    "off_high": -21.8
-   },
-   {
     "symbol": "COF",
     "name": "Capital One",
     "sector": "Financials",
     "price": 170.37,
     "change": -0.34,
     "gap": -0.05,
-    "relvol": 1.62,
-    "volume": 7016221,
+    "relvol": 1.64,
+    "volume": 7128278,
     "avg_volume": 4715576,
     "off_high": -25.3
    },
@@ -853,6 +877,18 @@
     "volume": 3547359,
     "avg_volume": 4570078,
     "off_high": -3.8
+   },
+   {
+    "symbol": "DRI",
+    "name": "Darden Restaurants",
+    "sector": "Consumer Discretionary",
+    "price": 241.65,
+    "change": -1.52,
+    "gap": 0.05,
+    "relvol": 1.6,
+    "volume": 1756676,
+    "avg_volume": 1054348,
+    "off_high": -3.5
    },
    {
     "symbol": "NOW",
@@ -939,16 +975,16 @@
     "off_high": -25.8
    },
    {
-    "symbol": "DRI",
-    "name": "Darden Restaurants",
-    "sector": "Consumer Discretionary",
-    "price": 241.8,
-    "change": -1.45,
-    "gap": 0.05,
+    "symbol": "AOS",
+    "name": "A. O. Smith",
+    "sector": "Industrials",
+    "price": 60.47,
+    "change": -0.64,
+    "gap": -0.05,
     "relvol": 1.55,
-    "volume": 1705615,
-    "avg_volume": 1054348,
-    "off_high": -3.5
+    "volume": 1694275,
+    "avg_volume": 1594758,
+    "off_high": -11.4
    },
    {
     "symbol": "NCLH",
@@ -975,6 +1011,18 @@
     "off_high": -11.1
    },
    {
+    "symbol": "MO",
+    "name": "Altria",
+    "sector": "Consumer Staples",
+    "price": 75.79,
+    "change": -0.79,
+    "gap": -0.47,
+    "relvol": 1.52,
+    "volume": 7851440,
+    "avg_volume": 8239818,
+    "off_high": -5.6
+   },
+   {
     "symbol": "SNDK",
     "name": "Sandisk",
     "sector": "Information Technology",
@@ -985,6 +1033,18 @@
     "volume": 146507643,
     "avg_volume": 102457290,
     "off_high": -68.7
+   },
+   {
+    "symbol": "AWK",
+    "name": "American Water Works",
+    "sector": "Utilities",
+    "price": 151.46,
+    "change": -1.56,
+    "gap": -0.71,
+    "relvol": 1.51,
+    "volume": 2461828,
+    "avg_volume": 2085078,
+    "off_high": -5.6
    },
    {
     "symbol": "TYL",
@@ -1017,10 +1077,10 @@
     "name": "Alexandria Real Estate Equities",
     "sector": "Real Estate",
     "price": 39.4,
-    "change": 2.56,
+    "change": 2.55,
     "gap": 0.03,
-    "relvol": 2.71,
-    "volume": 8955248,
+    "relvol": 2.75,
+    "volume": 9087009,
     "avg_volume": 3617430,
     "off_high": -31.2
    },
@@ -1133,6 +1193,18 @@
     "off_high": -22.7
    },
    {
+    "symbol": "TT",
+    "name": "Trane Technologies",
+    "sector": "Industrials",
+    "price": 395.65,
+    "change": -0.16,
+    "gap": 0.07,
+    "relvol": 1.91,
+    "volume": 2238679,
+    "avg_volume": 1527570,
+    "off_high": -21.8
+   },
+   {
     "symbol": "TTWO",
     "name": "Take-Two Interactive",
     "sector": "Communication Services",
@@ -1143,18 +1215,6 @@
     "volume": 5069465,
     "avg_volume": 4079652,
     "off_high": -21.1
-   },
-   {
-    "symbol": "TT",
-    "name": "Trane Technologies",
-    "sector": "Industrials",
-    "price": 395.77,
-    "change": -0.13,
-    "gap": 0.07,
-    "relvol": 1.86,
-    "volume": 2174774,
-    "avg_volume": 1527570,
-    "off_high": -21.8
    },
    {
     "symbol": "CRH",
@@ -1184,11 +1244,11 @@
     "symbol": "APTV",
     "name": "Aptiv",
     "sector": "Consumer Discretionary",
-    "price": 37.59,
-    "change": 3.7,
+    "price": 37.6,
+    "change": 3.72,
     "gap": 1.05,
-    "relvol": 1.71,
-    "volume": 5378719,
+    "relvol": 1.76,
+    "volume": 5516147,
     "avg_volume": 3494020,
     "off_high": -40.3
    },
@@ -1196,11 +1256,11 @@
     "symbol": "BG",
     "name": "Bunge Global",
     "sector": "Consumer Staples",
-    "price": 87.5,
-    "change": 0.54,
+    "price": 87.49,
+    "change": 0.53,
     "gap": 0.15,
-    "relvol": 1.65,
-    "volume": 1645196,
+    "relvol": 1.7,
+    "volume": 1693821,
     "avg_volume": 1649504,
     "off_high": -31.4
    },
@@ -1211,8 +1271,8 @@
     "price": 170.37,
     "change": -0.34,
     "gap": -0.05,
-    "relvol": 1.62,
-    "volume": 7016221,
+    "relvol": 1.64,
+    "volume": 7128278,
     "avg_volume": 4715576,
     "off_high": -25.3
    },
@@ -1323,6 +1383,18 @@
     "volume": 146507643,
     "avg_volume": 102457290,
     "off_high": -68.7
+   },
+   {
+    "symbol": "CF",
+    "name": "CF Industries",
+    "sector": "Materials",
+    "price": 110.9,
+    "change": 1.79,
+    "gap": -0.39,
+    "relvol": 1.5,
+    "volume": 2665063,
+    "avg_volume": 2193492,
+    "off_high": -21.7
    }
   ],
   "big_gap": [
