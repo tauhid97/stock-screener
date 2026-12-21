@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-21 09:30 ET",
+ "updated": "2026-12-21 09:35 ET",
  "session": "2026-12-21",
- "data_time": "09:30",
- "checked": 459,
+ "data_time": "09:35",
+ "checked": 501,
  "missing": 2,
  "settings": {
   "busy_relvol": 1.5,
@@ -13,91 +13,250 @@
  },
  "most_traded": [
   {
-   "symbol": "MMM",
-   "name": "3M",
-   "price": 185.86,
-   "volume": 0,
-   "change": 0.23
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "price": 143.79,
+   "volume": 74533918,
+   "change": 1.82
   },
   {
-   "symbol": "AOS",
-   "name": "A. O. Smith",
-   "price": 60.65,
-   "volume": 0,
-   "change": -0.35
+   "symbol": "SNDK",
+   "name": "Sandisk",
+   "price": 89.54,
+   "volume": 15771615,
+   "change": -3.01
   },
   {
-   "symbol": "ABT",
-   "name": "Abbott Laboratories",
-   "price": 104.58,
-   "volume": 0,
-   "change": -0.33
+   "symbol": "INTC",
+   "name": "Intel",
+   "price": 57.71,
+   "volume": 6593736,
+   "change": -1.86
   }
  ],
  "lists": {
-  "up_busy": [],
-  "down_busy": [],
-  "beaten_down": [],
-  "big_gap": [
+  "up_busy": [
    {
     "symbol": "VST",
     "name": "Vistra Corp.",
     "sector": "Utilities",
-    "price": 147.32,
-    "change": 5.33,
-    "gap": 5.33,
-    "relvol": 0.0,
-    "volume": 0,
+    "price": 145.19,
+    "change": 3.81,
+    "gap": 4.63,
+    "relvol": 3.27,
+    "volume": 850692,
     "avg_volume": 5833606,
-    "off_high": -14.0
+    "off_high": -15.3
    },
    {
-    "symbol": "GOOGL",
-    "name": "Alphabet Inc. (Class A)",
-    "sector": "Communication Services",
-    "price": 294.57,
-    "change": 4.28,
-    "gap": 4.28,
-    "relvol": 0.0,
-    "volume": 0,
-    "avg_volume": 37321500,
-    "off_high": -23.4
+    "symbol": "CRWD",
+    "name": "CrowdStrike",
+    "sector": "Information Technology",
+    "price": 259.79,
+    "change": 1.82,
+    "gap": 0.76,
+    "relvol": 2.48,
+    "volume": 2726435,
+    "avg_volume": 11226250,
+    "off_high": -9.5
+   },
+   {
+    "symbol": "ZBRA",
+    "name": "Zebra Technologies",
+    "sector": "Information Technology",
+    "price": 333.55,
+    "change": 1.44,
+    "gap": 0.25,
+    "relvol": 2.47,
+    "volume": 24055,
+    "avg_volume": 572230,
+    "off_high": -15.1
+   },
+   {
+    "symbol": "NKE",
+    "name": "Nike, Inc.",
+    "sector": "Consumer Discretionary",
+    "price": 31.95,
+    "change": 0.63,
+    "gap": -0.82,
+    "relvol": 1.79,
+    "volume": 3620274,
+    "avg_volume": 25695776,
+    "off_high": -29.1
+   },
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "sector": "Information Technology",
+    "price": 143.79,
+    "change": 1.82,
+    "gap": 2.68,
+    "relvol": 1.77,
+    "volume": 74533918,
+    "avg_volume": 257252590,
+    "off_high": -40.9
+   },
+   {
+    "symbol": "TWLO",
+    "name": "Twilio",
+    "sector": "Information Technology",
+    "price": 171.01,
+    "change": 1.24,
+    "gap": 0.94,
+    "relvol": 1.72,
+    "volume": 102634,
+    "avg_volume": 2422264,
+    "off_high": -44.6
    },
    {
     "symbol": "GOOG",
     "name": "Alphabet Inc. (Class C)",
     "sector": "Communication Services",
-    "price": 289.89,
-    "change": 4.05,
-    "gap": 4.05,
-    "relvol": 0.0,
-    "volume": 0,
+    "price": 291.95,
+    "change": 4.79,
+    "gap": 4.17,
+    "relvol": 1.67,
+    "volume": 3733618,
     "avg_volume": 24723772,
-    "off_high": -24.1
+    "off_high": -23.5
    },
    {
-    "symbol": "ILMN",
-    "name": "Illumina, Inc.",
-    "sector": "Health Care",
-    "price": 241.0,
-    "change": 3.23,
-    "gap": 3.23,
-    "relvol": 0.0,
-    "volume": 0,
-    "avg_volume": 1898688,
-    "off_high": -22.1
+    "symbol": "AAPL",
+    "name": "Apple Inc.",
+    "sector": "Information Technology",
+    "price": 340.51,
+    "change": 0.81,
+    "gap": -0.46,
+    "relvol": 1.62,
+    "volume": 5457725,
+    "avg_volume": 46972160,
+    "off_high": -5.6
+   }
+  ],
+  "down_busy": [
+   {
+    "symbol": "PAYX",
+    "name": "Paychex",
+    "sector": "Industrials",
+    "price": 108.06,
+    "change": -1.59,
+    "gap": -0.46,
+    "relvol": 1.96,
+    "volume": 173395,
+    "avg_volume": 2695486,
+    "off_high": -15.6
+   },
+   {
+    "symbol": "MAA",
+    "name": "Mid-America Apartment Communities",
+    "sector": "Real Estate",
+    "price": 116.82,
+    "change": -0.15,
+    "gap": 1.09,
+    "relvol": 1.68,
+    "volume": 44268,
+    "avg_volume": 1237074,
+    "off_high": -19.1
+   }
+  ],
+  "beaten_down": [
+   {
+    "symbol": "NKE",
+    "name": "Nike, Inc.",
+    "sector": "Consumer Discretionary",
+    "price": 31.95,
+    "change": 0.63,
+    "gap": -0.82,
+    "relvol": 1.79,
+    "volume": 3620274,
+    "avg_volume": 25695776,
+    "off_high": -29.1
+   },
+   {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "sector": "Information Technology",
+    "price": 143.79,
+    "change": 1.82,
+    "gap": 2.68,
+    "relvol": 1.77,
+    "volume": 74533918,
+    "avg_volume": 257252590,
+    "off_high": -40.9
+   },
+   {
+    "symbol": "TWLO",
+    "name": "Twilio",
+    "sector": "Information Technology",
+    "price": 171.01,
+    "change": 1.24,
+    "gap": 0.94,
+    "relvol": 1.72,
+    "volume": 102634,
+    "avg_volume": 2422264,
+    "off_high": -44.6
+   },
+   {
+    "symbol": "GOOG",
+    "name": "Alphabet Inc. (Class C)",
+    "sector": "Communication Services",
+    "price": 291.95,
+    "change": 4.79,
+    "gap": 4.17,
+    "relvol": 1.67,
+    "volume": 3733618,
+    "avg_volume": 24723772,
+    "off_high": -23.5
+   }
+  ],
+  "big_gap": [
+   {
+    "symbol": "VST",
+    "name": "Vistra Corp.",
+    "sector": "Utilities",
+    "price": 145.19,
+    "change": 3.81,
+    "gap": 4.63,
+    "relvol": 3.27,
+    "volume": 850692,
+    "avg_volume": 5833606,
+    "off_high": -15.3
+   },
+   {
+    "symbol": "GOOGL",
+    "name": "Alphabet Inc. (Class A)",
+    "sector": "Communication Services",
+    "price": 296.04,
+    "change": 4.8,
+    "gap": 4.24,
+    "relvol": 1.31,
+    "volume": 5338730,
+    "avg_volume": 37321500,
+    "off_high": -23.0
+   },
+   {
+    "symbol": "GOOG",
+    "name": "Alphabet Inc. (Class C)",
+    "sector": "Communication Services",
+    "price": 291.95,
+    "change": 4.79,
+    "gap": 4.17,
+    "relvol": 1.67,
+    "volume": 3733618,
+    "avg_volume": 24723772,
+    "off_high": -23.5
    },
    {
     "symbol": "ORCL",
     "name": "Oracle Corporation",
     "sector": "Information Technology",
-    "price": 124.13,
-    "change": 3.05,
-    "gap": 3.05,
-    "relvol": 0.0,
-    "volume": 0,
+    "price": 123.14,
+    "change": 2.22,
+    "gap": 3.45,
+    "relvol": 0.93,
+    "volume": 4580780,
     "avg_volume": 38747302,
-    "off_high": -27.3
+    "off_high": -27.9
    }
   ]
  }
