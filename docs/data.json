@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 16:15 ET",
+ "updated": "2026-12-22 16:20 ET",
  "session": "2026-12-22",
  "data_time": "15:55",
  "checked": 501,
@@ -121,6 +121,18 @@
     "off_high": -0.9
    },
    {
+    "symbol": "WRB",
+    "name": "W. R. Berkley Corporation",
+    "sector": "Financials",
+    "price": 73.87,
+    "change": 1.62,
+    "gap": 1.33,
+    "relvol": 2.25,
+    "volume": 2961265,
+    "avg_volume": 2008260,
+    "off_high": -7.4
+   },
+   {
     "symbol": "META",
     "name": "Meta Platforms",
     "sector": "Communication Services",
@@ -131,18 +143,6 @@
     "volume": 27496664,
     "avg_volume": 19178102,
     "off_high": -6.1
-   },
-   {
-    "symbol": "WRB",
-    "name": "W. R. Berkley Corporation",
-    "sector": "Financials",
-    "price": 73.87,
-    "change": 1.62,
-    "gap": 1.33,
-    "relvol": 2.18,
-    "volume": 2878209,
-    "avg_volume": 2008260,
-    "off_high": -7.4
    },
    {
     "symbol": "TRGP",
@@ -265,6 +265,18 @@
     "off_high": -5.9
    },
    {
+    "symbol": "VEEV",
+    "name": "Veeva Systems",
+    "sector": "Health Care",
+    "price": 273.04,
+    "change": 1.53,
+    "gap": 0.2,
+    "relvol": 1.61,
+    "volume": 1477644,
+    "avg_volume": 1541896,
+    "off_high": -16.2
+   },
+   {
     "symbol": "ADM",
     "name": "Archer Daniels Midland",
     "sector": "Consumer Staples",
@@ -287,18 +299,6 @@
     "volume": 2329857,
     "avg_volume": 3060526,
     "off_high": -13.6
-   },
-   {
-    "symbol": "VEEV",
-    "name": "Veeva Systems",
-    "sector": "Health Care",
-    "price": 273.02,
-    "change": 1.52,
-    "gap": 0.2,
-    "relvol": 1.57,
-    "volume": 1437469,
-    "avg_volume": 1541896,
-    "off_high": -16.2
    },
    {
     "symbol": "HPQ",
@@ -390,11 +390,11 @@
     "symbol": "TPR",
     "name": "Tapestry, Inc.",
     "sector": "Consumer Discretionary",
-    "price": 122.46,
-    "change": -0.55,
+    "price": 122.45,
+    "change": -0.56,
     "gap": 0.23,
-    "relvol": 2.15,
-    "volume": 3619161,
+    "relvol": 2.25,
+    "volume": 3782202,
     "avg_volume": 2699080,
     "off_high": -25.7
    },
@@ -402,11 +402,11 @@
     "symbol": "C",
     "name": "Citigroup",
     "sector": "Financials",
-    "price": 110.43,
-    "change": -0.2,
+    "price": 110.44,
+    "change": -0.19,
     "gap": 0.32,
-    "relvol": 2.04,
-    "volume": 22157678,
+    "relvol": 2.05,
+    "volume": 22360466,
     "avg_volume": 11095512,
     "off_high": -25.3
    },
@@ -474,11 +474,11 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 50.8,
-    "change": -1.42,
+    "price": 50.81,
+    "change": -1.41,
     "gap": -2.12,
-    "relvol": 1.87,
-    "volume": 19001836,
+    "relvol": 1.89,
+    "volume": 19209054,
     "avg_volume": 14227070,
     "off_high": -36.7
    },
@@ -555,6 +555,18 @@
     "off_high": -41.5
    },
    {
+    "symbol": "BX",
+    "name": "Blackstone Inc.",
+    "sector": "Financials",
+    "price": 114.25,
+    "change": -1.18,
+    "gap": -0.67,
+    "relvol": 1.54,
+    "volume": 5575802,
+    "avg_volume": 5214756,
+    "off_high": -24.0
+   },
+   {
     "symbol": "LH",
     "name": "Labcorp",
     "sector": "Health Care",
@@ -565,18 +577,6 @@
     "volume": 711555,
     "avg_volume": 701480,
     "off_high": -2.5
-   },
-   {
-    "symbol": "BX",
-    "name": "Blackstone Inc.",
-    "sector": "Financials",
-    "price": 114.26,
-    "change": -1.17,
-    "gap": -0.67,
-    "relvol": 1.51,
-    "volume": 5460971,
-    "avg_volume": 5214756,
-    "off_high": -23.9
    },
    {
     "symbol": "CNC",
@@ -620,11 +620,11 @@
     "symbol": "TPR",
     "name": "Tapestry, Inc.",
     "sector": "Consumer Discretionary",
-    "price": 122.46,
-    "change": -0.55,
+    "price": 122.45,
+    "change": -0.56,
     "gap": 0.23,
-    "relvol": 2.15,
-    "volume": 3619161,
+    "relvol": 2.25,
+    "volume": 3782202,
     "avg_volume": 2699080,
     "off_high": -25.7
    },
@@ -632,11 +632,11 @@
     "symbol": "C",
     "name": "Citigroup",
     "sector": "Financials",
-    "price": 110.43,
-    "change": -0.2,
+    "price": 110.44,
+    "change": -0.19,
     "gap": 0.32,
-    "relvol": 2.04,
-    "volume": 22157678,
+    "relvol": 2.05,
+    "volume": 22360466,
     "avg_volume": 11095512,
     "off_high": -25.3
    },
@@ -689,6 +689,18 @@
     "off_high": -29.0
    },
    {
+    "symbol": "FCX",
+    "name": "Freeport-McMoRan",
+    "sector": "Materials",
+    "price": 50.81,
+    "change": -1.41,
+    "gap": -2.12,
+    "relvol": 1.89,
+    "volume": 19209054,
+    "avg_volume": 14227070,
+    "off_high": -36.7
+   },
+   {
     "symbol": "DHI",
     "name": "D. R. Horton",
     "sector": "Consumer Discretionary",
@@ -699,18 +711,6 @@
     "volume": 3713962,
     "avg_volume": 2931284,
     "off_high": -23.9
-   },
-   {
-    "symbol": "FCX",
-    "name": "Freeport-McMoRan",
-    "sector": "Materials",
-    "price": 50.8,
-    "change": -1.42,
-    "gap": -2.12,
-    "relvol": 1.87,
-    "volume": 19001836,
-    "avg_volume": 14227070,
-    "off_high": -36.7
    },
    {
     "symbol": "HAL",
@@ -836,13 +836,13 @@
     "symbol": "BX",
     "name": "Blackstone Inc.",
     "sector": "Financials",
-    "price": 114.26,
-    "change": -1.17,
+    "price": 114.25,
+    "change": -1.18,
     "gap": -0.67,
-    "relvol": 1.51,
-    "volume": 5460971,
+    "relvol": 1.54,
+    "volume": 5575802,
     "avg_volume": 5214756,
-    "off_high": -23.9
+    "off_high": -24.0
    }
   ],
   "big_gap": [
@@ -1090,11 +1090,11 @@
     "symbol": "Q",
     "name": "Qnity Electronics",
     "sector": "Information Technology",
-    "price": 109.35,
-    "change": -4.5,
+    "price": 109.31,
+    "change": -4.53,
     "gap": -3.93,
-    "relvol": 0.87,
-    "volume": 1028780,
+    "relvol": 0.91,
+    "volume": 1076220,
     "avg_volume": 2068860,
     "off_high": -35.7
    },
