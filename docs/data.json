@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 16:15 ET",
+ "updated": "2026-12-23 16:20 ET",
  "session": "2026-12-23",
  "data_time": "15:55",
  "checked": 501,
@@ -285,8 +285,8 @@
     "price": 98.79,
     "change": -0.06,
     "gap": 1.57,
-    "relvol": 2.87,
-    "volume": 4231761,
+    "relvol": 2.93,
+    "volume": 4323415,
     "avg_volume": 1764118,
     "off_high": -11.1
    },
@@ -327,6 +327,18 @@
     "off_high": -26.0
    },
    {
+    "symbol": "CNC",
+    "name": "Centene Corporation",
+    "sector": "Health Care",
+    "price": 63.92,
+    "change": -0.36,
+    "gap": -1.25,
+    "relvol": 1.61,
+    "volume": 5788246,
+    "avg_volume": 5518152,
+    "off_high": -18.1
+   },
+   {
     "symbol": "ARES",
     "name": "Ares Management",
     "sector": "Financials",
@@ -349,18 +361,6 @@
     "volume": 43071933,
     "avg_volume": 37740066,
     "off_high": -24.7
-   },
-   {
-    "symbol": "CNC",
-    "name": "Centene Corporation",
-    "sector": "Health Care",
-    "price": 63.93,
-    "change": -0.34,
-    "gap": -1.25,
-    "relvol": 1.56,
-    "volume": 5601949,
-    "avg_volume": 5518152,
-    "off_high": -18.1
    },
    {
     "symbol": "A",
@@ -742,13 +742,13 @@
     "symbol": "JBL",
     "name": "Jabil",
     "sector": "Information Technology",
-    "price": 302.65,
-    "change": -2.83,
+    "price": 302.73,
+    "change": -2.8,
     "gap": -4.59,
-    "relvol": 1.01,
-    "volume": 1457989,
+    "relvol": 1.03,
+    "volume": 1494025,
     "avg_volume": 1366134,
-    "off_high": -21.7
+    "off_high": -21.6
    },
    {
     "symbol": "STX",
@@ -910,11 +910,11 @@
     "symbol": "HUM",
     "name": "Humana",
     "sector": "Health Care",
-    "price": 434.76,
-    "change": -1.17,
+    "price": 434.73,
+    "change": -1.18,
     "gap": -3.39,
-    "relvol": 0.8,
-    "volume": 803595,
+    "relvol": 0.81,
+    "volume": 821518,
     "avg_volume": 1582542,
     "off_high": -6.1
    },
