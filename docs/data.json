@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 13:30 ET",
+ "updated": "2026-12-24 13:35 ET",
  "session": "2026-12-24",
  "data_time": "12:55",
  "checked": 501,
@@ -73,6 +73,18 @@
     "off_high": -3.3
    },
    {
+    "symbol": "KIM",
+    "name": "Kimco Realty",
+    "sector": "Real Estate",
+    "price": 25.04,
+    "change": 0.76,
+    "gap": 0.48,
+    "relvol": 2.28,
+    "volume": 3958208,
+    "avg_volume": 7001966,
+    "off_high": -6.0
+   },
+   {
     "symbol": "WYNN",
     "name": "Wynn Resorts",
     "sector": "Consumer Discretionary",
@@ -109,18 +121,6 @@
     "off_high": -11.3
    },
    {
-    "symbol": "KIM",
-    "name": "Kimco Realty",
-    "sector": "Real Estate",
-    "price": 25.02,
-    "change": 0.7,
-    "gap": 0.48,
-    "relvol": 2.06,
-    "volume": 3578535,
-    "avg_volume": 7001966,
-    "off_high": -6.1
-   },
-   {
     "symbol": "P",
     "name": "Everpure",
     "sector": "Information Technology",
@@ -131,6 +131,30 @@
     "volume": 1549775,
     "avg_volume": 3304746,
     "off_high": -10.2
+   },
+   {
+    "symbol": "TXT",
+    "name": "Textron",
+    "sector": "Industrials",
+    "price": 82.41,
+    "change": 0.02,
+    "gap": 0.0,
+    "relvol": 1.89,
+    "volume": 948081,
+    "avg_volume": 2100856,
+    "off_high": -15.3
+   },
+   {
+    "symbol": "BAX",
+    "name": "Baxter International",
+    "sector": "Health Care",
+    "price": 26.43,
+    "change": 0.11,
+    "gap": 1.17,
+    "relvol": 1.88,
+    "volume": 2385249,
+    "avg_volume": 6107918,
+    "off_high": -11.9
    },
    {
     "symbol": "SOLV",
@@ -167,18 +191,6 @@
     "volume": 274476,
     "avg_volume": 706822,
     "off_high": -1.9
-   },
-   {
-    "symbol": "EXR",
-    "name": "Extra Space Storage",
-    "sector": "Real Estate",
-    "price": 158.88,
-    "change": 0.73,
-    "gap": 0.13,
-    "relvol": 1.7,
-    "volume": 563045,
-    "avg_volume": 1295102,
-    "off_high": -3.0
    },
    {
     "symbol": "ARE",
@@ -265,6 +277,18 @@
     "off_high": -30.6
    },
    {
+    "symbol": "GD",
+    "name": "General Dynamics",
+    "sector": "Industrials",
+    "price": 381.32,
+    "change": 0.57,
+    "gap": 0.2,
+    "relvol": 1.52,
+    "volume": 512057,
+    "avg_volume": 1166222,
+    "off_high": -4.7
+   },
+   {
     "symbol": "IRM",
     "name": "Iron Mountain",
     "sector": "Real Estate",
@@ -275,18 +299,6 @@
     "volume": 744305,
     "avg_volume": 1711192,
     "off_high": -13.6
-   },
-   {
-    "symbol": "TXT",
-    "name": "Textron",
-    "sector": "Industrials",
-    "price": 82.42,
-    "change": 0.04,
-    "gap": 0.0,
-    "relvol": 1.51,
-    "volume": 757274,
-    "avg_volume": 2100856,
-    "off_high": -15.3
    }
   ],
   "down_busy": [
