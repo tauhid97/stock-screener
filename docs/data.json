@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 13:20 ET",
+ "updated": "2026-12-24 13:25 ET",
  "session": "2026-12-24",
  "data_time": "12:55",
  "checked": 501,
@@ -91,22 +91,10 @@
     "price": 105.84,
     "change": 2.06,
     "gap": 0.66,
-    "relvol": 2.07,
-    "volume": 1312017,
+    "relvol": 2.08,
+    "volume": 1313262,
     "avg_volume": 2775112,
     "off_high": -8.5
-   },
-   {
-    "symbol": "KIM",
-    "name": "Kimco Realty",
-    "sector": "Real Estate",
-    "price": 25.02,
-    "change": 0.7,
-    "gap": 0.48,
-    "relvol": 2.07,
-    "volume": 3598612,
-    "avg_volume": 7001966,
-    "off_high": -6.1
    },
    {
     "symbol": "AFL",
@@ -119,6 +107,18 @@
     "volume": 1637978,
     "avg_volume": 2019920,
     "off_high": -11.3
+   },
+   {
+    "symbol": "KIM",
+    "name": "Kimco Realty",
+    "sector": "Real Estate",
+    "price": 25.02,
+    "change": 0.7,
+    "gap": 0.48,
+    "relvol": 2.06,
+    "volume": 3578535,
+    "avg_volume": 7001966,
+    "off_high": -6.1
    },
    {
     "symbol": "P",
@@ -139,8 +139,8 @@
     "price": 90.19,
     "change": 1.61,
     "gap": 0.23,
-    "relvol": 1.86,
-    "volume": 465219,
+    "relvol": 1.87,
+    "volume": 467125,
     "avg_volume": 1135804,
     "off_high": -4.2
    },
@@ -157,28 +157,28 @@
     "off_high": -37.1
    },
    {
-    "symbol": "INVH",
-    "name": "Invitation Homes",
-    "sector": "Real Estate",
-    "price": 28.29,
-    "change": 1.95,
-    "gap": 0.32,
-    "relvol": 1.77,
-    "volume": 2832568,
-    "avg_volume": 6149588,
-    "off_high": -8.4
-   },
-   {
     "symbol": "LH",
     "name": "Labcorp",
     "sector": "Health Care",
-    "price": 381.2,
-    "change": 0.39,
+    "price": 381.27,
+    "change": 0.41,
     "gap": 0.38,
     "relvol": 1.74,
-    "volume": 274804,
+    "volume": 274476,
     "avg_volume": 706822,
-    "off_high": -2.0
+    "off_high": -1.9
+   },
+   {
+    "symbol": "EXR",
+    "name": "Extra Space Storage",
+    "sector": "Real Estate",
+    "price": 158.88,
+    "change": 0.73,
+    "gap": 0.13,
+    "relvol": 1.7,
+    "volume": 563045,
+    "avg_volume": 1295102,
+    "off_high": -3.0
    },
    {
     "symbol": "ARE",
@@ -191,18 +191,6 @@
     "volume": 2271803,
     "avg_volume": 3713362,
     "off_high": -29.9
-   },
-   {
-    "symbol": "EXR",
-    "name": "Extra Space Storage",
-    "sector": "Real Estate",
-    "price": 158.88,
-    "change": 0.73,
-    "gap": 0.13,
-    "relvol": 1.69,
-    "volume": 560731,
-    "avg_volume": 1295102,
-    "off_high": -3.0
    },
    {
     "symbol": "HOOD",
@@ -259,22 +247,10 @@
     "price": 38.71,
     "change": 1.95,
     "gap": 0.55,
-    "relvol": 1.57,
-    "volume": 1558513,
+    "relvol": 1.56,
+    "volume": 1550395,
     "avg_volume": 4200730,
     "off_high": -7.8
-   },
-   {
-    "symbol": "MO",
-    "name": "Altria",
-    "sector": "Consumer Staples",
-    "price": 77.42,
-    "change": 0.77,
-    "gap": 0.29,
-    "relvol": 1.56,
-    "volume": 4065178,
-    "avg_volume": 8207740,
-    "off_high": -3.6
    },
    {
     "symbol": "IEX",
@@ -284,7 +260,7 @@
     "change": 0.57,
     "gap": 0.53,
     "relvol": 1.54,
-    "volume": 290761,
+    "volume": 291585,
     "avg_volume": 752420,
     "off_high": -5.1
    },
@@ -299,18 +275,6 @@
     "volume": 7860804,
     "avg_volume": 18804978,
     "off_high": -30.6
-   },
-   {
-    "symbol": "DOC",
-    "name": "Healthpeak Properties",
-    "sector": "Real Estate",
-    "price": 21.0,
-    "change": 1.6,
-    "gap": 0.24,
-    "relvol": 1.51,
-    "volume": 3039571,
-    "avg_volume": 6357726,
-    "off_high": -8.5
    },
    {
     "symbol": "IRM",
