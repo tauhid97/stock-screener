@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 14:00 ET",
+ "updated": "2026-12-24 14:05 ET",
  "session": "2026-12-24",
  "data_time": "12:55",
  "checked": 501,
@@ -109,30 +109,6 @@
     "off_high": -6.1
    },
    {
-    "symbol": "TXT",
-    "name": "Textron",
-    "sector": "Industrials",
-    "price": 82.41,
-    "change": 0.02,
-    "gap": 0.0,
-    "relvol": 1.89,
-    "volume": 948081,
-    "avg_volume": 2100856,
-    "off_high": -15.3
-   },
-   {
-    "symbol": "BAX",
-    "name": "Baxter International",
-    "sector": "Health Care",
-    "price": 26.43,
-    "change": 0.11,
-    "gap": 1.17,
-    "relvol": 1.88,
-    "volume": 2385249,
-    "avg_volume": 6107918,
-    "off_high": -11.9
-   },
-   {
     "symbol": "SOLV",
     "name": "Solventum",
     "sector": "Health Care",
@@ -208,13 +184,13 @@
     "symbol": "BEN",
     "name": "Franklin Resources",
     "sector": "Financials",
-    "price": 31.41,
-    "change": 0.54,
+    "price": 31.46,
+    "change": 0.7,
     "gap": 0.54,
-    "relvol": 1.63,
-    "volume": 1545938,
+    "relvol": 1.54,
+    "volume": 1388400,
     "avg_volume": 3744226,
-    "off_high": -14.6
+    "off_high": -14.5
    },
    {
     "symbol": "GRMN",
@@ -239,18 +215,6 @@
     "volume": 7860804,
     "avg_volume": 18804978,
     "off_high": -30.6
-   },
-   {
-    "symbol": "GD",
-    "name": "General Dynamics",
-    "sector": "Industrials",
-    "price": 381.32,
-    "change": 0.57,
-    "gap": 0.2,
-    "relvol": 1.52,
-    "volume": 512057,
-    "avg_volume": 1166222,
-    "off_high": -4.7
    },
    {
     "symbol": "ARE",
