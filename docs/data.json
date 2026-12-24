@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24 12:10 ET",
+ "updated": "2026-12-24 12:15 ET",
  "session": "2026-12-24",
- "data_time": "12:10",
+ "data_time": "12:15",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 142.62,
-   "volume": 193037502,
-   "change": 1.28
+   "price": 142.42,
+   "volume": 194625950,
+   "change": 1.14
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 89.18,
-   "volume": 38435032,
-   "change": 2.14
+   "price": 89.14,
+   "volume": 38853499,
+   "change": 2.1
   },
   {
    "symbol": "TSLA",
    "name": "Tesla, Inc.",
-   "price": 394.47,
-   "volume": 28571148,
-   "change": 0.12
+   "price": 394.75,
+   "volume": 28769035,
+   "change": 0.19
   }
  ],
  "lists": {
@@ -40,11 +40,11 @@
     "symbol": "TPR",
     "name": "Tapestry, Inc.",
     "sector": "Consumer Discretionary",
-    "price": 129.97,
-    "change": 5.87,
+    "price": 130.0,
+    "change": 5.9,
     "gap": 1.51,
-    "relvol": 5.03,
-    "volume": 3412614,
+    "relvol": 4.95,
+    "volume": 3437184,
     "avg_volume": 2736790,
     "off_high": -21.1
    },
@@ -52,83 +52,83 @@
     "symbol": "GNRC",
     "name": "Generac",
     "sector": "Industrials",
-    "price": 240.99,
-    "change": 7.05,
+    "price": 241.24,
+    "change": 7.16,
     "gap": 1.63,
-    "relvol": 3.31,
-    "volume": 792775,
+    "relvol": 3.27,
+    "volume": 802018,
     "avg_volume": 1121606,
-    "off_high": -18.4
+    "off_high": -18.3
    },
    {
     "symbol": "UHS",
     "name": "Universal Health Services",
     "sector": "Health Care",
-    "price": 199.25,
-    "change": 1.93,
+    "price": 199.32,
+    "change": 1.97,
     "gap": 0.47,
-    "relvol": 2.01,
-    "volume": 361464,
+    "relvol": 2.02,
+    "volume": 368646,
     "avg_volume": 717722,
-    "off_high": -2.7
+    "off_high": -2.6
    },
    {
     "symbol": "WYNN",
     "name": "Wynn Resorts",
     "sector": "Consumer Discretionary",
-    "price": 81.3,
-    "change": 3.05,
+    "price": 81.36,
+    "change": 3.13,
     "gap": 0.41,
-    "relvol": 1.88,
-    "volume": 698704,
+    "relvol": 1.89,
+    "volume": 716599,
     "avg_volume": 2034688,
-    "off_high": -25.6
-   },
-   {
-    "symbol": "CLX",
-    "name": "Clorox",
-    "sector": "Consumer Staples",
-    "price": 105.94,
-    "change": 2.16,
-    "gap": 0.66,
-    "relvol": 1.71,
-    "volume": 867962,
-    "avg_volume": 2775112,
-    "off_high": -8.4
+    "off_high": -25.5
    },
    {
     "symbol": "TPL",
     "name": "Texas Pacific Land Corporation",
     "sector": "Energy",
-    "price": 280.05,
-    "change": 1.55,
+    "price": 279.8,
+    "change": 1.46,
     "gap": 0.36,
-    "relvol": 1.66,
-    "volume": 210486,
+    "relvol": 1.67,
+    "volume": 215686,
     "avg_volume": 560494,
-    "off_high": -36.9
+    "off_high": -37.0
+   },
+   {
+    "symbol": "CLX",
+    "name": "Clorox",
+    "sector": "Consumer Staples",
+    "price": 105.9,
+    "change": 2.12,
+    "gap": 0.66,
+    "relvol": 1.64,
+    "volume": 881855,
+    "avg_volume": 2775112,
+    "off_high": -8.4
    },
    {
     "symbol": "HOOD",
     "name": "Robinhood Markets",
     "sector": "Financials",
-    "price": 76.69,
-    "change": 1.23,
+    "price": 76.56,
+    "change": 1.05,
     "gap": 4.49,
-    "relvol": 1.63,
-    "volume": 12092475,
+    "relvol": 1.62,
+    "volume": 12238519,
     "avg_volume": 19594186,
-    "off_high": -39.5
+    "off_high": -39.6
    },
    {
     "symbol": "TXT",
     "name": "Textron",
     "sector": "Industrials",
-    "price": 82.59,
+    "price": 82.58,
     "change": 0.24,
     "gap": 0.0,
     "relvol": 1.55,
-    "volume": 629527,
+    "volume": 647205,
     "avg_volume": 2100856,
     "off_high": -15.1
    }
@@ -139,11 +139,11 @@
     "symbol": "TPR",
     "name": "Tapestry, Inc.",
     "sector": "Consumer Discretionary",
-    "price": 129.97,
-    "change": 5.87,
+    "price": 130.0,
+    "change": 5.9,
     "gap": 1.51,
-    "relvol": 5.03,
-    "volume": 3412614,
+    "relvol": 4.95,
+    "volume": 3437184,
     "avg_volume": 2736790,
     "off_high": -21.1
    },
@@ -151,37 +151,37 @@
     "symbol": "WYNN",
     "name": "Wynn Resorts",
     "sector": "Consumer Discretionary",
-    "price": 81.3,
-    "change": 3.05,
+    "price": 81.36,
+    "change": 3.13,
     "gap": 0.41,
-    "relvol": 1.88,
-    "volume": 698704,
+    "relvol": 1.89,
+    "volume": 716599,
     "avg_volume": 2034688,
-    "off_high": -25.6
+    "off_high": -25.5
    },
    {
     "symbol": "TPL",
     "name": "Texas Pacific Land Corporation",
     "sector": "Energy",
-    "price": 280.05,
-    "change": 1.55,
+    "price": 279.8,
+    "change": 1.46,
     "gap": 0.36,
-    "relvol": 1.66,
-    "volume": 210486,
+    "relvol": 1.67,
+    "volume": 215686,
     "avg_volume": 560494,
-    "off_high": -36.9
+    "off_high": -37.0
    },
    {
     "symbol": "HOOD",
     "name": "Robinhood Markets",
     "sector": "Financials",
-    "price": 76.69,
-    "change": 1.23,
+    "price": 76.56,
+    "change": 1.05,
     "gap": 4.49,
-    "relvol": 1.63,
-    "volume": 12092475,
+    "relvol": 1.62,
+    "volume": 12238519,
     "avg_volume": 19594186,
-    "off_high": -39.5
+    "off_high": -39.6
    }
   ],
   "big_gap": [
@@ -189,25 +189,25 @@
     "symbol": "HOOD",
     "name": "Robinhood Markets",
     "sector": "Financials",
-    "price": 76.69,
-    "change": 1.23,
+    "price": 76.56,
+    "change": 1.05,
     "gap": 4.49,
-    "relvol": 1.63,
-    "volume": 12092475,
+    "relvol": 1.62,
+    "volume": 12238519,
     "avg_volume": 19594186,
-    "off_high": -39.5
+    "off_high": -39.6
    },
    {
     "symbol": "COIN",
     "name": "Coinbase",
     "sector": "Financials",
-    "price": 102.38,
-    "change": 4.22,
+    "price": 101.97,
+    "change": 3.81,
     "gap": 3.03,
     "relvol": 1.09,
-    "volume": 4221337,
+    "volume": 4291608,
     "avg_volume": 9381726,
-    "off_high": -50.9
+    "off_high": -51.1
    }
   ]
  }
