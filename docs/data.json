@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24 09:35 ET",
+ "updated": "2026-12-24 09:40 ET",
  "session": "2026-12-24",
- "data_time": "09:35",
- "checked": 500,
+ "data_time": "09:40",
+ "checked": 501,
  "missing": 2,
  "settings": {
   "busy_relvol": 1.5,
@@ -15,77 +15,77 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 141.71,
-   "volume": 14965347,
-   "change": 0.64
+   "price": 141.39,
+   "volume": 18915246,
+   "change": 0.41
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 88.26,
-   "volume": 4954286,
-   "change": 1.08
+   "price": 90.51,
+   "volume": 9221545,
+   "change": 3.66
   },
   {
    "symbol": "INTC",
    "name": "Intel",
-   "price": 57.57,
-   "volume": 3402203,
-   "change": -0.74
+   "price": 57.87,
+   "volume": 4548110,
+   "change": -0.23
   }
  ],
  "lists": {
   "up_busy": [
    {
-    "symbol": "HOOD",
-    "name": "Robinhood Markets",
-    "sector": "Financials",
-    "price": 76.46,
-    "change": 0.92,
-    "gap": 4.49,
-    "relvol": 1.61,
-    "volume": 2445263,
-    "avg_volume": 19594186,
-    "off_high": -39.7
-   },
-   {
     "symbol": "GNRC",
     "name": "Generac",
     "sector": "Industrials",
-    "price": 231.01,
-    "change": 2.62,
+    "price": 233.12,
+    "change": 3.55,
     "gap": 2.39,
-    "relvol": 1.5,
-    "volume": 41071,
+    "relvol": 1.82,
+    "volume": 66214,
     "avg_volume": 1121606,
-    "off_high": -21.8
+    "off_high": -21.1
+   },
+   {
+    "symbol": "HOOD",
+    "name": "Robinhood Markets",
+    "sector": "Financials",
+    "price": 76.07,
+    "change": 0.41,
+    "gap": 4.49,
+    "relvol": 1.82,
+    "volume": 3290531,
+    "avg_volume": 19594186,
+    "off_high": -40.0
    }
   ],
   "down_busy": [],
   "beaten_down": [
    {
-    "symbol": "HOOD",
-    "name": "Robinhood Markets",
-    "sector": "Financials",
-    "price": 76.46,
-    "change": 0.92,
-    "gap": 4.49,
-    "relvol": 1.61,
-    "volume": 2445263,
-    "avg_volume": 19594186,
-    "off_high": -39.7
-   },
-   {
     "symbol": "GNRC",
     "name": "Generac",
     "sector": "Industrials",
-    "price": 231.01,
-    "change": 2.62,
+    "price": 233.12,
+    "change": 3.55,
     "gap": 2.39,
-    "relvol": 1.5,
-    "volume": 41071,
+    "relvol": 1.82,
+    "volume": 66214,
     "avg_volume": 1121606,
-    "off_high": -21.8
+    "off_high": -21.1
+   },
+   {
+    "symbol": "HOOD",
+    "name": "Robinhood Markets",
+    "sector": "Financials",
+    "price": 76.07,
+    "change": 0.41,
+    "gap": 4.49,
+    "relvol": 1.82,
+    "volume": 3290531,
+    "avg_volume": 19594186,
+    "off_high": -40.0
    }
   ],
   "big_gap": [
@@ -93,25 +93,25 @@
     "symbol": "HOOD",
     "name": "Robinhood Markets",
     "sector": "Financials",
-    "price": 76.46,
-    "change": 0.92,
+    "price": 76.07,
+    "change": 0.41,
     "gap": 4.49,
-    "relvol": 1.61,
-    "volume": 2445263,
+    "relvol": 1.82,
+    "volume": 3290531,
     "avg_volume": 19594186,
-    "off_high": -39.7
+    "off_high": -40.0
    },
    {
     "symbol": "COIN",
     "name": "Coinbase",
     "sector": "Financials",
-    "price": 100.21,
-    "change": 2.01,
+    "price": 100.46,
+    "change": 2.27,
     "gap": 3.03,
-    "relvol": 0.87,
-    "volume": 771653,
+    "relvol": 0.93,
+    "volume": 944737,
     "avg_volume": 9381726,
-    "off_high": -51.9
+    "off_high": -51.8
    }
   ]
  }
