@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 13:40 ET",
+ "updated": "2026-12-24 13:45 ET",
  "session": "2026-12-24",
  "data_time": "12:55",
  "checked": 501,
@@ -95,18 +95,6 @@
     "volume": 536098,
     "avg_volume": 1135804,
     "off_high": -4.2
-   },
-   {
-    "symbol": "CLX",
-    "name": "Clorox",
-    "sector": "Consumer Staples",
-    "price": 105.84,
-    "change": 2.06,
-    "gap": 0.66,
-    "relvol": 2.08,
-    "volume": 1313262,
-    "avg_volume": 2775112,
-    "off_high": -8.5
    },
    {
     "symbol": "P",
@@ -217,6 +205,18 @@
     "off_high": -0.2
    },
    {
+    "symbol": "CLX",
+    "name": "Clorox",
+    "sector": "Consumer Staples",
+    "price": 106.18,
+    "change": 2.39,
+    "gap": 0.66,
+    "relvol": 1.63,
+    "volume": 990586,
+    "avg_volume": 2775112,
+    "off_high": -8.2
+   },
+   {
     "symbol": "BEN",
     "name": "Franklin Resources",
     "sector": "Financials",
@@ -227,18 +227,6 @@
     "volume": 1545938,
     "avg_volume": 3744226,
     "off_high": -14.6
-   },
-   {
-    "symbol": "NOC",
-    "name": "Northrop Grumman",
-    "sector": "Industrials",
-    "price": 582.24,
-    "change": 0.63,
-    "gap": 0.17,
-    "relvol": 1.62,
-    "volume": 387163,
-    "avg_volume": 905906,
-    "off_high": -2.3
    },
    {
     "symbol": "GRMN",
@@ -287,18 +275,6 @@
     "volume": 1840400,
     "avg_volume": 3713362,
     "off_high": -30.1
-   },
-   {
-    "symbol": "IRM",
-    "name": "Iron Mountain",
-    "sector": "Real Estate",
-    "price": 115.56,
-    "change": 0.43,
-    "gap": 0.31,
-    "relvol": 1.51,
-    "volume": 744305,
-    "avg_volume": 1711192,
-    "off_high": -13.6
    }
   ],
   "down_busy": [
