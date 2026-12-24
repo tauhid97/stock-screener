@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 13:05 ET",
+ "updated": "2026-12-24 13:10 ET",
  "session": "2026-12-24",
  "data_time": "12:55",
  "checked": 501,
@@ -157,6 +157,18 @@
     "off_high": -8.7
    },
    {
+    "symbol": "LH",
+    "name": "Labcorp",
+    "sector": "Health Care",
+    "price": 381.2,
+    "change": 0.39,
+    "gap": 0.38,
+    "relvol": 1.74,
+    "volume": 274804,
+    "avg_volume": 706822,
+    "off_high": -2.0
+   },
+   {
     "symbol": "EXR",
     "name": "Extra Space Storage",
     "sector": "Real Estate",
@@ -251,6 +263,18 @@
     "volume": 4070411,
     "avg_volume": 8207740,
     "off_high": -3.6
+   },
+   {
+    "symbol": "IEX",
+    "name": "IDEX Corporation",
+    "sector": "Industrials",
+    "price": 231.2,
+    "change": 0.47,
+    "gap": 0.53,
+    "relvol": 1.54,
+    "volume": 290761,
+    "avg_volume": 752420,
+    "off_high": -5.2
    },
    {
     "symbol": "DOC",
