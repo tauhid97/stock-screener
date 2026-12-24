@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24 12:35 ET",
+ "updated": "2026-12-24 12:40 ET",
  "session": "2026-12-24",
- "data_time": "12:35",
+ "data_time": "12:40",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 142.21,
-   "volume": 199213002,
-   "change": 0.99
+   "price": 141.9,
+   "volume": 200662035,
+   "change": 0.78
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 88.44,
-   "volume": 40914014,
-   "change": 1.29
+   "price": 88.29,
+   "volume": 41540312,
+   "change": 1.12
   },
   {
    "symbol": "TSLA",
    "name": "Tesla, Inc.",
-   "price": 394.54,
-   "volume": 29398495,
-   "change": 0.13
+   "price": 394.1,
+   "volume": 29590151,
+   "change": 0.02
   }
  ],
  "lists": {
@@ -40,23 +40,23 @@
     "symbol": "TPR",
     "name": "Tapestry, Inc.",
     "sector": "Consumer Discretionary",
-    "price": 130.44,
-    "change": 6.25,
+    "price": 130.05,
+    "change": 5.94,
     "gap": 1.51,
-    "relvol": 4.8,
-    "volume": 3590247,
+    "relvol": 4.76,
+    "volume": 3617310,
     "avg_volume": 2736790,
-    "off_high": -20.9
+    "off_high": -21.1
    },
    {
     "symbol": "GNRC",
     "name": "Generac",
     "sector": "Industrials",
-    "price": 240.83,
-    "change": 6.98,
+    "price": 240.82,
+    "change": 6.97,
     "gap": 1.63,
     "relvol": 3.36,
-    "volume": 884861,
+    "volume": 898839,
     "avg_volume": 1121606,
     "off_high": -18.5
    },
@@ -64,23 +64,23 @@
     "symbol": "UHS",
     "name": "Universal Health Services",
     "sector": "Health Care",
-    "price": 199.25,
-    "change": 1.93,
+    "price": 197.71,
+    "change": 1.14,
     "gap": 0.47,
-    "relvol": 2.06,
-    "volume": 409708,
+    "relvol": 2.11,
+    "volume": 426448,
     "avg_volume": 717722,
-    "off_high": -2.7
+    "off_high": -3.4
    },
    {
     "symbol": "WYNN",
     "name": "Wynn Resorts",
     "sector": "Consumer Discretionary",
-    "price": 81.29,
-    "change": 3.05,
+    "price": 81.24,
+    "change": 2.98,
     "gap": 0.41,
     "relvol": 1.86,
-    "volume": 771741,
+    "volume": 784889,
     "avg_volume": 2034688,
     "off_high": -25.6
    },
@@ -88,23 +88,23 @@
     "symbol": "ARE",
     "name": "Alexandria Real Estate Equities",
     "sector": "Real Estate",
-    "price": 39.9,
-    "change": 1.27,
+    "price": 39.89,
+    "change": 1.24,
     "gap": 0.41,
-    "relvol": 1.71,
-    "volume": 1752287,
+    "relvol": 1.69,
+    "volume": 1772881,
     "avg_volume": 3713362,
-    "off_high": -30.3
+    "off_high": -30.4
    },
    {
     "symbol": "TPL",
     "name": "Texas Pacific Land Corporation",
     "sector": "Energy",
-    "price": 279.83,
-    "change": 1.47,
+    "price": 279.93,
+    "change": 1.5,
     "gap": 0.36,
-    "relvol": 1.64,
-    "volume": 232836,
+    "relvol": 1.65,
+    "volume": 238306,
     "avg_volume": 560494,
     "off_high": -37.0
    },
@@ -112,25 +112,25 @@
     "symbol": "CLX",
     "name": "Clorox",
     "sector": "Consumer Staples",
-    "price": 106.21,
-    "change": 2.42,
+    "price": 106.32,
+    "change": 2.52,
     "gap": 0.66,
-    "relvol": 1.59,
-    "volume": 939847,
+    "relvol": 1.6,
+    "volume": 959640,
     "avg_volume": 2775112,
-    "off_high": -8.2
+    "off_high": -8.1
    },
    {
     "symbol": "HOOD",
     "name": "Robinhood Markets",
     "sector": "Financials",
-    "price": 76.41,
-    "change": 0.86,
+    "price": 76.34,
+    "change": 0.77,
     "gap": 4.49,
-    "relvol": 1.58,
-    "volume": 12731794,
+    "relvol": 1.57,
+    "volume": 12847408,
     "avg_volume": 19594186,
-    "off_high": -39.7
+    "off_high": -39.8
    }
   ],
   "down_busy": [],
@@ -139,23 +139,23 @@
     "symbol": "TPR",
     "name": "Tapestry, Inc.",
     "sector": "Consumer Discretionary",
-    "price": 130.44,
-    "change": 6.25,
+    "price": 130.05,
+    "change": 5.94,
     "gap": 1.51,
-    "relvol": 4.8,
-    "volume": 3590247,
+    "relvol": 4.76,
+    "volume": 3617310,
     "avg_volume": 2736790,
-    "off_high": -20.9
+    "off_high": -21.1
    },
    {
     "symbol": "WYNN",
     "name": "Wynn Resorts",
     "sector": "Consumer Discretionary",
-    "price": 81.29,
-    "change": 3.05,
+    "price": 81.24,
+    "change": 2.98,
     "gap": 0.41,
     "relvol": 1.86,
-    "volume": 771741,
+    "volume": 784889,
     "avg_volume": 2034688,
     "off_high": -25.6
    },
@@ -163,23 +163,23 @@
     "symbol": "ARE",
     "name": "Alexandria Real Estate Equities",
     "sector": "Real Estate",
-    "price": 39.9,
-    "change": 1.27,
+    "price": 39.89,
+    "change": 1.24,
     "gap": 0.41,
-    "relvol": 1.71,
-    "volume": 1752287,
+    "relvol": 1.69,
+    "volume": 1772881,
     "avg_volume": 3713362,
-    "off_high": -30.3
+    "off_high": -30.4
    },
    {
     "symbol": "TPL",
     "name": "Texas Pacific Land Corporation",
     "sector": "Energy",
-    "price": 279.83,
-    "change": 1.47,
+    "price": 279.93,
+    "change": 1.5,
     "gap": 0.36,
-    "relvol": 1.64,
-    "volume": 232836,
+    "relvol": 1.65,
+    "volume": 238306,
     "avg_volume": 560494,
     "off_high": -37.0
    },
@@ -187,13 +187,13 @@
     "symbol": "HOOD",
     "name": "Robinhood Markets",
     "sector": "Financials",
-    "price": 76.41,
-    "change": 0.86,
+    "price": 76.34,
+    "change": 0.77,
     "gap": 4.49,
-    "relvol": 1.58,
-    "volume": 12731794,
+    "relvol": 1.57,
+    "volume": 12847408,
     "avg_volume": 19594186,
-    "off_high": -39.7
+    "off_high": -39.8
    }
   ],
   "big_gap": [
@@ -201,23 +201,23 @@
     "symbol": "HOOD",
     "name": "Robinhood Markets",
     "sector": "Financials",
-    "price": 76.41,
-    "change": 0.86,
+    "price": 76.34,
+    "change": 0.77,
     "gap": 4.49,
-    "relvol": 1.58,
-    "volume": 12731794,
+    "relvol": 1.57,
+    "volume": 12847408,
     "avg_volume": 19594186,
-    "off_high": -39.7
+    "off_high": -39.8
    },
    {
     "symbol": "COIN",
     "name": "Coinbase",
     "sector": "Financials",
-    "price": 101.94,
-    "change": 3.77,
+    "price": 101.78,
+    "change": 3.61,
     "gap": 3.03,
     "relvol": 1.11,
-    "volume": 4589460,
+    "volume": 4648453,
     "avg_volume": 9381726,
     "off_high": -51.1
    }
