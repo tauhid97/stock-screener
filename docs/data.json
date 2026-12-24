@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24 09:30 ET",
+ "updated": "2026-12-24 09:35 ET",
  "session": "2026-12-24",
- "data_time": "09:30",
- "checked": 461,
+ "data_time": "09:35",
+ "checked": 500,
  "missing": 2,
  "settings": {
   "busy_relvol": 1.5,
@@ -13,31 +13,106 @@
  },
  "most_traded": [
   {
-   "symbol": "MMM",
-   "name": "3M",
-   "price": 185.72,
-   "volume": 0,
-   "change": 0.13
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "price": 141.71,
+   "volume": 14965347,
+   "change": 0.64
   },
   {
-   "symbol": "AOS",
-   "name": "A. O. Smith",
-   "price": 61.4,
-   "volume": 0,
-   "change": 0.25
+   "symbol": "SNDK",
+   "name": "Sandisk",
+   "price": 88.26,
+   "volume": 4954286,
+   "change": 1.08
   },
   {
-   "symbol": "ABT",
-   "name": "Abbott Laboratories",
-   "price": 107.15,
-   "volume": 0,
-   "change": 0.36
+   "symbol": "INTC",
+   "name": "Intel",
+   "price": 57.57,
+   "volume": 3402203,
+   "change": -0.74
   }
  ],
  "lists": {
-  "up_busy": [],
+  "up_busy": [
+   {
+    "symbol": "HOOD",
+    "name": "Robinhood Markets",
+    "sector": "Financials",
+    "price": 76.46,
+    "change": 0.92,
+    "gap": 4.49,
+    "relvol": 1.61,
+    "volume": 2445263,
+    "avg_volume": 19594186,
+    "off_high": -39.7
+   },
+   {
+    "symbol": "GNRC",
+    "name": "Generac",
+    "sector": "Industrials",
+    "price": 231.01,
+    "change": 2.62,
+    "gap": 2.39,
+    "relvol": 1.5,
+    "volume": 41071,
+    "avg_volume": 1121606,
+    "off_high": -21.8
+   }
+  ],
   "down_busy": [],
-  "beaten_down": [],
-  "big_gap": []
+  "beaten_down": [
+   {
+    "symbol": "HOOD",
+    "name": "Robinhood Markets",
+    "sector": "Financials",
+    "price": 76.46,
+    "change": 0.92,
+    "gap": 4.49,
+    "relvol": 1.61,
+    "volume": 2445263,
+    "avg_volume": 19594186,
+    "off_high": -39.7
+   },
+   {
+    "symbol": "GNRC",
+    "name": "Generac",
+    "sector": "Industrials",
+    "price": 231.01,
+    "change": 2.62,
+    "gap": 2.39,
+    "relvol": 1.5,
+    "volume": 41071,
+    "avg_volume": 1121606,
+    "off_high": -21.8
+   }
+  ],
+  "big_gap": [
+   {
+    "symbol": "HOOD",
+    "name": "Robinhood Markets",
+    "sector": "Financials",
+    "price": 76.46,
+    "change": 0.92,
+    "gap": 4.49,
+    "relvol": 1.61,
+    "volume": 2445263,
+    "avg_volume": 19594186,
+    "off_high": -39.7
+   },
+   {
+    "symbol": "COIN",
+    "name": "Coinbase",
+    "sector": "Financials",
+    "price": 100.21,
+    "change": 2.01,
+    "gap": 3.03,
+    "relvol": 0.87,
+    "volume": 771653,
+    "avg_volume": 9381726,
+    "off_high": -51.9
+   }
+  ]
  }
 }
