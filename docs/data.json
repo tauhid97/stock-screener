@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 13:35 ET",
+ "updated": "2026-12-24 13:40 ET",
  "session": "2026-12-24",
  "data_time": "12:55",
  "checked": 501,
@@ -73,18 +73,6 @@
     "off_high": -3.3
    },
    {
-    "symbol": "KIM",
-    "name": "Kimco Realty",
-    "sector": "Real Estate",
-    "price": 25.04,
-    "change": 0.76,
-    "gap": 0.48,
-    "relvol": 2.28,
-    "volume": 3958208,
-    "avg_volume": 7001966,
-    "off_high": -6.0
-   },
-   {
     "symbol": "WYNN",
     "name": "Wynn Resorts",
     "sector": "Consumer Discretionary",
@@ -95,6 +83,18 @@
     "volume": 968815,
     "avg_volume": 2034688,
     "off_high": -26.0
+   },
+   {
+    "symbol": "SOLV",
+    "name": "Solventum",
+    "sector": "Health Care",
+    "price": 90.23,
+    "change": 1.64,
+    "gap": 0.23,
+    "relvol": 2.14,
+    "volume": 536098,
+    "avg_volume": 1135804,
+    "off_high": -4.2
    },
    {
     "symbol": "CLX",
@@ -109,18 +109,6 @@
     "off_high": -8.5
    },
    {
-    "symbol": "AFL",
-    "name": "Aflac",
-    "sector": "Financials",
-    "price": 116.3,
-    "change": 0.89,
-    "gap": 0.5,
-    "relvol": 2.06,
-    "volume": 1637978,
-    "avg_volume": 2019920,
-    "off_high": -11.3
-   },
-   {
     "symbol": "P",
     "name": "Everpure",
     "sector": "Information Technology",
@@ -131,6 +119,18 @@
     "volume": 1549775,
     "avg_volume": 3304746,
     "off_high": -10.2
+   },
+   {
+    "symbol": "KIM",
+    "name": "Kimco Realty",
+    "sector": "Real Estate",
+    "price": 25.03,
+    "change": 0.72,
+    "gap": 0.48,
+    "relvol": 1.99,
+    "volume": 3329408,
+    "avg_volume": 7001966,
+    "off_high": -6.1
    },
    {
     "symbol": "TXT",
@@ -157,18 +157,6 @@
     "off_high": -11.9
    },
    {
-    "symbol": "SOLV",
-    "name": "Solventum",
-    "sector": "Health Care",
-    "price": 90.19,
-    "change": 1.61,
-    "gap": 0.23,
-    "relvol": 1.87,
-    "volume": 467125,
-    "avg_volume": 1135804,
-    "off_high": -4.2
-   },
-   {
     "symbol": "TPL",
     "name": "Texas Pacific Land Corporation",
     "sector": "Energy",
@@ -193,18 +181,6 @@
     "off_high": -1.9
    },
    {
-    "symbol": "ARE",
-    "name": "Alexandria Real Estate Equities",
-    "sector": "Real Estate",
-    "price": 40.16,
-    "change": 1.93,
-    "gap": 0.41,
-    "relvol": 1.69,
-    "volume": 2271803,
-    "avg_volume": 3713362,
-    "off_high": -29.9
-   },
-   {
     "symbol": "HOOD",
     "name": "Robinhood Markets",
     "sector": "Financials",
@@ -215,6 +191,18 @@
     "volume": 14270396,
     "avg_volume": 19594186,
     "off_high": -39.5
+   },
+   {
+    "symbol": "BF-B",
+    "name": "Brown\u2013Forman",
+    "sector": "Consumer Staples",
+    "price": 27.75,
+    "change": 1.46,
+    "gap": 0.07,
+    "relvol": 1.67,
+    "volume": 1048821,
+    "avg_volume": 2567784,
+    "off_high": -12.3
    },
    {
     "symbol": "DPZ",
@@ -253,16 +241,16 @@
     "off_high": -2.3
    },
    {
-    "symbol": "IEX",
-    "name": "IDEX Corporation",
-    "sector": "Industrials",
-    "price": 231.42,
-    "change": 0.57,
-    "gap": 0.53,
-    "relvol": 1.54,
-    "volume": 291585,
-    "avg_volume": 752420,
-    "off_high": -5.1
+    "symbol": "GRMN",
+    "name": "Garmin",
+    "sector": "Consumer Discretionary",
+    "price": 285.71,
+    "change": 1.53,
+    "gap": 0.27,
+    "relvol": 1.53,
+    "volume": 285281,
+    "avg_volume": 837790,
+    "off_high": -9.1
    },
    {
     "symbol": "HPE",
@@ -287,6 +275,18 @@
     "volume": 512057,
     "avg_volume": 1166222,
     "off_high": -4.7
+   },
+   {
+    "symbol": "ARE",
+    "name": "Alexandria Real Estate Equities",
+    "sector": "Real Estate",
+    "price": 40.02,
+    "change": 1.57,
+    "gap": 0.41,
+    "relvol": 1.51,
+    "volume": 1840400,
+    "avg_volume": 3713362,
+    "off_high": -30.1
    },
    {
     "symbol": "IRM",
@@ -353,18 +353,6 @@
     "off_high": -37.1
    },
    {
-    "symbol": "ARE",
-    "name": "Alexandria Real Estate Equities",
-    "sector": "Real Estate",
-    "price": 40.16,
-    "change": 1.93,
-    "gap": 0.41,
-    "relvol": 1.69,
-    "volume": 2271803,
-    "avg_volume": 3713362,
-    "off_high": -29.9
-   },
-   {
     "symbol": "HOOD",
     "name": "Robinhood Markets",
     "sector": "Financials",
@@ -387,6 +375,18 @@
     "volume": 7860804,
     "avg_volume": 18804978,
     "off_high": -30.6
+   },
+   {
+    "symbol": "ARE",
+    "name": "Alexandria Real Estate Equities",
+    "sector": "Real Estate",
+    "price": 40.02,
+    "change": 1.57,
+    "gap": 0.41,
+    "relvol": 1.51,
+    "volume": 1840400,
+    "avg_volume": 3713362,
+    "off_high": -30.1
    }
   ],
   "big_gap": [
