@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 13:50 ET",
+ "updated": "2026-12-24 13:55 ET",
  "session": "2026-12-24",
  "data_time": "12:55",
  "checked": 501,
@@ -85,18 +85,6 @@
     "off_high": -26.0
    },
    {
-    "symbol": "SOLV",
-    "name": "Solventum",
-    "sector": "Health Care",
-    "price": 90.23,
-    "change": 1.64,
-    "gap": 0.23,
-    "relvol": 2.14,
-    "volume": 536098,
-    "avg_volume": 1135804,
-    "off_high": -4.2
-   },
-   {
     "symbol": "P",
     "name": "Everpure",
     "sector": "Information Technology",
@@ -145,6 +133,18 @@
     "off_high": -11.9
    },
    {
+    "symbol": "SOLV",
+    "name": "Solventum",
+    "sector": "Health Care",
+    "price": 90.45,
+    "change": 1.89,
+    "gap": 0.23,
+    "relvol": 1.8,
+    "volume": 431026,
+    "avg_volume": 1135804,
+    "off_high": -3.9
+   },
+   {
     "symbol": "TPL",
     "name": "Texas Pacific Land Corporation",
     "sector": "Energy",
@@ -179,18 +179,6 @@
     "volume": 14270396,
     "avg_volume": 19594186,
     "off_high": -39.5
-   },
-   {
-    "symbol": "BF-B",
-    "name": "Brown\u2013Forman",
-    "sector": "Consumer Staples",
-    "price": 27.75,
-    "change": 1.46,
-    "gap": 0.07,
-    "relvol": 1.67,
-    "volume": 1048821,
-    "avg_volume": 2567784,
-    "off_high": -12.3
    },
    {
     "symbol": "DPZ",
