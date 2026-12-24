@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24 09:40 ET",
+ "updated": "2026-12-24 09:45 ET",
  "session": "2026-12-24",
- "data_time": "09:40",
+ "data_time": "09:45",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 141.39,
-   "volume": 18915246,
-   "change": 0.41
+   "price": 142.21,
+   "volume": 21779403,
+   "change": 1.0
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 90.51,
-   "volume": 9221545,
-   "change": 3.66
+   "price": 90.7,
+   "volume": 12460016,
+   "change": 3.88
   },
   {
-   "symbol": "INTC",
-   "name": "Intel",
-   "price": 57.87,
-   "volume": 4548110,
-   "change": -0.23
+   "symbol": "TSLA",
+   "name": "Tesla, Inc.",
+   "price": 395.15,
+   "volume": 6682277,
+   "change": 0.29
   }
  ],
  "lists": {
@@ -40,25 +40,37 @@
     "symbol": "GNRC",
     "name": "Generac",
     "sector": "Industrials",
-    "price": 233.12,
-    "change": 3.55,
+    "price": 234.71,
+    "change": 4.26,
     "gap": 2.39,
-    "relvol": 1.82,
-    "volume": 66214,
+    "relvol": 2.28,
+    "volume": 106676,
     "avg_volume": 1121606,
-    "off_high": -21.1
+    "off_high": -20.5
    },
    {
     "symbol": "HOOD",
     "name": "Robinhood Markets",
     "sector": "Financials",
-    "price": 76.07,
-    "change": 0.41,
+    "price": 76.36,
+    "change": 0.79,
     "gap": 4.49,
-    "relvol": 1.82,
-    "volume": 3290531,
+    "relvol": 2.0,
+    "volume": 4136776,
     "avg_volume": 19594186,
-    "off_high": -40.0
+    "off_high": -39.8
+   },
+   {
+    "symbol": "TPR",
+    "name": "Tapestry, Inc.",
+    "sector": "Consumer Discretionary",
+    "price": 127.18,
+    "change": 3.6,
+    "gap": 1.64,
+    "relvol": 1.56,
+    "volume": 222900,
+    "avg_volume": 2736790,
+    "off_high": -22.8
    }
   ],
   "down_busy": [],
@@ -67,25 +79,37 @@
     "symbol": "GNRC",
     "name": "Generac",
     "sector": "Industrials",
-    "price": 233.12,
-    "change": 3.55,
+    "price": 234.71,
+    "change": 4.26,
     "gap": 2.39,
-    "relvol": 1.82,
-    "volume": 66214,
+    "relvol": 2.28,
+    "volume": 106676,
     "avg_volume": 1121606,
-    "off_high": -21.1
+    "off_high": -20.5
    },
    {
     "symbol": "HOOD",
     "name": "Robinhood Markets",
     "sector": "Financials",
-    "price": 76.07,
-    "change": 0.41,
+    "price": 76.36,
+    "change": 0.79,
     "gap": 4.49,
-    "relvol": 1.82,
-    "volume": 3290531,
+    "relvol": 2.0,
+    "volume": 4136776,
     "avg_volume": 19594186,
-    "off_high": -40.0
+    "off_high": -39.8
+   },
+   {
+    "symbol": "TPR",
+    "name": "Tapestry, Inc.",
+    "sector": "Consumer Discretionary",
+    "price": 127.18,
+    "change": 3.6,
+    "gap": 1.64,
+    "relvol": 1.56,
+    "volume": 222900,
+    "avg_volume": 2736790,
+    "off_high": -22.8
    }
   ],
   "big_gap": [
@@ -93,25 +117,25 @@
     "symbol": "HOOD",
     "name": "Robinhood Markets",
     "sector": "Financials",
-    "price": 76.07,
-    "change": 0.41,
+    "price": 76.36,
+    "change": 0.79,
     "gap": 4.49,
-    "relvol": 1.82,
-    "volume": 3290531,
+    "relvol": 2.0,
+    "volume": 4136776,
     "avg_volume": 19594186,
-    "off_high": -40.0
+    "off_high": -39.8
    },
    {
     "symbol": "COIN",
     "name": "Coinbase",
     "sector": "Financials",
-    "price": 100.46,
-    "change": 2.27,
+    "price": 101.1,
+    "change": 2.92,
     "gap": 3.03,
     "relvol": 0.93,
-    "volume": 944737,
+    "volume": 1051090,
     "avg_volume": 9381726,
-    "off_high": -51.8
+    "off_high": -51.5
    }
   ]
  }
