@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 14:30 ET",
+ "updated": "2026-12-24 14:35 ET",
  "session": "2026-12-24",
  "data_time": "12:55",
  "checked": 501,
@@ -129,7 +129,7 @@
     "gap": 4.49,
     "relvol": 1.68,
     "volume": 14270396,
-    "avg_volume": 19594186,
+    "avg_volume": 19595354,
     "off_high": -39.5
    },
    {
@@ -189,7 +189,7 @@
     "gap": 0.44,
     "relvol": 1.53,
     "volume": 7860804,
-    "avg_volume": 18804978,
+    "avg_volume": 18805270,
     "off_high": -30.6
    },
    {
@@ -215,7 +215,7 @@
     "gap": 1.26,
     "relvol": 1.95,
     "volume": 41821883,
-    "avg_volume": 36658462,
+    "avg_volume": 36660198,
     "off_high": -9.1
    }
   ],
@@ -253,7 +253,7 @@
     "gap": 4.49,
     "relvol": 1.68,
     "volume": 14270396,
-    "avg_volume": 19594186,
+    "avg_volume": 19595354,
     "off_high": -39.5
    },
    {
@@ -277,7 +277,7 @@
     "gap": 0.44,
     "relvol": 1.53,
     "volume": 7860804,
-    "avg_volume": 18804978,
+    "avg_volume": 18805270,
     "off_high": -30.6
    },
    {
@@ -303,7 +303,7 @@
     "gap": 4.49,
     "relvol": 1.68,
     "volume": 14270396,
-    "avg_volume": 19594186,
+    "avg_volume": 19595354,
     "off_high": -39.5
    },
    {
@@ -315,7 +315,7 @@
     "gap": 3.03,
     "relvol": 1.21,
     "volume": 5248750,
-    "avg_volume": 9381726,
+    "avg_volume": 9381996,
     "off_high": -51.2
    }
   ]
