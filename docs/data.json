@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 14:05 ET",
+ "updated": "2026-12-24 14:10 ET",
  "session": "2026-12-24",
  "data_time": "12:55",
  "checked": 501,
@@ -121,18 +121,6 @@
     "off_high": -3.9
    },
    {
-    "symbol": "LH",
-    "name": "Labcorp",
-    "sector": "Health Care",
-    "price": 381.27,
-    "change": 0.41,
-    "gap": 0.38,
-    "relvol": 1.74,
-    "volume": 274476,
-    "avg_volume": 706822,
-    "off_high": -1.9
-   },
-   {
     "symbol": "HOOD",
     "name": "Robinhood Markets",
     "sector": "Financials",
@@ -191,18 +179,6 @@
     "volume": 1388400,
     "avg_volume": 3744226,
     "off_high": -14.5
-   },
-   {
-    "symbol": "GRMN",
-    "name": "Garmin",
-    "sector": "Consumer Discretionary",
-    "price": 285.71,
-    "change": 1.53,
-    "gap": 0.27,
-    "relvol": 1.53,
-    "volume": 285281,
-    "avg_volume": 837790,
-    "off_high": -9.1
    },
    {
     "symbol": "HPE",
