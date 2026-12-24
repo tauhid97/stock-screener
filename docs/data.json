@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 13:55 ET",
+ "updated": "2026-12-24 14:00 ET",
  "session": "2026-12-24",
  "data_time": "12:55",
  "checked": 501,
@@ -40,13 +40,13 @@
     "symbol": "TPR",
     "name": "Tapestry, Inc.",
     "sector": "Consumer Discretionary",
-    "price": 129.87,
-    "change": 5.79,
+    "price": 129.98,
+    "change": 5.88,
     "gap": 1.51,
-    "relvol": 5.19,
-    "volume": 4148194,
+    "relvol": 4.82,
+    "volume": 3720317,
     "avg_volume": 2736790,
-    "off_high": -21.2
+    "off_high": -21.1
    },
    {
     "symbol": "GNRC",
@@ -64,13 +64,13 @@
     "symbol": "UHS",
     "name": "Universal Health Services",
     "sector": "Health Care",
-    "price": 198.05,
-    "change": 1.31,
+    "price": 197.49,
+    "change": 1.03,
     "gap": 0.47,
-    "relvol": 2.98,
-    "volume": 644021,
+    "relvol": 2.28,
+    "volume": 475102,
     "avg_volume": 717722,
-    "off_high": -3.3
+    "off_high": -3.5
    },
    {
     "symbol": "WYNN",
@@ -145,18 +145,6 @@
     "off_high": -3.9
    },
    {
-    "symbol": "TPL",
-    "name": "Texas Pacific Land Corporation",
-    "sector": "Energy",
-    "price": 279.46,
-    "change": 1.33,
-    "gap": 0.36,
-    "relvol": 1.78,
-    "volume": 280617,
-    "avg_volume": 560494,
-    "off_high": -37.1
-   },
-   {
     "symbol": "LH",
     "name": "Labcorp",
     "sector": "Health Care",
@@ -191,6 +179,18 @@
     "volume": 303243,
     "avg_volume": 683886,
     "off_high": -0.2
+   },
+   {
+    "symbol": "TPL",
+    "name": "Texas Pacific Land Corporation",
+    "sector": "Energy",
+    "price": 279.58,
+    "change": 1.38,
+    "gap": 0.36,
+    "relvol": 1.67,
+    "volume": 246538,
+    "avg_volume": 560494,
+    "off_high": -37.0
    },
    {
     "symbol": "CLX",
@@ -284,13 +284,13 @@
     "symbol": "TPR",
     "name": "Tapestry, Inc.",
     "sector": "Consumer Discretionary",
-    "price": 129.87,
-    "change": 5.79,
+    "price": 129.98,
+    "change": 5.88,
     "gap": 1.51,
-    "relvol": 5.19,
-    "volume": 4148194,
+    "relvol": 4.82,
+    "volume": 3720317,
     "avg_volume": 2736790,
-    "off_high": -21.2
+    "off_high": -21.1
    },
    {
     "symbol": "WYNN",
@@ -305,18 +305,6 @@
     "off_high": -26.0
    },
    {
-    "symbol": "TPL",
-    "name": "Texas Pacific Land Corporation",
-    "sector": "Energy",
-    "price": 279.46,
-    "change": 1.33,
-    "gap": 0.36,
-    "relvol": 1.78,
-    "volume": 280617,
-    "avg_volume": 560494,
-    "off_high": -37.1
-   },
-   {
     "symbol": "HOOD",
     "name": "Robinhood Markets",
     "sector": "Financials",
@@ -327,6 +315,18 @@
     "volume": 14270396,
     "avg_volume": 19594186,
     "off_high": -39.5
+   },
+   {
+    "symbol": "TPL",
+    "name": "Texas Pacific Land Corporation",
+    "sector": "Energy",
+    "price": 279.58,
+    "change": 1.38,
+    "gap": 0.36,
+    "relvol": 1.67,
+    "volume": 246538,
+    "avg_volume": 560494,
+    "off_high": -37.0
    },
    {
     "symbol": "HPE",
