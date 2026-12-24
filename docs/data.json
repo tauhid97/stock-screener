@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24 10:45 ET",
+ "updated": "2026-12-24 10:50 ET",
  "session": "2026-12-24",
- "data_time": "10:45",
+ "data_time": "10:50",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 142.12,
-   "volume": 161673663,
-   "change": 0.93
+   "price": 142.24,
+   "volume": 162993586,
+   "change": 1.01
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 89.51,
-   "volume": 27210016,
-   "change": 2.51
+   "price": 89.46,
+   "volume": 27839566,
+   "change": 2.46
   },
   {
    "symbol": "TSLA",
    "name": "Tesla, Inc.",
-   "price": 394.41,
-   "volume": 16444220,
-   "change": 0.1
+   "price": 394.48,
+   "volume": 16677085,
+   "change": 0.12
   }
  ],
  "lists": {
@@ -40,61 +40,61 @@
     "symbol": "GNRC",
     "name": "Generac",
     "sector": "Industrials",
-    "price": 239.0,
-    "change": 6.17,
+    "price": 239.54,
+    "change": 6.41,
     "gap": 1.63,
-    "relvol": 3.41,
-    "volume": 477667,
+    "relvol": 3.31,
+    "volume": 491979,
     "avg_volume": 1121606,
-    "off_high": -19.1
+    "off_high": -18.9
    },
    {
     "symbol": "TPR",
     "name": "Tapestry, Inc.",
     "sector": "Consumer Discretionary",
-    "price": 129.11,
-    "change": 5.17,
+    "price": 129.24,
+    "change": 5.27,
     "gap": 1.51,
-    "relvol": 3.17,
-    "volume": 1275803,
+    "relvol": 3.1,
+    "volume": 1302190,
     "avg_volume": 2736790,
-    "off_high": -21.7
+    "off_high": -21.6
    },
    {
     "symbol": "HOOD",
     "name": "Robinhood Markets",
     "sector": "Financials",
-    "price": 76.85,
-    "change": 1.44,
+    "price": 76.44,
+    "change": 0.89,
     "gap": 4.49,
-    "relvol": 1.94,
-    "volume": 9272832,
+    "relvol": 1.92,
+    "volume": 9512531,
     "avg_volume": 19594186,
-    "off_high": -39.4
+    "off_high": -39.7
    },
    {
     "symbol": "BAX",
     "name": "Baxter International",
     "sector": "Health Care",
-    "price": 26.52,
-    "change": 0.47,
+    "price": 26.55,
+    "change": 0.57,
     "gap": 1.17,
-    "relvol": 1.86,
-    "volume": 1037752,
+    "relvol": 1.78,
+    "volume": 1059866,
     "avg_volume": 6107918,
-    "off_high": -11.6
+    "off_high": -11.5
    },
    {
     "symbol": "UHS",
     "name": "Universal Health Services",
     "sector": "Health Care",
-    "price": 201.11,
-    "change": 2.88,
+    "price": 201.17,
+    "change": 2.91,
     "gap": 0.47,
-    "relvol": 1.79,
-    "volume": 170656,
+    "relvol": 1.73,
+    "volume": 181134,
     "avg_volume": 717722,
-    "off_high": -1.8
+    "off_high": -1.7
    }
   ],
   "down_busy": [],
@@ -103,25 +103,25 @@
     "symbol": "TPR",
     "name": "Tapestry, Inc.",
     "sector": "Consumer Discretionary",
-    "price": 129.11,
-    "change": 5.17,
+    "price": 129.24,
+    "change": 5.27,
     "gap": 1.51,
-    "relvol": 3.17,
-    "volume": 1275803,
+    "relvol": 3.1,
+    "volume": 1302190,
     "avg_volume": 2736790,
-    "off_high": -21.7
+    "off_high": -21.6
    },
    {
     "symbol": "HOOD",
     "name": "Robinhood Markets",
     "sector": "Financials",
-    "price": 76.85,
-    "change": 1.44,
+    "price": 76.44,
+    "change": 0.89,
     "gap": 4.49,
-    "relvol": 1.94,
-    "volume": 9272832,
+    "relvol": 1.92,
+    "volume": 9512531,
     "avg_volume": 19594186,
-    "off_high": -39.4
+    "off_high": -39.7
    }
   ],
   "big_gap": [
@@ -129,23 +129,23 @@
     "symbol": "HOOD",
     "name": "Robinhood Markets",
     "sector": "Financials",
-    "price": 76.85,
-    "change": 1.44,
+    "price": 76.44,
+    "change": 0.89,
     "gap": 4.49,
-    "relvol": 1.94,
-    "volume": 9272832,
+    "relvol": 1.92,
+    "volume": 9512531,
     "avg_volume": 19594186,
-    "off_high": -39.4
+    "off_high": -39.7
    },
    {
     "symbol": "COIN",
     "name": "Coinbase",
     "sector": "Financials",
-    "price": 102.0,
-    "change": 3.84,
+    "price": 102.01,
+    "change": 3.85,
     "gap": 3.03,
-    "relvol": 1.15,
-    "volume": 2830699,
+    "relvol": 1.17,
+    "volume": 2998326,
     "avg_volume": 9381726,
     "off_high": -51.0
    }
