@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-28 09:45 ET",
+ "updated": "2026-12-28 09:50 ET",
  "session": "2026-12-28",
- "data_time": "09:45",
+ "data_time": "09:50",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 138.57,
-   "volume": 37071455,
-   "change": -2.3
+   "price": 138.37,
+   "volume": 39387008,
+   "change": -2.44
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 84.15,
-   "volume": 16214525,
-   "change": -3.78
+   "price": 84.35,
+   "volume": 17814005,
+   "change": -3.56
   },
   {
    "symbol": "INTC",
    "name": "Intel",
-   "price": 56.45,
-   "volume": 9007593,
-   "change": -1.09
+   "price": 56.08,
+   "volume": 10142319,
+   "change": -1.74
   }
  ],
  "lists": {
@@ -40,11 +40,11 @@
     "symbol": "RMD",
     "name": "ResMed",
     "sector": "Health Care",
-    "price": 244.07,
+    "price": 244.06,
     "change": 0.35,
     "gap": -0.14,
-    "relvol": 3.89,
-    "volume": 153308,
+    "relvol": 3.58,
+    "volume": 158076,
     "avg_volume": 1252236,
     "off_high": -4.5
    },
@@ -52,25 +52,49 @@
     "symbol": "TGT",
     "name": "Target Corporation",
     "sector": "Consumer Staples",
-    "price": 163.51,
-    "change": 3.52,
-    "gap": 1.53,
-    "relvol": 1.74,
-    "volume": 520150,
+    "price": 163.04,
+    "change": 3.23,
+    "gap": 1.46,
+    "relvol": 2.12,
+    "volume": 715974,
     "avg_volume": 4235992,
-    "off_high": -9.6
+    "off_high": -9.9
+   },
+   {
+    "symbol": "LII",
+    "name": "Lennox International",
+    "sector": "Industrials",
+    "price": 356.96,
+    "change": 0.11,
+    "gap": 0.0,
+    "relvol": 2.0,
+    "volume": 59608,
+    "avg_volume": 767812,
+    "off_high": -39.2
+   },
+   {
+    "symbol": "CHTR",
+    "name": "Charter Communications",
+    "sector": "Communication Services",
+    "price": 185.08,
+    "change": 0.33,
+    "gap": 0.49,
+    "relvol": 1.56,
+    "volume": 218260,
+    "avg_volume": 3061266,
+    "off_high": -0.8
    },
    {
     "symbol": "LMT",
     "name": "Lockheed Martin",
     "sector": "Industrials",
-    "price": 628.75,
-    "change": 0.63,
-    "gap": 1.12,
-    "relvol": 1.63,
-    "volume": 83746,
+    "price": 629.91,
+    "change": 0.82,
+    "gap": 0.96,
+    "relvol": 1.52,
+    "volume": 90442,
     "avg_volume": 1341416,
-    "off_high": -4.3
+    "off_high": -4.1
    }
   ],
   "down_busy": [
@@ -78,124 +102,125 @@
     "symbol": "NCLH",
     "name": "Norwegian Cruise Line Holdings",
     "sector": "Consumer Discretionary",
-    "price": 17.51,
-    "change": -5.07,
-    "gap": -3.04,
-    "relvol": 2.13,
-    "volume": 2525595,
+    "price": 17.58,
+    "change": -4.73,
+    "gap": -2.87,
+    "relvol": 2.11,
+    "volume": 2834919,
     "avg_volume": 18006130,
-    "off_high": -19.5
+    "off_high": -19.2
    }
   ],
-  "beaten_down": [],
+  "beaten_down": [
+   {
+    "symbol": "LII",
+    "name": "Lennox International",
+    "sector": "Industrials",
+    "price": 356.96,
+    "change": 0.11,
+    "gap": 0.0,
+    "relvol": 2.0,
+    "volume": 59608,
+    "avg_volume": 767812,
+    "off_high": -39.2
+   }
+  ],
   "big_gap": [
    {
     "symbol": "SNDK",
     "name": "Sandisk",
     "sector": "Information Technology",
-    "price": 84.15,
-    "change": -3.78,
+    "price": 84.35,
+    "change": -3.56,
     "gap": -4.57,
     "relvol": 0.81,
-    "volume": 16214525,
+    "volume": 17814005,
     "avg_volume": 103635402,
-    "off_high": -70.5
+    "off_high": -70.4
    },
    {
     "symbol": "SMCI",
     "name": "Supermicro",
     "sector": "Information Technology",
-    "price": 26.73,
-    "change": -3.43,
+    "price": 26.61,
+    "change": -3.87,
     "gap": -4.44,
-    "relvol": 1.14,
-    "volume": 4495043,
+    "relvol": 1.06,
+    "volume": 4782958,
     "avg_volume": 39897346,
-    "off_high": -41.6
+    "off_high": -41.9
    },
    {
     "symbol": "COIN",
     "name": "Coinbase",
     "sector": "Financials",
-    "price": 97.67,
-    "change": -3.99,
+    "price": 97.35,
+    "change": -4.29,
     "gap": -4.41,
-    "relvol": 1.18,
-    "volume": 1351631,
+    "relvol": 1.21,
+    "volume": 1517449,
     "avg_volume": 9358124,
-    "off_high": -53.1
+    "off_high": -53.3
    },
    {
     "symbol": "MU",
     "name": "Micron Technology",
     "sector": "Information Technology",
-    "price": 735.3,
-    "change": -3.27,
+    "price": 734.45,
+    "change": -3.39,
     "gap": -4.17,
-    "relvol": 1.11,
-    "volume": 7984548,
+    "relvol": 1.06,
+    "volume": 8366166,
     "avg_volume": 35277776,
-    "off_high": -37.1
+    "off_high": -37.2
    },
    {
     "symbol": "RCL",
     "name": "Royal Caribbean Group",
     "sector": "Consumer Discretionary",
-    "price": 299.95,
-    "change": -3.07,
+    "price": 300.6,
+    "change": -2.86,
     "gap": -3.78,
-    "relvol": 1.2,
-    "volume": 330508,
+    "relvol": 1.15,
+    "volume": 355634,
     "avg_volume": 1996934,
-    "off_high": -13.3
+    "off_high": -13.1
    },
    {
     "symbol": "MRNA",
     "name": "Moderna",
     "sector": "Health Care",
-    "price": 234.5,
-    "change": -6.52,
+    "price": 233.26,
+    "change": -7.01,
     "gap": -3.43,
-    "relvol": 0.62,
-    "volume": 1305037,
+    "relvol": 0.65,
+    "volume": 1490157,
     "avg_volume": 12248010,
-    "off_high": -17.0
-   },
-   {
-    "symbol": "HOOD",
-    "name": "Robinhood Markets",
-    "sector": "Financials",
-    "price": 74.68,
-    "change": -2.55,
-    "gap": -3.22,
-    "relvol": 0.72,
-    "volume": 1704950,
-    "avg_volume": 19435130,
-    "off_high": -41.1
+    "off_high": -17.4
    },
    {
     "symbol": "CCL",
     "name": "Carnival Corporation",
     "sector": "Consumer Discretionary",
-    "price": 29.74,
-    "change": -2.52,
-    "gap": -3.18,
-    "relvol": 1.26,
-    "volume": 2799568,
+    "price": 29.85,
+    "change": -2.16,
+    "gap": -3.31,
+    "relvol": 1.25,
+    "volume": 3102234,
     "avg_volume": 18716512,
-    "off_high": -6.4
+    "off_high": -6.0
    },
    {
-    "symbol": "NCLH",
-    "name": "Norwegian Cruise Line Holdings",
-    "sector": "Consumer Discretionary",
-    "price": 17.51,
-    "change": -5.07,
-    "gap": -3.04,
-    "relvol": 2.13,
-    "volume": 2525595,
-    "avg_volume": 18006130,
-    "off_high": -19.5
+    "symbol": "HOOD",
+    "name": "Robinhood Markets",
+    "sector": "Financials",
+    "price": 74.59,
+    "change": -2.67,
+    "gap": -3.22,
+    "relvol": 0.69,
+    "volume": 1837964,
+    "avg_volume": 19435130,
+    "off_high": -41.1
    }
   ]
  }
