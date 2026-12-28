@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 16:00 ET",
+ "updated": "2026-12-28 16:05 ET",
  "session": "2026-12-28",
  "data_time": "15:55",
  "checked": 501,
@@ -43,8 +43,8 @@
     "price": 130.84,
     "change": 0.75,
     "gap": -0.51,
-    "relvol": 4.82,
-    "volume": 8741245,
+    "relvol": 4.81,
+    "volume": 8720663,
     "avg_volume": 2757036,
     "off_high": -20.6
    },
@@ -52,13 +52,13 @@
     "symbol": "TGT",
     "name": "Target Corporation",
     "sector": "Consumer Staples",
-    "price": 162.32,
-    "change": 2.77,
+    "price": 162.23,
+    "change": 2.71,
     "gap": 1.46,
-    "relvol": 2.58,
-    "volume": 6445601,
+    "relvol": 2.62,
+    "volume": 6556705,
     "avg_volume": 4235992,
-    "off_high": -10.2
+    "off_high": -10.3
    },
    {
     "symbol": "SYY",
@@ -67,8 +67,8 @@
     "price": 79.43,
     "change": 1.08,
     "gap": 0.27,
-    "relvol": 2.12,
-    "volume": 5452999,
+    "relvol": 2.11,
+    "volume": 5446140,
     "avg_volume": 3715680,
     "off_high": -8.3
    },
@@ -79,8 +79,8 @@
     "price": 180.21,
     "change": 3.13,
     "gap": 0.0,
-    "relvol": 2.06,
-    "volume": 2828905,
+    "relvol": 2.05,
+    "volume": 2824574,
     "avg_volume": 2040524,
     "off_high": -5.4
    },
@@ -92,7 +92,7 @@
     "change": 1.07,
     "gap": -0.68,
     "relvol": 1.96,
-    "volume": 756376,
+    "volume": 754855,
     "avg_volume": 558702,
     "off_high": -36.5
    },
@@ -104,7 +104,7 @@
     "change": 0.71,
     "gap": -0.12,
     "relvol": 1.81,
-    "volume": 11998158,
+    "volume": 12020622,
     "avg_volume": 9611020,
     "off_high": -12.3
    },
@@ -116,7 +116,7 @@
     "change": 0.05,
     "gap": 0.32,
     "relvol": 1.78,
-    "volume": 6145867,
+    "volume": 6132688,
     "avg_volume": 7118376,
     "off_high": -4.9
    },
@@ -128,7 +128,7 @@
     "change": 0.04,
     "gap": 0.48,
     "relvol": 1.73,
-    "volume": 2581098,
+    "volume": 2582253,
     "avg_volume": 2800174,
     "off_high": -3.0
    },
@@ -140,7 +140,7 @@
     "change": 2.53,
     "gap": 0.1,
     "relvol": 1.58,
-    "volume": 3393205,
+    "volume": 3389371,
     "avg_volume": 3167460,
     "off_high": -11.7
    },
@@ -152,7 +152,7 @@
     "change": 0.77,
     "gap": 0.47,
     "relvol": 1.56,
-    "volume": 2501030,
+    "volume": 2497114,
     "avg_volume": 2059632,
     "off_high": -21.2
    },
@@ -176,7 +176,7 @@
     "change": 0.33,
     "gap": -1.37,
     "relvol": 1.51,
-    "volume": 6864786,
+    "volume": 6861246,
     "avg_volume": 6796768,
     "off_high": -26.7
    }
@@ -186,11 +186,11 @@
     "symbol": "STZ",
     "name": "Constellation Brands",
     "sector": "Consumer Staples",
-    "price": 130.98,
-    "change": -2.17,
+    "price": 130.9,
+    "change": -2.23,
     "gap": -0.66,
-    "relvol": 3.55,
-    "volume": 5781905,
+    "relvol": 3.62,
+    "volume": 5895115,
     "avg_volume": 2045050,
     "off_high": -12.4
    },
@@ -202,7 +202,7 @@
     "change": -3.09,
     "gap": -3.12,
     "relvol": 3.03,
-    "volume": 39775139,
+    "volume": 39736766,
     "avg_volume": 18006130,
     "off_high": -17.8
    },
@@ -210,13 +210,25 @@
     "symbol": "PG",
     "name": "Procter & Gamble",
     "sector": "Consumer Staples",
-    "price": 175.51,
-    "change": -0.55,
+    "price": 175.35,
+    "change": -0.65,
     "gap": 0.07,
-    "relvol": 1.97,
-    "volume": 10412333,
+    "relvol": 2.0,
+    "volume": 10593496,
     "avg_volume": 9836088,
-    "off_high": -1.5
+    "off_high": -1.6
+   },
+   {
+    "symbol": "WAB",
+    "name": "Wabtec",
+    "sector": "Industrials",
+    "price": 290.21,
+    "change": -0.21,
+    "gap": -0.01,
+    "relvol": 1.95,
+    "volume": 990248,
+    "avg_volume": 1003204,
+    "off_high": -5.8
    },
    {
     "symbol": "CLX",
@@ -225,22 +237,10 @@
     "price": 103.88,
     "change": -1.85,
     "gap": -0.54,
-    "relvol": 1.95,
-    "volume": 2591657,
+    "relvol": 1.94,
+    "volume": 2589499,
     "avg_volume": 2746692,
     "off_high": -10.2
-   },
-   {
-    "symbol": "WAB",
-    "name": "Wabtec",
-    "sector": "Industrials",
-    "price": 290.01,
-    "change": -0.28,
-    "gap": -0.01,
-    "relvol": 1.93,
-    "volume": 980573,
-    "avg_volume": 1003204,
-    "off_high": -5.8
    },
    {
     "symbol": "FITB",
@@ -249,8 +249,8 @@
     "price": 47.22,
     "change": -0.12,
     "gap": -0.25,
-    "relvol": 1.88,
-    "volume": 8451967,
+    "relvol": 1.87,
+    "volume": 8429650,
     "avg_volume": 6762964,
     "off_high": -20.6
    },
@@ -261,8 +261,8 @@
     "price": 63.77,
     "change": -0.53,
     "gap": -0.11,
-    "relvol": 1.71,
-    "volume": 3682584,
+    "relvol": 1.7,
+    "volume": 3677034,
     "avg_volume": 4167938,
     "off_high": -22.2
    },
@@ -274,7 +274,7 @@
     "change": -0.26,
     "gap": 0.05,
     "relvol": 1.58,
-    "volume": 7255625,
+    "volume": 7253397,
     "avg_volume": 6304352,
     "off_high": -8.8
    }
@@ -287,8 +287,8 @@
     "price": 130.84,
     "change": 0.75,
     "gap": -0.51,
-    "relvol": 4.82,
-    "volume": 8741245,
+    "relvol": 4.81,
+    "volume": 8720663,
     "avg_volume": 2757036,
     "off_high": -20.6
    },
@@ -300,7 +300,7 @@
     "change": 1.07,
     "gap": -0.68,
     "relvol": 1.96,
-    "volume": 756376,
+    "volume": 754855,
     "avg_volume": 558702,
     "off_high": -36.5
    },
@@ -311,8 +311,8 @@
     "price": 47.22,
     "change": -0.12,
     "gap": -0.25,
-    "relvol": 1.88,
-    "volume": 8451967,
+    "relvol": 1.87,
+    "volume": 8429650,
     "avg_volume": 6762964,
     "off_high": -20.6
    },
@@ -323,8 +323,8 @@
     "price": 63.77,
     "change": -0.53,
     "gap": -0.11,
-    "relvol": 1.71,
-    "volume": 3682584,
+    "relvol": 1.7,
+    "volume": 3677034,
     "avg_volume": 4167938,
     "off_high": -22.2
    },
@@ -336,7 +336,7 @@
     "change": 0.77,
     "gap": 0.47,
     "relvol": 1.56,
-    "volume": 2501030,
+    "volume": 2497114,
     "avg_volume": 2059632,
     "off_high": -21.2
    },
@@ -348,7 +348,7 @@
     "change": 0.33,
     "gap": -1.37,
     "relvol": 1.51,
-    "volume": 6864786,
+    "volume": 6861246,
     "avg_volume": 6796768,
     "off_high": -26.7
    }
@@ -406,11 +406,11 @@
     "symbol": "RCL",
     "name": "Royal Caribbean Group",
     "sector": "Consumer Discretionary",
-    "price": 302.17,
-    "change": -2.35,
+    "price": 302.4,
+    "change": -2.28,
     "gap": -3.78,
-    "relvol": 1.33,
-    "volume": 3933754,
+    "relvol": 1.34,
+    "volume": 3968315,
     "avg_volume": 1996934,
     "off_high": -12.6
    },
@@ -418,11 +418,11 @@
     "symbol": "MRNA",
     "name": "Moderna",
     "sector": "Health Care",
-    "price": 234.82,
-    "change": -6.39,
+    "price": 234.78,
+    "change": -6.41,
     "gap": -3.43,
-    "relvol": 0.95,
-    "volume": 8077688,
+    "relvol": 0.96,
+    "volume": 8192087,
     "avg_volume": 12248010,
     "off_high": -16.9
    },
@@ -434,7 +434,7 @@
     "change": -1.93,
     "gap": -3.31,
     "relvol": 0.77,
-    "volume": 13645303,
+    "volume": 13641351,
     "avg_volume": 18716512,
     "off_high": -5.8
    },
@@ -458,7 +458,7 @@
     "change": -3.09,
     "gap": -3.12,
     "relvol": 3.03,
-    "volume": 39775139,
+    "volume": 39736766,
     "avg_volume": 18006130,
     "off_high": -17.8
    }
