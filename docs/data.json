@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 16:05 ET",
+ "updated": "2026-12-28 16:10 ET",
  "session": "2026-12-28",
  "data_time": "15:55",
  "checked": 501,
@@ -43,8 +43,8 @@
     "price": 130.84,
     "change": 0.75,
     "gap": -0.51,
-    "relvol": 4.81,
-    "volume": 8720663,
+    "relvol": 4.8,
+    "volume": 8703060,
     "avg_volume": 2757036,
     "off_high": -20.6
    },
@@ -55,8 +55,8 @@
     "price": 162.23,
     "change": 2.71,
     "gap": 1.46,
-    "relvol": 2.62,
-    "volume": 6556705,
+    "relvol": 2.6,
+    "volume": 6508204,
     "avg_volume": 4235992,
     "off_high": -10.3
    },
@@ -68,7 +68,7 @@
     "change": 1.08,
     "gap": 0.27,
     "relvol": 2.11,
-    "volume": 5446140,
+    "volume": 5445690,
     "avg_volume": 3715680,
     "off_high": -8.3
    },
@@ -80,7 +80,7 @@
     "change": 3.13,
     "gap": 0.0,
     "relvol": 2.05,
-    "volume": 2824574,
+    "volume": 2818832,
     "avg_volume": 2040524,
     "off_high": -5.4
    },
@@ -91,8 +91,8 @@
     "price": 282.15,
     "change": 1.07,
     "gap": -0.68,
-    "relvol": 1.96,
-    "volume": 754855,
+    "relvol": 1.95,
+    "volume": 752501,
     "avg_volume": 558702,
     "off_high": -36.5
    },
@@ -104,7 +104,7 @@
     "change": 0.71,
     "gap": -0.12,
     "relvol": 1.81,
-    "volume": 12020622,
+    "volume": 12020793,
     "avg_volume": 9611020,
     "off_high": -12.3
    },
@@ -115,8 +115,8 @@
     "price": 94.43,
     "change": 0.05,
     "gap": 0.32,
-    "relvol": 1.78,
-    "volume": 6132688,
+    "relvol": 1.77,
+    "volume": 6130257,
     "avg_volume": 7118376,
     "off_high": -4.9
    },
@@ -128,7 +128,7 @@
     "change": 0.04,
     "gap": 0.48,
     "relvol": 1.73,
-    "volume": 2582253,
+    "volume": 2578524,
     "avg_volume": 2800174,
     "off_high": -3.0
    },
@@ -140,7 +140,7 @@
     "change": 2.53,
     "gap": 0.1,
     "relvol": 1.58,
-    "volume": 3389371,
+    "volume": 3374315,
     "avg_volume": 3167460,
     "off_high": -11.7
    },
@@ -152,7 +152,7 @@
     "change": 0.77,
     "gap": 0.47,
     "relvol": 1.56,
-    "volume": 2497114,
+    "volume": 2493096,
     "avg_volume": 2059632,
     "off_high": -21.2
    },
@@ -175,8 +175,8 @@
     "price": 36.73,
     "change": 0.33,
     "gap": -1.37,
-    "relvol": 1.51,
-    "volume": 6861246,
+    "relvol": 1.5,
+    "volume": 6830202,
     "avg_volume": 6796768,
     "off_high": -26.7
    }
@@ -189,8 +189,8 @@
     "price": 130.9,
     "change": -2.23,
     "gap": -0.66,
-    "relvol": 3.62,
-    "volume": 5895115,
+    "relvol": 3.61,
+    "volume": 5874810,
     "avg_volume": 2045050,
     "off_high": -12.4
    },
@@ -202,7 +202,7 @@
     "change": -3.09,
     "gap": -3.12,
     "relvol": 3.03,
-    "volume": 39736766,
+    "volume": 39725654,
     "avg_volume": 18006130,
     "off_high": -17.8
    },
@@ -214,7 +214,7 @@
     "change": -0.65,
     "gap": 0.07,
     "relvol": 2.0,
-    "volume": 10593496,
+    "volume": 10568087,
     "avg_volume": 9836088,
     "off_high": -1.6
    },
@@ -225,8 +225,8 @@
     "price": 290.21,
     "change": -0.21,
     "gap": -0.01,
-    "relvol": 1.95,
-    "volume": 990248,
+    "relvol": 1.94,
+    "volume": 986521,
     "avg_volume": 1003204,
     "off_high": -5.8
    },
@@ -237,8 +237,8 @@
     "price": 103.88,
     "change": -1.85,
     "gap": -0.54,
-    "relvol": 1.94,
-    "volume": 2589499,
+    "relvol": 1.93,
+    "volume": 2572789,
     "avg_volume": 2746692,
     "off_high": -10.2
    },
@@ -250,7 +250,7 @@
     "change": -0.12,
     "gap": -0.25,
     "relvol": 1.87,
-    "volume": 8429650,
+    "volume": 8413597,
     "avg_volume": 6762964,
     "off_high": -20.6
    },
@@ -262,7 +262,7 @@
     "change": -0.53,
     "gap": -0.11,
     "relvol": 1.7,
-    "volume": 3677034,
+    "volume": 3667794,
     "avg_volume": 4167938,
     "off_high": -22.2
    },
@@ -274,7 +274,7 @@
     "change": -0.26,
     "gap": 0.05,
     "relvol": 1.58,
-    "volume": 7253397,
+    "volume": 7236031,
     "avg_volume": 6304352,
     "off_high": -8.8
    }
@@ -287,8 +287,8 @@
     "price": 130.84,
     "change": 0.75,
     "gap": -0.51,
-    "relvol": 4.81,
-    "volume": 8720663,
+    "relvol": 4.8,
+    "volume": 8703060,
     "avg_volume": 2757036,
     "off_high": -20.6
    },
@@ -299,8 +299,8 @@
     "price": 282.15,
     "change": 1.07,
     "gap": -0.68,
-    "relvol": 1.96,
-    "volume": 754855,
+    "relvol": 1.95,
+    "volume": 752501,
     "avg_volume": 558702,
     "off_high": -36.5
    },
@@ -312,7 +312,7 @@
     "change": -0.12,
     "gap": -0.25,
     "relvol": 1.87,
-    "volume": 8429650,
+    "volume": 8413597,
     "avg_volume": 6762964,
     "off_high": -20.6
    },
@@ -324,7 +324,7 @@
     "change": -0.53,
     "gap": -0.11,
     "relvol": 1.7,
-    "volume": 3677034,
+    "volume": 3667794,
     "avg_volume": 4167938,
     "off_high": -22.2
    },
@@ -336,7 +336,7 @@
     "change": 0.77,
     "gap": 0.47,
     "relvol": 1.56,
-    "volume": 2497114,
+    "volume": 2493096,
     "avg_volume": 2059632,
     "off_high": -21.2
    },
@@ -347,8 +347,8 @@
     "price": 36.73,
     "change": 0.33,
     "gap": -1.37,
-    "relvol": 1.51,
-    "volume": 6861246,
+    "relvol": 1.5,
+    "volume": 6830202,
     "avg_volume": 6796768,
     "off_high": -26.7
    }
@@ -410,7 +410,7 @@
     "change": -2.28,
     "gap": -3.78,
     "relvol": 1.34,
-    "volume": 3968315,
+    "volume": 3964590,
     "avg_volume": 1996934,
     "off_high": -12.6
    },
@@ -433,8 +433,8 @@
     "price": 29.92,
     "change": -1.93,
     "gap": -3.31,
-    "relvol": 0.77,
-    "volume": 13641351,
+    "relvol": 0.76,
+    "volume": 13527560,
     "avg_volume": 18716512,
     "off_high": -5.8
    },
@@ -458,7 +458,7 @@
     "change": -3.09,
     "gap": -3.12,
     "relvol": 3.03,
-    "volume": 39736766,
+    "volume": 39725654,
     "avg_volume": 18006130,
     "off_high": -17.8
    }
