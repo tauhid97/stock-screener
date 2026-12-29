@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 16:15 ET",
+ "updated": "2026-12-29 16:20 ET",
  "session": "2026-12-29",
  "data_time": "15:55",
  "checked": 501,
@@ -40,11 +40,11 @@
     "symbol": "TPR",
     "name": "Tapestry, Inc.",
     "sector": "Consumer Discretionary",
-    "price": 133.83,
+    "price": 133.84,
     "change": 2.29,
     "gap": -0.26,
-    "relvol": 2.61,
-    "volume": 5197098,
+    "relvol": 2.7,
+    "volume": 5373793,
     "avg_volume": 2787714,
     "off_high": -18.8
    },
@@ -195,6 +195,18 @@
     "off_high": -9.1
    },
    {
+    "symbol": "ABT",
+    "name": "Abbott Laboratories",
+    "sector": "Health Care",
+    "price": 107.02,
+    "change": -0.47,
+    "gap": -0.37,
+    "relvol": 1.92,
+    "volume": 8225190,
+    "avg_volume": 8042838,
+    "off_high": -8.8
+   },
+   {
     "symbol": "UBER",
     "name": "Uber",
     "sector": "Industrials",
@@ -217,18 +229,6 @@
     "volume": 2407710,
     "avg_volume": 2082094,
     "off_high": -16.4
-   },
-   {
-    "symbol": "ABT",
-    "name": "Abbott Laboratories",
-    "sector": "Health Care",
-    "price": 106.98,
-    "change": -0.5,
-    "gap": -0.37,
-    "relvol": 1.87,
-    "volume": 8041615,
-    "avg_volume": 8042838,
-    "off_high": -8.8
    },
    {
     "symbol": "NI",
