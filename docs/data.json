@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29 10:20 ET",
+ "updated": "2026-12-29 10:25 ET",
  "session": "2026-12-29",
- "data_time": "10:20",
+ "data_time": "10:25",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 142.04,
-   "volume": 72162278,
-   "change": 0.13
+   "price": 142.02,
+   "volume": 74543312,
+   "change": 0.12
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 86.5,
-   "volume": 20448567,
-   "change": -1.37
+   "price": 86.56,
+   "volume": 21671853,
+   "change": -1.31
   },
   {
    "symbol": "INTC",
    "name": "Intel",
-   "price": 57.95,
-   "volume": 13169571,
-   "change": -0.84
+   "price": 57.89,
+   "volume": 13824727,
+   "change": -0.94
   }
  ],
  "lists": {
@@ -40,13 +40,13 @@
     "symbol": "DVN",
     "name": "Devon Energy",
     "sector": "Energy",
-    "price": 44.15,
-    "change": 1.69,
+    "price": 44.04,
+    "change": 1.46,
     "gap": 0.37,
-    "relvol": 1.83,
-    "volume": 2702842,
+    "relvol": 1.67,
+    "volume": 2804308,
     "avg_volume": 12203434,
-    "off_high": -15.6
+    "off_high": -15.8
    }
   ],
   "down_busy": [
@@ -54,11 +54,11 @@
     "symbol": "GRMN",
     "name": "Garmin",
     "sector": "Consumer Discretionary",
-    "price": 282.54,
-    "change": -1.36,
+    "price": 282.42,
+    "change": -1.4,
     "gap": -0.27,
-    "relvol": 3.91,
-    "volume": 287659,
+    "relvol": 3.93,
+    "volume": 289339,
     "avg_volume": 813742,
     "off_high": -10.1
    },
@@ -66,13 +66,25 @@
     "symbol": "DG",
     "name": "Dollar General",
     "sector": "Consumer Staples",
-    "price": 141.37,
-    "change": -2.11,
+    "price": 141.77,
+    "change": -1.83,
     "gap": -0.25,
-    "relvol": 1.67,
-    "volume": 476827,
+    "relvol": 1.72,
+    "volume": 517783,
     "avg_volume": 2490316,
-    "off_high": -2.6
+    "off_high": -2.3
+   },
+   {
+    "symbol": "VTRS",
+    "name": "Viatris",
+    "sector": "Health Care",
+    "price": 18.83,
+    "change": -2.84,
+    "gap": -0.41,
+    "relvol": 1.65,
+    "volume": 1508033,
+    "avg_volume": 9450948,
+    "off_high": -11.2
    }
   ],
   "beaten_down": [],
