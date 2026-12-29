@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29 11:30 ET",
+ "updated": "2026-12-29 11:35 ET",
  "session": "2026-12-29",
- "data_time": "11:30",
+ "data_time": "11:35",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 140.99,
-   "volume": 92934803,
-   "change": -0.61
+   "price": 140.93,
+   "volume": 94205317,
+   "change": -0.65
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 86.18,
-   "volume": 30375714,
-   "change": -1.73
+   "price": 86.09,
+   "volume": 30851581,
+   "change": -1.83
   },
   {
    "symbol": "INTC",
    "name": "Intel",
-   "price": 57.54,
-   "volume": 20841716,
-   "change": -1.53
+   "price": 57.38,
+   "volume": 21372927,
+   "change": -1.81
   }
  ],
  "lists": {
@@ -44,8 +44,8 @@
     "price": 283.53,
     "change": -1.01,
     "gap": -0.27,
-    "relvol": 2.69,
-    "volume": 335293,
+    "relvol": 2.7,
+    "volume": 337034,
     "avg_volume": 813742,
     "off_high": -9.8
    },
@@ -53,35 +53,47 @@
     "symbol": "DG",
     "name": "Dollar General",
     "sector": "Consumer Staples",
-    "price": 142.5,
-    "change": -1.33,
+    "price": 142.43,
+    "change": -1.38,
     "gap": -0.25,
-    "relvol": 2.04,
-    "volume": 1047815,
+    "relvol": 2.01,
+    "volume": 1067853,
     "avg_volume": 2490316,
     "off_high": -1.8
+   },
+   {
+    "symbol": "KO",
+    "name": "Coca-Cola Company (The)",
+    "sector": "Consumer Staples",
+    "price": 94.56,
+    "change": -0.32,
+    "gap": -0.31,
+    "relvol": 1.78,
+    "volume": 8435614,
+    "avg_volume": 18998220,
+    "off_high": -6.0
    },
    {
     "symbol": "BEN",
     "name": "Franklin Resources",
     "sector": "Financials",
-    "price": 31.3,
-    "change": -0.48,
+    "price": 31.35,
+    "change": -0.32,
     "gap": -0.13,
-    "relvol": 1.57,
-    "volume": 766715,
+    "relvol": 1.75,
+    "volume": 891486,
     "avg_volume": 3675764,
-    "off_high": -14.9
+    "off_high": -14.8
    },
    {
     "symbol": "GOOGL",
     "name": "Alphabet Inc. (Class A)",
     "sector": "Communication Services",
-    "price": 286.1,
-    "change": -1.4,
+    "price": 286.05,
+    "change": -1.42,
     "gap": -0.27,
-    "relvol": 1.53,
-    "volume": 15281474,
+    "relvol": 1.52,
+    "volume": 15404052,
     "avg_volume": 37354500,
     "off_high": -25.6
    }
@@ -91,11 +103,11 @@
     "symbol": "GOOGL",
     "name": "Alphabet Inc. (Class A)",
     "sector": "Communication Services",
-    "price": 286.1,
-    "change": -1.4,
+    "price": 286.05,
+    "change": -1.42,
     "gap": -0.27,
-    "relvol": 1.53,
-    "volume": 15281474,
+    "relvol": 1.52,
+    "volume": 15404052,
     "avg_volume": 37354500,
     "off_high": -25.6
    }
