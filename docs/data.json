@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29 10:50 ET",
+ "updated": "2026-12-29 10:55 ET",
  "session": "2026-12-29",
- "data_time": "10:50",
+ "data_time": "10:55",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 141.59,
-   "volume": 82434455,
-   "change": -0.19
+   "price": 141.26,
+   "volume": 83922297,
+   "change": -0.42
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 86.64,
-   "volume": 25097763,
-   "change": -1.21
+   "price": 86.46,
+   "volume": 25629695,
+   "change": -1.41
   },
   {
    "symbol": "INTC",
    "name": "Intel",
-   "price": 57.74,
-   "volume": 16575034,
-   "change": -1.2
+   "price": 57.65,
+   "volume": 17048556,
+   "change": -1.35
   }
  ],
  "lists": {
@@ -40,13 +40,13 @@
     "symbol": "UPS",
     "name": "United Parcel Service",
     "sector": "Industrials",
-    "price": 115.83,
-    "change": 0.39,
+    "price": 115.72,
+    "change": 0.29,
     "gap": 0.1,
-    "relvol": 1.74,
-    "volume": 1118119,
+    "relvol": 1.71,
+    "volume": 1137005,
     "avg_volume": 5243562,
-    "off_high": -4.5
+    "off_high": -4.6
    }
   ],
   "down_busy": [
@@ -54,23 +54,23 @@
     "symbol": "GRMN",
     "name": "Garmin",
     "sector": "Consumer Discretionary",
-    "price": 283.7,
-    "change": -0.95,
+    "price": 283.49,
+    "change": -1.02,
     "gap": -0.27,
-    "relvol": 3.24,
-    "volume": 301791,
+    "relvol": 3.3,
+    "volume": 306919,
     "avg_volume": 813742,
-    "off_high": -9.7
+    "off_high": -9.8
    },
    {
     "symbol": "DG",
     "name": "Dollar General",
     "sector": "Consumer Staples",
-    "price": 142.51,
-    "change": -1.32,
+    "price": 142.4,
+    "change": -1.4,
     "gap": -0.25,
-    "relvol": 2.2,
-    "volume": 811970,
+    "relvol": 2.19,
+    "volume": 880216,
     "avg_volume": 2490316,
     "off_high": -1.8
    },
@@ -78,13 +78,13 @@
     "symbol": "VTRS",
     "name": "Viatris",
     "sector": "Health Care",
-    "price": 19.07,
-    "change": -1.63,
+    "price": 19.08,
+    "change": -1.57,
     "gap": -0.41,
-    "relvol": 1.66,
-    "volume": 2015178,
+    "relvol": 1.64,
+    "volume": 2067027,
     "avg_volume": 9450948,
-    "off_high": -10.1
+    "off_high": -10.0
    }
   ],
   "beaten_down": [],
