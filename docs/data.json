@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29 10:00 ET",
+ "updated": "2026-12-29 10:05 ET",
  "session": "2026-12-29",
- "data_time": "10:00",
+ "data_time": "10:05",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,37 +15,50 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 141.5,
-   "volume": 27190502,
-   "change": -0.25
+   "price": 141.6,
+   "volume": 29086483,
+   "change": -0.18
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 86.23,
-   "volume": 16482307,
-   "change": -1.68
+   "price": 86.56,
+   "volume": 17769871,
+   "change": -1.3
   },
   {
    "symbol": "INTC",
    "name": "Intel",
-   "price": 58.18,
-   "volume": 9887552,
-   "change": -0.44
+   "price": 58.14,
+   "volume": 10828023,
+   "change": -0.51
   }
  ],
  "lists": {
-  "up_busy": [],
+  "up_busy": [
+   {
+    "symbol": "DVN",
+    "name": "Devon Energy",
+    "sector": "Energy",
+    "price": 44.26,
+    "change": 1.97,
+    "gap": 0.37,
+    "relvol": 1.78,
+    "volume": 2195291,
+    "avg_volume": 12203434,
+    "off_high": -15.3
+   }
+  ],
   "down_busy": [
    {
     "symbol": "GRMN",
     "name": "Garmin",
     "sector": "Consumer Discretionary",
-    "price": 284.29,
-    "change": -0.75,
+    "price": 284.4,
+    "change": -0.71,
     "gap": -0.27,
-    "relvol": 2.65,
-    "volume": 137091,
+    "relvol": 2.64,
+    "volume": 136644,
     "avg_volume": 813742,
     "off_high": -9.5
    },
@@ -53,25 +66,37 @@
     "symbol": "MAS",
     "name": "Masco",
     "sector": "Industrials",
-    "price": 76.88,
-    "change": -0.29,
+    "price": 76.92,
+    "change": -0.23,
     "gap": -0.66,
-    "relvol": 1.8,
-    "volume": 250160,
+    "relvol": 1.79,
+    "volume": 249100,
     "avg_volume": 2307650,
     "off_high": -13.2
+   },
+   {
+    "symbol": "DG",
+    "name": "Dollar General",
+    "sector": "Consumer Staples",
+    "price": 142.43,
+    "change": -1.38,
+    "gap": -0.25,
+    "relvol": 1.55,
+    "volume": 335350,
+    "avg_volume": 2490316,
+    "off_high": -1.8
    },
    {
     "symbol": "WELL",
     "name": "Welltower",
     "sector": "Real Estate",
-    "price": 264.47,
-    "change": -0.31,
+    "price": 263.92,
+    "change": -0.52,
     "gap": -0.07,
-    "relvol": 1.64,
-    "volume": 384749,
+    "relvol": 1.54,
+    "volume": 394904,
     "avg_volume": 3059810,
-    "off_high": -1.2
+    "off_high": -1.4
    }
   ],
   "beaten_down": [],
