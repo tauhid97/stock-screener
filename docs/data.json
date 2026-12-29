@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29 11:51 ET",
+ "updated": "2026-12-29 11:55 ET",
  "session": "2026-12-29",
- "data_time": "11:50",
+ "data_time": "11:55",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 140.98,
-   "volume": 146764273,
-   "change": -0.61
+   "price": 141.0,
+   "volume": 147413391,
+   "change": -0.6
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 86.05,
-   "volume": 32188078,
-   "change": -1.88
+   "price": 86.18,
+   "volume": 33694907,
+   "change": -1.74
   },
   {
    "symbol": "MU",
    "name": "Micron Technology",
-   "price": 724.25,
-   "volume": 23977251,
-   "change": -2.95
+   "price": 725.55,
+   "volume": 24336551,
+   "change": -2.78
   }
  ],
  "lists": {
@@ -41,59 +41,59 @@
     "symbol": "DG",
     "name": "Dollar General",
     "sector": "Consumer Staples",
-    "price": 142.53,
-    "change": -1.31,
+    "price": 142.58,
+    "change": -1.27,
     "gap": -0.25,
-    "relvol": 1.91,
-    "volume": 1094923,
+    "relvol": 1.88,
+    "volume": 1102709,
     "avg_volume": 2490316,
-    "off_high": -1.8
+    "off_high": -1.7
    },
    {
     "symbol": "KO",
     "name": "Coca-Cola Company (The)",
     "sector": "Consumer Staples",
-    "price": 94.48,
-    "change": -0.4,
+    "price": 94.43,
+    "change": -0.45,
     "gap": -0.31,
-    "relvol": 1.9,
-    "volume": 10044505,
+    "relvol": 1.87,
+    "volume": 10062895,
     "avg_volume": 18998220,
-    "off_high": -6.0
+    "off_high": -6.1
    },
    {
     "symbol": "GNRC",
     "name": "Generac",
     "sector": "Industrials",
-    "price": 240.21,
-    "change": -0.83,
+    "price": 239.87,
+    "change": -0.97,
     "gap": -0.09,
-    "relvol": 1.86,
-    "volume": 518661,
+    "relvol": 1.82,
+    "volume": 521706,
     "avg_volume": 1110994,
-    "off_high": -17.0
+    "off_high": -17.1
    },
    {
     "symbol": "RDDT",
     "name": "Reddit",
     "sector": "Communication Services",
-    "price": 108.68,
-    "change": -3.03,
+    "price": 108.77,
+    "change": -2.95,
     "gap": -0.87,
-    "relvol": 1.77,
-    "volume": 2916235,
+    "relvol": 1.75,
+    "volume": 2947441,
     "avg_volume": 5668982,
-    "off_high": -47.8
+    "off_high": -47.7
    },
    {
     "symbol": "APTV",
     "name": "Aptiv",
     "sector": "Consumer Discretionary",
-    "price": 37.24,
-    "change": -1.29,
+    "price": 37.23,
+    "change": -1.33,
     "gap": -0.21,
-    "relvol": 1.69,
-    "volume": 1293466,
+    "relvol": 1.68,
+    "volume": 1322863,
     "avg_volume": 3512056,
     "off_high": -40.9
    },
@@ -105,7 +105,7 @@
     "change": -0.56,
     "gap": -0.33,
     "relvol": 1.67,
-    "volume": 155564,
+    "volume": 155313,
     "avg_volume": 588203,
     "off_high": -15.9
    },
@@ -113,13 +113,25 @@
     "symbol": "GRMN",
     "name": "Garmin",
     "sector": "Consumer Discretionary",
-    "price": 283.99,
-    "change": -0.85,
+    "price": 283.9,
+    "change": -0.88,
     "gap": -0.27,
-    "relvol": 1.53,
-    "volume": 210195,
+    "relvol": 1.54,
+    "volume": 211068,
     "avg_volume": 813742,
-    "off_high": -9.6
+    "off_high": -9.7
+   },
+   {
+    "symbol": "TXT",
+    "name": "Textron",
+    "sector": "Industrials",
+    "price": 81.75,
+    "change": -0.73,
+    "gap": -0.06,
+    "relvol": 1.5,
+    "volume": 514333,
+    "avg_volume": 2082094,
+    "off_high": -16.0
    }
   ],
   "beaten_down": [
@@ -127,23 +139,23 @@
     "symbol": "RDDT",
     "name": "Reddit",
     "sector": "Communication Services",
-    "price": 108.68,
-    "change": -3.03,
+    "price": 108.77,
+    "change": -2.95,
     "gap": -0.87,
-    "relvol": 1.77,
-    "volume": 2916235,
+    "relvol": 1.75,
+    "volume": 2947441,
     "avg_volume": 5668982,
-    "off_high": -47.8
+    "off_high": -47.7
    },
    {
     "symbol": "APTV",
     "name": "Aptiv",
     "sector": "Consumer Discretionary",
-    "price": 37.24,
-    "change": -1.29,
+    "price": 37.23,
+    "change": -1.33,
     "gap": -0.21,
-    "relvol": 1.69,
-    "volume": 1293466,
+    "relvol": 1.68,
+    "volume": 1322863,
     "avg_volume": 3512056,
     "off_high": -40.9
    }
