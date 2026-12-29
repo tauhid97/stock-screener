@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29 11:35 ET",
+ "updated": "2026-12-29 11:40 ET",
  "session": "2026-12-29",
- "data_time": "11:35",
+ "data_time": "11:40",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -16,22 +16,22 @@
    "symbol": "NVDA",
    "name": "Nvidia",
    "price": 140.93,
-   "volume": 94205317,
+   "volume": 95119757,
    "change": -0.65
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 86.09,
-   "volume": 30851581,
-   "change": -1.83
+   "price": 86.21,
+   "volume": 31328408,
+   "change": -1.7
   },
   {
    "symbol": "INTC",
    "name": "Intel",
-   "price": 57.38,
-   "volume": 21372927,
-   "change": -1.81
+   "price": 57.48,
+   "volume": 21998189,
+   "change": -1.64
   }
  ],
  "lists": {
@@ -41,59 +41,71 @@
     "symbol": "GRMN",
     "name": "Garmin",
     "sector": "Consumer Discretionary",
-    "price": 283.53,
-    "change": -1.01,
+    "price": 283.9,
+    "change": -0.88,
     "gap": -0.27,
-    "relvol": 2.7,
-    "volume": 337034,
+    "relvol": 2.67,
+    "volume": 341147,
     "avg_volume": 813742,
-    "off_high": -9.8
+    "off_high": -9.7
    },
    {
     "symbol": "DG",
     "name": "Dollar General",
     "sector": "Consumer Staples",
-    "price": 142.43,
-    "change": -1.38,
+    "price": 142.46,
+    "change": -1.36,
     "gap": -0.25,
-    "relvol": 2.01,
-    "volume": 1067853,
+    "relvol": 1.97,
+    "volume": 1075364,
     "avg_volume": 2490316,
     "off_high": -1.8
-   },
-   {
-    "symbol": "KO",
-    "name": "Coca-Cola Company (The)",
-    "sector": "Consumer Staples",
-    "price": 94.56,
-    "change": -0.32,
-    "gap": -0.31,
-    "relvol": 1.78,
-    "volume": 8435614,
-    "avg_volume": 18998220,
-    "off_high": -6.0
    },
    {
     "symbol": "BEN",
     "name": "Franklin Resources",
     "sector": "Financials",
-    "price": 31.35,
-    "change": -0.32,
+    "price": 31.31,
+    "change": -0.45,
     "gap": -0.13,
-    "relvol": 1.75,
-    "volume": 891486,
+    "relvol": 1.79,
+    "volume": 912801,
     "avg_volume": 3675764,
-    "off_high": -14.8
+    "off_high": -14.9
+   },
+   {
+    "symbol": "KO",
+    "name": "Coca-Cola Company (The)",
+    "sector": "Consumer Staples",
+    "price": 94.51,
+    "change": -0.36,
+    "gap": -0.31,
+    "relvol": 1.77,
+    "volume": 8496111,
+    "avg_volume": 18998220,
+    "off_high": -6.0
+   },
+   {
+    "symbol": "AMCR",
+    "name": "Amcor",
+    "sector": "Materials",
+    "price": 41.15,
+    "change": -0.21,
+    "gap": 0.32,
+    "relvol": 1.61,
+    "volume": 1576359,
+    "avg_volume": 3686274,
+    "off_high": -17.2
    },
    {
     "symbol": "GOOGL",
     "name": "Alphabet Inc. (Class A)",
     "sector": "Communication Services",
-    "price": 286.05,
-    "change": -1.42,
+    "price": 286.12,
+    "change": -1.39,
     "gap": -0.27,
-    "relvol": 1.52,
-    "volume": 15404052,
+    "relvol": 1.5,
+    "volume": 15574115,
     "avg_volume": 37354500,
     "off_high": -25.6
    }
@@ -103,11 +115,11 @@
     "symbol": "GOOGL",
     "name": "Alphabet Inc. (Class A)",
     "sector": "Communication Services",
-    "price": 286.05,
-    "change": -1.42,
+    "price": 286.12,
+    "change": -1.39,
     "gap": -0.27,
-    "relvol": 1.52,
-    "volume": 15404052,
+    "relvol": 1.5,
+    "volume": 15574115,
     "avg_volume": 37354500,
     "off_high": -25.6
    }
