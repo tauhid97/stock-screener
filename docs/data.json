@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29 09:50 ET",
+ "updated": "2026-12-29 09:55 ET",
  "session": "2026-12-29",
- "data_time": "09:50",
+ "data_time": "09:55",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,63 +15,51 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 141.53,
-   "volume": 22737386,
-   "change": -0.23
+   "price": 141.38,
+   "volume": 25044594,
+   "change": -0.33
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 86.04,
-   "volume": 13930935,
-   "change": -1.89
+   "price": 86.32,
+   "volume": 15315503,
+   "change": -1.57
   },
   {
    "symbol": "INTC",
    "name": "Intel",
-   "price": 57.75,
-   "volume": 7945433,
-   "change": -1.18
+   "price": 58.01,
+   "volume": 8944892,
+   "change": -0.73
   }
  ],
  "lists": {
   "up_busy": [],
   "down_busy": [
    {
-    "symbol": "MAS",
-    "name": "Masco",
-    "sector": "Industrials",
-    "price": 76.89,
-    "change": -0.27,
-    "gap": -0.66,
-    "relvol": 2.39,
-    "volume": 240177,
-    "avg_volume": 2307650,
-    "off_high": -13.2
-   },
-   {
     "symbol": "GRMN",
     "name": "Garmin",
     "sector": "Consumer Discretionary",
-    "price": 284.02,
-    "change": -0.84,
+    "price": 284.21,
+    "change": -0.78,
     "gap": -0.27,
-    "relvol": 2.27,
-    "volume": 93669,
+    "relvol": 2.4,
+    "volume": 108075,
     "avg_volume": 813742,
     "off_high": -9.6
    },
    {
-    "symbol": "FTV",
-    "name": "Fortive",
+    "symbol": "MAS",
+    "name": "Masco",
     "sector": "Industrials",
-    "price": 64.78,
-    "change": -0.4,
-    "gap": -0.18,
-    "relvol": 1.63,
-    "volume": 123364,
-    "avg_volume": 2742234,
-    "off_high": -6.0
+    "price": 77.02,
+    "change": -0.1,
+    "gap": -0.66,
+    "relvol": 2.2,
+    "volume": 245405,
+    "avg_volume": 2307650,
+    "off_high": -13.1
    }
   ],
   "beaten_down": [],
