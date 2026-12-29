@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29 09:30 ET",
+ "updated": "2026-12-29 09:35 ET",
  "session": "2026-12-29",
- "data_time": "09:30",
- "checked": 457,
+ "data_time": "09:35",
+ "checked": 499,
  "missing": 2,
  "settings": {
   "busy_relvol": 1.5,
@@ -13,30 +13,55 @@
  },
  "most_traded": [
   {
-   "symbol": "MMM",
-   "name": "3M",
-   "price": 189.49,
-   "volume": 0,
-   "change": 0.09
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "price": 142.55,
+   "volume": 13552781,
+   "change": 0.49
   },
   {
-   "symbol": "AOS",
-   "name": "A. O. Smith",
-   "price": 61.58,
-   "volume": 0,
-   "change": -0.13
+   "symbol": "SNDK",
+   "name": "Sandisk",
+   "price": 87.65,
+   "volume": 7986205,
+   "change": -0.05
   },
   {
-   "symbol": "ABT",
-   "name": "Abbott Laboratories",
-   "price": 106.99,
-   "volume": 0,
-   "change": -0.49
+   "symbol": "INTC",
+   "name": "Intel",
+   "price": 57.98,
+   "volume": 4972586,
+   "change": -0.79
   }
  ],
  "lists": {
   "up_busy": [],
-  "down_busy": [],
+  "down_busy": [
+   {
+    "symbol": "MAS",
+    "name": "Masco",
+    "sector": "Industrials",
+    "price": 77.09,
+    "change": -0.01,
+    "gap": -0.51,
+    "relvol": 3.23,
+    "volume": 233031,
+    "avg_volume": 2307650,
+    "off_high": -13.0
+   },
+   {
+    "symbol": "FTV",
+    "name": "Fortive",
+    "sector": "Industrials",
+    "price": 64.87,
+    "change": -0.26,
+    "gap": -0.15,
+    "relvol": 1.81,
+    "volume": 86033,
+    "avg_volume": 2742234,
+    "off_high": -5.9
+   }
+  ],
   "beaten_down": [],
   "big_gap": []
  }
