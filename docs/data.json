@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29 09:55 ET",
+ "updated": "2026-12-29 10:00 ET",
  "session": "2026-12-29",
- "data_time": "09:55",
+ "data_time": "10:00",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 141.38,
-   "volume": 25044594,
-   "change": -0.33
+   "price": 141.5,
+   "volume": 27190502,
+   "change": -0.25
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 86.32,
-   "volume": 15315503,
-   "change": -1.57
+   "price": 86.23,
+   "volume": 16482307,
+   "change": -1.68
   },
   {
    "symbol": "INTC",
    "name": "Intel",
-   "price": 58.01,
-   "volume": 8944892,
-   "change": -0.73
+   "price": 58.18,
+   "volume": 9887552,
+   "change": -0.44
   }
  ],
  "lists": {
@@ -41,25 +41,37 @@
     "symbol": "GRMN",
     "name": "Garmin",
     "sector": "Consumer Discretionary",
-    "price": 284.21,
-    "change": -0.78,
+    "price": 284.29,
+    "change": -0.75,
     "gap": -0.27,
-    "relvol": 2.4,
-    "volume": 108075,
+    "relvol": 2.65,
+    "volume": 137091,
     "avg_volume": 813742,
-    "off_high": -9.6
+    "off_high": -9.5
    },
    {
     "symbol": "MAS",
     "name": "Masco",
     "sector": "Industrials",
-    "price": 77.02,
-    "change": -0.1,
+    "price": 76.88,
+    "change": -0.29,
     "gap": -0.66,
-    "relvol": 2.2,
-    "volume": 245405,
+    "relvol": 1.8,
+    "volume": 250160,
     "avg_volume": 2307650,
-    "off_high": -13.1
+    "off_high": -13.2
+   },
+   {
+    "symbol": "WELL",
+    "name": "Welltower",
+    "sector": "Real Estate",
+    "price": 264.47,
+    "change": -0.31,
+    "gap": -0.07,
+    "relvol": 1.64,
+    "volume": 384749,
+    "avg_volume": 3059810,
+    "off_high": -1.2
    }
   ],
   "beaten_down": [],
