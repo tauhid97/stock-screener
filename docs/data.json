@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29 10:30 ET",
+ "updated": "2026-12-29 10:35 ET",
  "session": "2026-12-29",
- "data_time": "10:30",
+ "data_time": "10:35",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,38 +15,50 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 142.15,
-   "volume": 76144963,
-   "change": 0.22
+   "price": 141.79,
+   "volume": 77843889,
+   "change": -0.04
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 86.75,
-   "volume": 22564621,
-   "change": -1.08
+   "price": 86.57,
+   "volume": 23199051,
+   "change": -1.29
   },
   {
    "symbol": "INTC",
    "name": "Intel",
-   "price": 58.01,
-   "volume": 14547993,
-   "change": -0.74
+   "price": 57.8,
+   "volume": 15110635,
+   "change": -1.1
   }
  ],
  "lists": {
   "up_busy": [
    {
+    "symbol": "UPS",
+    "name": "United Parcel Service",
+    "sector": "Industrials",
+    "price": 115.88,
+    "change": 0.42,
+    "gap": 0.1,
+    "relvol": 1.85,
+    "volume": 1028152,
+    "avg_volume": 5243562,
+    "off_high": -4.5
+   },
+   {
     "symbol": "DVN",
     "name": "Devon Energy",
     "sector": "Energy",
-    "price": 44.04,
-    "change": 1.45,
+    "price": 43.92,
+    "change": 1.17,
     "gap": 0.37,
-    "relvol": 1.59,
-    "volume": 2833610,
+    "relvol": 1.55,
+    "volume": 2933169,
     "avg_volume": 12203434,
-    "off_high": -15.8
+    "off_high": -16.0
    }
   ],
   "down_busy": [
@@ -54,37 +66,37 @@
     "symbol": "GRMN",
     "name": "Garmin",
     "sector": "Consumer Discretionary",
-    "price": 282.74,
-    "change": -1.29,
+    "price": 283.7,
+    "change": -0.95,
     "gap": -0.27,
-    "relvol": 3.61,
-    "volume": 292754,
+    "relvol": 3.65,
+    "volume": 296069,
     "avg_volume": 813742,
-    "off_high": -10.0
+    "off_high": -9.7
    },
    {
     "symbol": "DG",
     "name": "Dollar General",
     "sector": "Consumer Staples",
-    "price": 142.45,
-    "change": -1.36,
+    "price": 142.8,
+    "change": -1.12,
     "gap": -0.25,
-    "relvol": 1.93,
-    "volume": 616520,
+    "relvol": 1.95,
+    "volume": 647141,
     "avg_volume": 2490316,
-    "off_high": -1.8
+    "off_high": -1.6
    },
    {
     "symbol": "VTRS",
     "name": "Viatris",
     "sector": "Health Care",
-    "price": 18.89,
-    "change": -2.53,
+    "price": 18.98,
+    "change": -2.09,
     "gap": -0.41,
-    "relvol": 1.61,
-    "volume": 1587689,
+    "relvol": 1.66,
+    "volume": 1737782,
     "avg_volume": 9450948,
-    "off_high": -10.9
+    "off_high": -10.5
    }
   ],
   "beaten_down": [],
