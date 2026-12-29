@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29 11:20 ET",
+ "updated": "2026-12-29 11:25 ET",
  "session": "2026-12-29",
- "data_time": "11:20",
+ "data_time": "11:25",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,50 +15,37 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 140.96,
-   "volume": 90893796,
-   "change": -0.63
+   "price": 141.14,
+   "volume": 91973500,
+   "change": -0.5
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 86.01,
-   "volume": 29160408,
-   "change": -1.92
+   "price": 86.21,
+   "volume": 29735577,
+   "change": -1.7
   },
   {
    "symbol": "INTC",
    "name": "Intel",
-   "price": 57.5,
-   "volume": 19860188,
-   "change": -1.61
+   "price": 57.6,
+   "volume": 20423578,
+   "change": -1.45
   }
  ],
  "lists": {
-  "up_busy": [
-   {
-    "symbol": "UPS",
-    "name": "United Parcel Service",
-    "sector": "Industrials",
-    "price": 115.84,
-    "change": 0.39,
-    "gap": 0.1,
-    "relvol": 1.53,
-    "volume": 1239415,
-    "avg_volume": 5243562,
-    "off_high": -4.5
-   }
-  ],
+  "up_busy": [],
   "down_busy": [
    {
     "symbol": "GRMN",
     "name": "Garmin",
     "sector": "Consumer Discretionary",
-    "price": 283.41,
-    "change": -1.06,
+    "price": 283.46,
+    "change": -1.04,
     "gap": -0.27,
-    "relvol": 2.92,
-    "volume": 328987,
+    "relvol": 2.81,
+    "volume": 332976,
     "avg_volume": 813742,
     "off_high": -9.8
    },
@@ -66,40 +53,53 @@
     "symbol": "DG",
     "name": "Dollar General",
     "sector": "Consumer Staples",
-    "price": 142.7,
-    "change": -1.19,
+    "price": 142.4,
+    "change": -1.4,
     "gap": -0.25,
     "relvol": 2.11,
-    "volume": 1007700,
+    "volume": 1006748,
     "avg_volume": 2490316,
-    "off_high": -1.6
+    "off_high": -1.8
    },
    {
-    "symbol": "VTRS",
-    "name": "Viatris",
-    "sector": "Health Care",
-    "price": 19.19,
-    "change": -1.01,
-    "gap": -0.41,
-    "relvol": 1.52,
-    "volume": 2344454,
-    "avg_volume": 9450948,
-    "off_high": -9.5
+    "symbol": "GOOGL",
+    "name": "Alphabet Inc. (Class A)",
+    "sector": "Communication Services",
+    "price": 286.17,
+    "change": -1.38,
+    "gap": -0.27,
+    "relvol": 1.55,
+    "volume": 15136504,
+    "avg_volume": 37354500,
+    "off_high": -25.6
    },
    {
-    "symbol": "MSFT",
-    "name": "Microsoft",
-    "sector": "Information Technology",
-    "price": 461.75,
-    "change": -0.43,
-    "gap": 0.31,
-    "relvol": 1.51,
-    "volume": 11089284,
-    "avg_volume": 26795480,
-    "off_high": -17.4
+    "symbol": "BEN",
+    "name": "Franklin Resources",
+    "sector": "Financials",
+    "price": 31.32,
+    "change": -0.41,
+    "gap": -0.13,
+    "relvol": 1.54,
+    "volume": 729018,
+    "avg_volume": 3675764,
+    "off_high": -14.9
    }
   ],
-  "beaten_down": [],
+  "beaten_down": [
+   {
+    "symbol": "GOOGL",
+    "name": "Alphabet Inc. (Class A)",
+    "sector": "Communication Services",
+    "price": 286.17,
+    "change": -1.38,
+    "gap": -0.27,
+    "relvol": 1.55,
+    "volume": 15136504,
+    "avg_volume": 37354500,
+    "off_high": -25.6
+   }
+  ],
   "big_gap": []
  }
 }
