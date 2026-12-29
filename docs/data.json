@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29 14:10 ET",
+ "updated": "2026-12-29 14:15 ET",
  "session": "2026-12-29",
- "data_time": "14:10",
+ "data_time": "14:15",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 139.72,
-   "volume": 272033393,
-   "change": -1.5
+   "price": 139.6,
+   "volume": 272876916,
+   "change": -1.58
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 86.11,
-   "volume": 47365850,
-   "change": -1.81
+   "price": 86.24,
+   "volume": 47697616,
+   "change": -1.66
   },
   {
    "symbol": "INTC",
    "name": "Intel",
-   "price": 57.48,
-   "volume": 32512744,
-   "change": -1.65
+   "price": 57.41,
+   "volume": 32995192,
+   "change": -1.76
   }
  ],
  "lists": {
@@ -40,37 +40,25 @@
     "symbol": "PANW",
     "name": "Palo Alto Networks",
     "sector": "Information Technology",
-    "price": 506.45,
-    "change": 1.27,
+    "price": 505.52,
+    "change": 1.08,
     "gap": 0.57,
     "relvol": 1.91,
-    "volume": 6561934,
+    "volume": 6646278,
     "avg_volume": 7659570,
-    "off_high": -1.4
+    "off_high": -1.6
    },
    {
     "symbol": "MA",
     "name": "Mastercard",
     "sector": "Financials",
-    "price": 684.45,
-    "change": 0.36,
+    "price": 684.22,
+    "change": 0.32,
     "gap": 0.21,
-    "relvol": 1.87,
-    "volume": 2118664,
+    "relvol": 1.86,
+    "volume": 2126423,
     "avg_volume": 3056258,
-    "off_high": -0.2
-   },
-   {
-    "symbol": "SPGI",
-    "name": "S&P Global",
-    "sector": "Financials",
-    "price": 470.65,
-    "change": 0.01,
-    "gap": 0.13,
-    "relvol": 1.5,
-    "volume": 1053518,
-    "avg_volume": 1632846,
-    "off_high": -3.2
+    "off_high": -0.3
    }
   ],
   "down_busy": [
@@ -78,49 +66,61 @@
     "symbol": "GRMN",
     "name": "Garmin",
     "sector": "Consumer Discretionary",
-    "price": 284.72,
-    "change": -0.6,
+    "price": 284.54,
+    "change": -0.66,
     "gap": -0.27,
     "relvol": 3.04,
-    "volume": 695824,
+    "volume": 696478,
     "avg_volume": 813742,
-    "off_high": -9.4
+    "off_high": -9.5
    },
    {
     "symbol": "DG",
     "name": "Dollar General",
     "sector": "Consumer Staples",
-    "price": 142.66,
-    "change": -1.22,
+    "price": 142.92,
+    "change": -1.04,
     "gap": -0.25,
-    "relvol": 2.7,
-    "volume": 2618858,
+    "relvol": 2.66,
+    "volume": 2623677,
     "avg_volume": 2490316,
-    "off_high": -1.7
+    "off_high": -1.5
    },
    {
     "symbol": "CLX",
     "name": "Clorox",
     "sector": "Consumer Staples",
     "price": 103.29,
-    "change": -0.57,
+    "change": -0.56,
     "gap": -0.22,
-    "relvol": 2.37,
-    "volume": 1886079,
+    "relvol": 2.38,
+    "volume": 1893545,
     "avg_volume": 2729660,
     "off_high": -10.7
+   },
+   {
+    "symbol": "VMC",
+    "name": "Vulcan Materials Company",
+    "sector": "Materials",
+    "price": 287.8,
+    "change": -0.11,
+    "gap": -0.37,
+    "relvol": 2.07,
+    "volume": 903747,
+    "avg_volume": 1234680,
+    "off_high": -5.9
    },
    {
     "symbol": "TXT",
     "name": "Textron",
     "sector": "Industrials",
-    "price": 81.53,
-    "change": -1.01,
+    "price": 81.47,
+    "change": -1.08,
     "gap": -0.06,
-    "relvol": 1.87,
-    "volume": 1207179,
+    "relvol": 1.84,
+    "volume": 1208065,
     "avg_volume": 2082094,
-    "off_high": -16.2
+    "off_high": -16.3
    },
    {
     "symbol": "SYY",
@@ -129,8 +129,8 @@
     "price": 79.3,
     "change": -0.16,
     "gap": 0.04,
-    "relvol": 1.72,
-    "volume": 2482097,
+    "relvol": 1.7,
+    "volume": 2500558,
     "avg_volume": 3720596,
     "off_high": -8.5
    },
@@ -138,25 +138,25 @@
     "symbol": "SKYD",
     "name": "Skydance",
     "sector": "Communication Services",
-    "price": 8.66,
-    "change": -2.86,
+    "price": 8.7,
+    "change": -2.41,
     "gap": 0.0,
     "relvol": 1.69,
-    "volume": 20754222,
+    "volume": 21023900,
     "avg_volume": 20957176,
-    "off_high": -24.6
+    "off_high": -24.2
    },
    {
     "symbol": "RDDT",
     "name": "Reddit",
     "sector": "Communication Services",
-    "price": 107.21,
-    "change": -4.35,
+    "price": 107.33,
+    "change": -4.24,
     "gap": -0.87,
-    "relvol": 1.68,
-    "volume": 4098378,
+    "relvol": 1.67,
+    "volume": 4132185,
     "avg_volume": 5668982,
-    "off_high": -48.5
+    "off_high": -48.4
    },
    {
     "symbol": "SO",
@@ -165,70 +165,70 @@
     "price": 93.99,
     "change": -0.47,
     "gap": -0.22,
-    "relvol": 1.68,
-    "volume": 3175209,
+    "relvol": 1.67,
+    "volume": 3186298,
     "avg_volume": 7011460,
     "off_high": -5.3
-   },
-   {
-    "symbol": "BEN",
-    "name": "Franklin Resources",
-    "sector": "Financials",
-    "price": 31.42,
-    "change": -0.1,
-    "gap": -0.13,
-    "relvol": 1.64,
-    "volume": 2087562,
-    "avg_volume": 3675764,
-    "off_high": -14.6
    },
    {
     "symbol": "INVH",
     "name": "Invitation Homes",
     "sector": "Real Estate",
     "price": 27.55,
-    "change": -2.06,
+    "change": -2.08,
     "gap": -1.28,
-    "relvol": 1.61,
-    "volume": 3236796,
+    "relvol": 1.6,
+    "volume": 3248283,
     "avg_volume": 6087162,
     "off_high": -10.8
+   },
+   {
+    "symbol": "BEN",
+    "name": "Franklin Resources",
+    "sector": "Financials",
+    "price": 31.39,
+    "change": -0.19,
+    "gap": -0.13,
+    "relvol": 1.59,
+    "volume": 2094065,
+    "avg_volume": 3675764,
+    "off_high": -14.7
    },
    {
     "symbol": "KO",
     "name": "Coca-Cola Company (The)",
     "sector": "Consumer Staples",
-    "price": 94.71,
-    "change": -0.16,
+    "price": 94.72,
+    "change": -0.14,
     "gap": -0.31,
-    "relvol": 1.56,
-    "volume": 11455873,
+    "relvol": 1.55,
+    "volume": 11491724,
     "avg_volume": 18998220,
     "off_high": -5.8
-   },
-   {
-    "symbol": "APTV",
-    "name": "Aptiv",
-    "sector": "Consumer Discretionary",
-    "price": 37.26,
-    "change": -1.25,
-    "gap": -0.21,
-    "relvol": 1.52,
-    "volume": 2092470,
-    "avg_volume": 3512056,
-    "off_high": -40.8
    },
    {
     "symbol": "GNRC",
     "name": "Generac",
     "sector": "Industrials",
-    "price": 238.31,
-    "change": -1.61,
+    "price": 238.13,
+    "change": -1.68,
     "gap": -0.09,
-    "relvol": 1.51,
-    "volume": 637090,
+    "relvol": 1.52,
+    "volume": 645936,
     "avg_volume": 1110994,
     "off_high": -17.7
+   },
+   {
+    "symbol": "APTV",
+    "name": "Aptiv",
+    "sector": "Consumer Discretionary",
+    "price": 37.24,
+    "change": -1.31,
+    "gap": -0.21,
+    "relvol": 1.5,
+    "volume": 2094117,
+    "avg_volume": 3512056,
+    "off_high": -40.9
    }
   ],
   "beaten_down": [
@@ -236,37 +236,37 @@
     "symbol": "SKYD",
     "name": "Skydance",
     "sector": "Communication Services",
-    "price": 8.66,
-    "change": -2.86,
+    "price": 8.7,
+    "change": -2.41,
     "gap": 0.0,
     "relvol": 1.69,
-    "volume": 20754222,
+    "volume": 21023900,
     "avg_volume": 20957176,
-    "off_high": -24.6
+    "off_high": -24.2
    },
    {
     "symbol": "RDDT",
     "name": "Reddit",
     "sector": "Communication Services",
-    "price": 107.21,
-    "change": -4.35,
+    "price": 107.33,
+    "change": -4.24,
     "gap": -0.87,
-    "relvol": 1.68,
-    "volume": 4098378,
+    "relvol": 1.67,
+    "volume": 4132185,
     "avg_volume": 5668982,
-    "off_high": -48.5
+    "off_high": -48.4
    },
    {
     "symbol": "APTV",
     "name": "Aptiv",
     "sector": "Consumer Discretionary",
-    "price": 37.26,
-    "change": -1.25,
+    "price": 37.24,
+    "change": -1.31,
     "gap": -0.21,
-    "relvol": 1.52,
-    "volume": 2092470,
+    "relvol": 1.5,
+    "volume": 2094117,
     "avg_volume": 3512056,
-    "off_high": -40.8
+    "off_high": -40.9
    }
   ],
   "big_gap": []
