@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 11:50 ET",
+ "updated": "2026-12-29 11:51 ET",
  "session": "2026-12-29",
  "data_time": "11:50",
  "checked": 501,
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 141.08,
-   "volume": 97023732,
-   "change": -0.54
+   "price": 140.98,
+   "volume": 146764273,
+   "change": -0.61
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 86.21,
-   "volume": 32114450,
-   "change": -1.69
+   "price": 86.05,
+   "volume": 32188078,
+   "change": -1.88
   },
   {
-   "symbol": "INTC",
-   "name": "Intel",
-   "price": 57.63,
-   "volume": 22876722,
-   "change": -1.38
+   "symbol": "MU",
+   "name": "Micron Technology",
+   "price": 724.25,
+   "volume": 23977251,
+   "change": -2.95
   }
  ],
  "lists": {
@@ -41,64 +41,113 @@
     "symbol": "DG",
     "name": "Dollar General",
     "sector": "Consumer Staples",
-    "price": 142.42,
-    "change": -1.38,
+    "price": 142.53,
+    "change": -1.31,
     "gap": -0.25,
-    "relvol": 3.72,
-    "volume": 2144332,
+    "relvol": 1.91,
+    "volume": 1094923,
     "avg_volume": 2490316,
     "off_high": -1.8
-   },
-   {
-    "symbol": "GRMN",
-    "name": "Garmin",
-    "sector": "Consumer Discretionary",
-    "price": 283.98,
-    "change": -0.85,
-    "gap": -0.27,
-    "relvol": 2.55,
-    "volume": 350238,
-    "avg_volume": 813742,
-    "off_high": -9.6
    },
    {
     "symbol": "KO",
     "name": "Coca-Cola Company (The)",
     "sector": "Consumer Staples",
-    "price": 94.46,
-    "change": -0.43,
-    "gap": -0.31,
-    "relvol": 1.73,
-    "volume": 8627741,
-    "avg_volume": 18998220,
-    "off_high": -6.1
-   },
-   {
-    "symbol": "BEN",
-    "name": "Franklin Resources",
-    "sector": "Financials",
-    "price": 31.33,
+    "price": 94.48,
     "change": -0.4,
-    "gap": -0.13,
-    "relvol": 1.63,
-    "volume": 922157,
-    "avg_volume": 3675764,
-    "off_high": -14.9
+    "gap": -0.31,
+    "relvol": 1.9,
+    "volume": 10044505,
+    "avg_volume": 18998220,
+    "off_high": -6.0
    },
    {
-    "symbol": "AMCR",
-    "name": "Amcor",
-    "sector": "Materials",
-    "price": 41.17,
-    "change": -0.18,
-    "gap": 0.32,
-    "relvol": 1.55,
-    "volume": 1609517,
-    "avg_volume": 3686274,
-    "off_high": -17.2
+    "symbol": "GNRC",
+    "name": "Generac",
+    "sector": "Industrials",
+    "price": 240.21,
+    "change": -0.83,
+    "gap": -0.09,
+    "relvol": 1.86,
+    "volume": 518661,
+    "avg_volume": 1110994,
+    "off_high": -17.0
+   },
+   {
+    "symbol": "RDDT",
+    "name": "Reddit",
+    "sector": "Communication Services",
+    "price": 108.68,
+    "change": -3.03,
+    "gap": -0.87,
+    "relvol": 1.77,
+    "volume": 2916235,
+    "avg_volume": 5668982,
+    "off_high": -47.8
+   },
+   {
+    "symbol": "APTV",
+    "name": "Aptiv",
+    "sector": "Consumer Discretionary",
+    "price": 37.24,
+    "change": -1.29,
+    "gap": -0.21,
+    "relvol": 1.69,
+    "volume": 1293466,
+    "avg_volume": 3512056,
+    "off_high": -40.9
+   },
+   {
+    "symbol": "HUBB",
+    "name": "Hubbell Incorporated",
+    "sector": "Industrials",
+    "price": 444.97,
+    "change": -0.56,
+    "gap": -0.33,
+    "relvol": 1.67,
+    "volume": 155564,
+    "avg_volume": 588203,
+    "off_high": -15.9
+   },
+   {
+    "symbol": "GRMN",
+    "name": "Garmin",
+    "sector": "Consumer Discretionary",
+    "price": 283.99,
+    "change": -0.85,
+    "gap": -0.27,
+    "relvol": 1.53,
+    "volume": 210195,
+    "avg_volume": 813742,
+    "off_high": -9.6
    }
   ],
-  "beaten_down": [],
+  "beaten_down": [
+   {
+    "symbol": "RDDT",
+    "name": "Reddit",
+    "sector": "Communication Services",
+    "price": 108.68,
+    "change": -3.03,
+    "gap": -0.87,
+    "relvol": 1.77,
+    "volume": 2916235,
+    "avg_volume": 5668982,
+    "off_high": -47.8
+   },
+   {
+    "symbol": "APTV",
+    "name": "Aptiv",
+    "sector": "Consumer Discretionary",
+    "price": 37.24,
+    "change": -1.29,
+    "gap": -0.21,
+    "relvol": 1.69,
+    "volume": 1293466,
+    "avg_volume": 3512056,
+    "off_high": -40.9
+   }
+  ],
   "big_gap": []
  }
 }
