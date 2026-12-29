@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-29 09:45 ET",
+ "updated": "2026-12-29 09:50 ET",
  "session": "2026-12-29",
- "data_time": "09:45",
+ "data_time": "09:50",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 141.73,
-   "volume": 20118907,
-   "change": -0.08
+   "price": 141.53,
+   "volume": 22737386,
+   "change": -0.23
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 86.88,
-   "volume": 11659322,
-   "change": -0.94
+   "price": 86.04,
+   "volume": 13930935,
+   "change": -1.89
   },
   {
    "symbol": "INTC",
    "name": "Intel",
-   "price": 57.68,
-   "volume": 7018763,
-   "change": -1.3
+   "price": 57.75,
+   "volume": 7945433,
+   "change": -1.18
   }
  ],
  "lists": {
@@ -41,49 +41,37 @@
     "symbol": "MAS",
     "name": "Masco",
     "sector": "Industrials",
-    "price": 76.87,
-    "change": -0.3,
-    "gap": -0.51,
-    "relvol": 2.88,
-    "volume": 239837,
+    "price": 76.89,
+    "change": -0.27,
+    "gap": -0.66,
+    "relvol": 2.39,
+    "volume": 240177,
     "avg_volume": 2307650,
     "off_high": -13.2
-   },
-   {
-    "symbol": "FTV",
-    "name": "Fortive",
-    "sector": "Industrials",
-    "price": 64.79,
-    "change": -0.38,
-    "gap": -0.15,
-    "relvol": 2.06,
-    "volume": 130295,
-    "avg_volume": 2742234,
-    "off_high": -6.0
    },
    {
     "symbol": "GRMN",
     "name": "Garmin",
     "sector": "Consumer Discretionary",
-    "price": 284.34,
-    "change": -0.73,
-    "gap": -0.45,
-    "relvol": 1.8,
-    "volume": 58126,
+    "price": 284.02,
+    "change": -0.84,
+    "gap": -0.27,
+    "relvol": 2.27,
+    "volume": 93669,
     "avg_volume": 813742,
-    "off_high": -9.5
+    "off_high": -9.6
    },
    {
-    "symbol": "UHS",
-    "name": "Universal Health Services",
-    "sector": "Health Care",
-    "price": 197.36,
-    "change": -0.53,
-    "gap": -0.15,
-    "relvol": 1.66,
-    "volume": 46164,
-    "avg_volume": 720780,
-    "off_high": -3.6
+    "symbol": "FTV",
+    "name": "Fortive",
+    "sector": "Industrials",
+    "price": 64.78,
+    "change": -0.4,
+    "gap": -0.18,
+    "relvol": 1.63,
+    "volume": 123364,
+    "avg_volume": 2742234,
+    "off_high": -6.0
    }
   ],
   "beaten_down": [],
