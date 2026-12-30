@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30 09:40 ET",
+ "updated": "2026-12-30 09:45 ET",
  "session": "2026-12-30",
- "data_time": "09:40",
+ "data_time": "09:45",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 137.1,
-   "volume": 25143007,
-   "change": -2.15
+   "price": 137.6,
+   "volume": 29995967,
+   "change": -1.79
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 86.95,
-   "volume": 9793672,
-   "change": 0.5
+   "price": 87.45,
+   "volume": 11507653,
+   "change": 1.07
   },
   {
    "symbol": "MU",
    "name": "Micron Technology",
-   "price": 710.58,
-   "volume": 5499267,
-   "change": -0.25
+   "price": 713.17,
+   "volume": 9153669,
+   "change": 0.12
   }
  ],
  "lists": {
@@ -40,61 +40,73 @@
     "symbol": "OKTA",
     "name": "Okta, Inc.",
     "sector": "Information Technology",
-    "price": 261.93,
-    "change": 8.01,
+    "price": 260.43,
+    "change": 7.39,
     "gap": 2.27,
-    "relvol": 3.58,
-    "volume": 821657,
+    "relvol": 3.72,
+    "volume": 993895,
     "avg_volume": 4129198,
-    "off_high": -0.4
+    "off_high": -1.1
    },
    {
     "symbol": "NRG",
     "name": "NRG Energy",
     "sector": "Utilities",
-    "price": 111.66,
-    "change": 3.76,
+    "price": 111.87,
+    "change": 3.96,
     "gap": 2.82,
-    "relvol": 3.31,
-    "volume": 409051,
+    "relvol": 2.96,
+    "volume": 441294,
     "avg_volume": 3671612,
-    "off_high": -22.8
+    "off_high": -22.7
    },
    {
     "symbol": "ABT",
     "name": "Abbott Laboratories",
     "sector": "Health Care",
-    "price": 113.09,
-    "change": 5.71,
+    "price": 112.56,
+    "change": 5.22,
     "gap": 3.22,
-    "relvol": 2.78,
-    "volume": 1218050,
+    "relvol": 2.69,
+    "volume": 1340373,
     "avg_volume": 7966488,
-    "off_high": -3.6
-   },
-   {
-    "symbol": "AKAM",
-    "name": "Akamai Technologies",
-    "sector": "Information Technology",
-    "price": 127.38,
-    "change": 4.41,
-    "gap": 3.14,
-    "relvol": 1.73,
-    "volume": 724931,
-    "avg_volume": 6072890,
-    "off_high": -2.8
+    "off_high": -4.1
    },
    {
     "symbol": "GEN",
     "name": "Gen Digital",
     "sector": "Information Technology",
-    "price": 34.44,
-    "change": 3.33,
+    "price": 34.6,
+    "change": 3.81,
     "gap": 1.95,
-    "relvol": 1.72,
-    "volume": 399843,
+    "relvol": 2.03,
+    "volume": 561844,
     "avg_volume": 7957120,
     "off_high": -0.1
+   },
+   {
+    "symbol": "AKAM",
+    "name": "Akamai Technologies",
+    "sector": "Information Technology",
+    "price": 128.49,
+    "change": 5.32,
+    "gap": 3.14,
+    "relvol": 1.83,
+    "volume": 902857,
+    "avg_volume": 6072890,
+    "off_high": -2.0
+   },
+   {
+    "symbol": "UAL",
+    "name": "United Airlines Holdings",
+    "sector": "Industrials",
+    "price": 112.27,
+    "change": 4.07,
+    "gap": 2.19,
+    "relvol": 1.68,
+    "volume": 414946,
+    "avg_volume": 4679066,
+    "off_high": -18.9
    }
   ],
   "down_busy": [
@@ -102,13 +114,13 @@
     "symbol": "PKG",
     "name": "Packaging Corporation of America",
     "sector": "Materials",
-    "price": 233.47,
-    "change": -0.66,
+    "price": 233.05,
+    "change": -0.83,
     "gap": -0.1,
-    "relvol": 1.89,
-    "volume": 44307,
+    "relvol": 2.13,
+    "volume": 53213,
     "avg_volume": 751018,
-    "off_high": -11.1
+    "off_high": -11.2
    }
   ],
   "beaten_down": [
@@ -116,13 +128,13 @@
     "symbol": "NRG",
     "name": "NRG Energy",
     "sector": "Utilities",
-    "price": 111.66,
-    "change": 3.76,
+    "price": 111.87,
+    "change": 3.96,
     "gap": 2.82,
-    "relvol": 3.31,
-    "volume": 409051,
+    "relvol": 2.96,
+    "volume": 441294,
     "avg_volume": 3671612,
-    "off_high": -22.8
+    "off_high": -22.7
    }
   ],
   "big_gap": [
@@ -130,37 +142,37 @@
     "symbol": "CRWD",
     "name": "CrowdStrike",
     "sector": "Information Technology",
-    "price": 276.58,
-    "change": 5.11,
+    "price": 277.6,
+    "change": 5.5,
     "gap": 3.37,
-    "relvol": 1.2,
-    "volume": 1535587,
+    "relvol": 1.27,
+    "volume": 1828293,
     "avg_volume": 10877780,
-    "off_high": -3.6
+    "off_high": -3.3
    },
    {
     "symbol": "ABT",
     "name": "Abbott Laboratories",
     "sector": "Health Care",
-    "price": 113.09,
-    "change": 5.71,
+    "price": 112.56,
+    "change": 5.22,
     "gap": 3.22,
-    "relvol": 2.78,
-    "volume": 1218050,
+    "relvol": 2.69,
+    "volume": 1340373,
     "avg_volume": 7966488,
-    "off_high": -3.6
+    "off_high": -4.1
    },
    {
     "symbol": "AKAM",
     "name": "Akamai Technologies",
     "sector": "Information Technology",
-    "price": 127.38,
-    "change": 4.41,
+    "price": 128.49,
+    "change": 5.32,
     "gap": 3.14,
-    "relvol": 1.73,
-    "volume": 724931,
+    "relvol": 1.83,
+    "volume": 902857,
     "avg_volume": 6072890,
-    "off_high": -2.8
+    "off_high": -2.0
    }
   ]
  }
