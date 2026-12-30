@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-29 16:25 ET",
- "session": "2026-12-29",
- "data_time": "15:55",
- "checked": 501,
+ "updated": "2026-12-30 09:30 ET",
+ "session": "2026-12-30",
+ "data_time": "09:30",
+ "checked": 468,
  "missing": 2,
  "settings": {
   "busy_relvol": 1.5,
@@ -13,334 +13,80 @@
  },
  "most_traded": [
   {
-   "symbol": "NVDA",
-   "name": "Nvidia",
-   "price": 140.1,
-   "volume": 298084250,
-   "change": -1.23
+   "symbol": "TSLA",
+   "name": "Tesla, Inc.",
+   "price": 387.95,
+   "volume": 806782,
+   "change": 0.97
   },
   {
-   "symbol": "SNDK",
-   "name": "Sandisk",
-   "price": 86.51,
-   "volume": 64506820,
-   "change": -1.36
+   "symbol": "UBER",
+   "name": "Uber",
+   "price": 59.01,
+   "volume": 638125,
+   "change": 0.25
   },
   {
-   "symbol": "INTC",
-   "name": "Intel",
-   "price": 57.53,
-   "volume": 47229350,
-   "change": -1.56
+   "symbol": "CRM",
+   "name": "Salesforce",
+   "price": 156.14,
+   "volume": 185812,
+   "change": -0.1
   }
  ],
  "lists": {
-  "up_busy": [
-   {
-    "symbol": "TPR",
-    "name": "Tapestry, Inc.",
-    "sector": "Consumer Discretionary",
-    "price": 133.84,
-    "change": 2.29,
-    "gap": -0.26,
-    "relvol": 2.7,
-    "volume": 5373793,
-    "avg_volume": 2787714,
-    "off_high": -18.8
-   },
-   {
-    "symbol": "CBOE",
-    "name": "Cboe Global Markets",
-    "sector": "Financials",
-    "price": 379.76,
-    "change": 1.13,
-    "gap": 0.51,
-    "relvol": 2.59,
-    "volume": 1460035,
-    "avg_volume": 1058574,
-    "off_high": -3.0
-   },
-   {
-    "symbol": "A",
-    "name": "Agilent Technologies",
-    "sector": "Health Care",
-    "price": 185.1,
-    "change": 0.14,
-    "gap": -0.35,
-    "relvol": 2.32,
-    "volume": 2186546,
-    "avg_volume": 1948438,
-    "off_high": -2.1
-   },
-   {
-    "symbol": "CLX",
-    "name": "Clorox",
-    "sector": "Consumer Staples",
-    "price": 104.26,
-    "change": 0.37,
-    "gap": -0.22,
-    "relvol": 1.78,
-    "volume": 2500320,
-    "avg_volume": 2729660,
-    "off_high": -9.9
-   },
-   {
-    "symbol": "BEN",
-    "name": "Franklin Resources",
-    "sector": "Financials",
-    "price": 31.49,
-    "change": 0.11,
-    "gap": -0.13,
-    "relvol": 1.73,
-    "volume": 3937535,
-    "avg_volume": 3675764,
-    "off_high": -14.4
-   },
-   {
-    "symbol": "PANW",
-    "name": "Palo Alto Networks",
-    "sector": "Information Technology",
-    "price": 507.74,
-    "change": 1.53,
-    "gap": 0.57,
-    "relvol": 1.66,
-    "volume": 7712491,
-    "avg_volume": 7659570,
-    "off_high": -1.2
-   },
-   {
-    "symbol": "EL",
-    "name": "Est\u00e9e Lauder Companies (The)",
-    "sector": "Consumer Staples",
-    "price": 102.38,
-    "change": 0.08,
-    "gap": -0.46,
-    "relvol": 1.65,
-    "volume": 3035924,
-    "avg_volume": 3540868,
-    "off_high": -13.7
-   },
-   {
-    "symbol": "CMI",
-    "name": "Cummins",
-    "sector": "Industrials",
-    "price": 453.51,
-    "change": 0.08,
-    "gap": -0.24,
-    "relvol": 1.55,
-    "volume": 1088646,
-    "avg_volume": 1484150,
-    "off_high": -35.3
-   },
-   {
-    "symbol": "MA",
-    "name": "Mastercard",
-    "sector": "Financials",
-    "price": 683.2,
-    "change": 0.17,
-    "gap": 0.21,
-    "relvol": 1.51,
-    "volume": 2597141,
-    "avg_volume": 3056258,
-    "off_high": -0.4
-   }
-  ],
-  "down_busy": [
-   {
-    "symbol": "DG",
-    "name": "Dollar General",
-    "sector": "Consumer Staples",
-    "price": 143.96,
-    "change": -0.32,
-    "gap": -0.25,
-    "relvol": 3.19,
-    "volume": 5149666,
-    "avg_volume": 2490316,
-    "off_high": -0.8
-   },
-   {
-    "symbol": "APTV",
-    "name": "Aptiv",
-    "sector": "Consumer Discretionary",
-    "price": 37.38,
-    "change": -0.91,
-    "gap": -0.21,
-    "relvol": 2.03,
-    "volume": 4851312,
-    "avg_volume": 3512056,
-    "off_high": -40.6
-   },
-   {
-    "symbol": "GNRC",
-    "name": "Generac",
-    "sector": "Industrials",
-    "price": 239.06,
-    "change": -1.3,
-    "gap": -0.09,
-    "relvol": 2.02,
-    "volume": 1281727,
-    "avg_volume": 1110994,
-    "off_high": -17.4
-   },
-   {
-    "symbol": "GRMN",
-    "name": "Garmin",
-    "sector": "Consumer Discretionary",
-    "price": 285.73,
-    "change": -0.24,
-    "gap": -0.27,
-    "relvol": 2.0,
-    "volume": 926203,
-    "avg_volume": 813742,
-    "off_high": -9.1
-   },
+  "up_busy": [],
+  "down_busy": [],
+  "beaten_down": [],
+  "big_gap": [
    {
     "symbol": "ABT",
     "name": "Abbott Laboratories",
     "sector": "Health Care",
-    "price": 107.02,
-    "change": -0.47,
-    "gap": -0.37,
-    "relvol": 1.92,
-    "volume": 8225190,
-    "avg_volume": 8042838,
-    "off_high": -8.8
+    "price": 111.43,
+    "change": 4.16,
+    "gap": 4.16,
+    "relvol": 0.0,
+    "volume": 0,
+    "avg_volume": 7966488,
+    "off_high": -5.0
    },
    {
-    "symbol": "UBER",
-    "name": "Uber",
-    "sector": "Industrials",
-    "price": 58.88,
-    "change": -3.25,
-    "gap": -0.3,
-    "relvol": 1.91,
-    "volume": 33772597,
-    "avg_volume": 20149224,
-    "off_high": -28.5
+    "symbol": "AKAM",
+    "name": "Akamai Technologies",
+    "sector": "Information Technology",
+    "price": 126.35,
+    "change": 3.56,
+    "gap": 3.56,
+    "relvol": 0.0,
+    "volume": 0,
+    "avg_volume": 6072890,
+    "off_high": -3.6
    },
    {
-    "symbol": "TXT",
-    "name": "Textron",
-    "sector": "Industrials",
-    "price": 81.39,
-    "change": -1.18,
-    "gap": -0.06,
-    "relvol": 1.89,
-    "volume": 2407710,
-    "avg_volume": 2082094,
-    "off_high": -16.4
-   },
-   {
-    "symbol": "NI",
-    "name": "NiSource",
+    "symbol": "NRG",
+    "name": "NRG Energy",
     "sector": "Utilities",
-    "price": 43.69,
-    "change": -0.09,
-    "gap": -0.23,
-    "relvol": 1.73,
-    "volume": 4297364,
-    "avg_volume": 5590026,
-    "off_high": -9.1
+    "price": 111.18,
+    "change": 3.31,
+    "gap": 3.31,
+    "relvol": 0.0,
+    "volume": 0,
+    "avg_volume": 3671612,
+    "off_high": -23.2
    },
    {
-    "symbol": "KO",
-    "name": "Coca-Cola Company (The)",
-    "sector": "Consumer Staples",
-    "price": 94.71,
-    "change": -0.16,
-    "gap": -0.31,
-    "relvol": 1.72,
-    "volume": 18066421,
-    "avg_volume": 18998480,
-    "off_high": -5.8
-   },
-   {
-    "symbol": "SRE",
-    "name": "Sempra",
-    "sector": "Utilities",
-    "price": 78.88,
-    "change": -0.37,
-    "gap": -0.2,
-    "relvol": 1.7,
-    "volume": 5411454,
-    "avg_volume": 4743760,
-    "off_high": -17.9
-   },
-   {
-    "symbol": "RDDT",
-    "name": "Reddit",
-    "sector": "Communication Services",
-    "price": 107.68,
-    "change": -3.93,
-    "gap": -0.87,
-    "relvol": 1.66,
-    "volume": 6034230,
-    "avg_volume": 5668982,
-    "off_high": -48.2
-   },
-   {
-    "symbol": "VMC",
-    "name": "Vulcan Materials Company",
-    "sector": "Materials",
-    "price": 287.69,
-    "change": -0.15,
-    "gap": -0.37,
-    "relvol": 1.57,
-    "volume": 1134156,
-    "avg_volume": 1234680,
-    "off_high": -5.9
+    "symbol": "OKTA",
+    "name": "Okta, Inc.",
+    "sector": "Information Technology",
+    "price": 250.34,
+    "change": 3.23,
+    "gap": 3.23,
+    "relvol": 0.0,
+    "volume": 0,
+    "avg_volume": 4129198,
+    "off_high": 0.0
    }
-  ],
-  "beaten_down": [
-   {
-    "symbol": "APTV",
-    "name": "Aptiv",
-    "sector": "Consumer Discretionary",
-    "price": 37.38,
-    "change": -0.91,
-    "gap": -0.21,
-    "relvol": 2.03,
-    "volume": 4851312,
-    "avg_volume": 3512056,
-    "off_high": -40.6
-   },
-   {
-    "symbol": "UBER",
-    "name": "Uber",
-    "sector": "Industrials",
-    "price": 58.88,
-    "change": -3.25,
-    "gap": -0.3,
-    "relvol": 1.91,
-    "volume": 33772597,
-    "avg_volume": 20149224,
-    "off_high": -28.5
-   },
-   {
-    "symbol": "RDDT",
-    "name": "Reddit",
-    "sector": "Communication Services",
-    "price": 107.68,
-    "change": -3.93,
-    "gap": -0.87,
-    "relvol": 1.66,
-    "volume": 6034230,
-    "avg_volume": 5668982,
-    "off_high": -48.2
-   },
-   {
-    "symbol": "CMI",
-    "name": "Cummins",
-    "sector": "Industrials",
-    "price": 453.51,
-    "change": 0.08,
-    "gap": -0.24,
-    "relvol": 1.55,
-    "volume": 1088646,
-    "avg_volume": 1484150,
-    "off_high": -35.3
-   }
-  ],
-  "big_gap": []
+  ]
  }
 }
