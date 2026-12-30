@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 16:15 ET",
+ "updated": "2026-12-30 16:20 ET",
  "session": "2026-12-30",
  "data_time": "15:55",
  "checked": 501,
@@ -85,6 +85,18 @@
     "off_high": -5.0
    },
    {
+    "symbol": "VEEV",
+    "name": "Veeva Systems",
+    "sector": "Health Care",
+    "price": 277.89,
+    "change": 0.25,
+    "gap": 0.05,
+    "relvol": 1.68,
+    "volume": 1070638,
+    "avg_volume": 1430140,
+    "off_high": -14.8
+   },
+   {
     "symbol": "NOW",
     "name": "ServiceNow",
     "sector": "Information Technology",
@@ -95,18 +107,6 @@
     "volume": 22102554,
     "avg_volume": 18887240,
     "off_high": -49.2
-   },
-   {
-    "symbol": "VEEV",
-    "name": "Veeva Systems",
-    "sector": "Health Care",
-    "price": 277.95,
-    "change": 0.27,
-    "gap": 0.05,
-    "relvol": 1.64,
-    "volume": 1046122,
-    "avg_volume": 1430140,
-    "off_high": -14.7
    },
    {
     "symbol": "LDOS",
