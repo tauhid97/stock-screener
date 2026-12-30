@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-30 10:45 ET",
+ "updated": "2026-12-30 10:50 ET",
  "session": "2026-12-30",
- "data_time": "10:45",
+ "data_time": "10:50",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 137.57,
-   "volume": 97115419,
-   "change": -1.81
+   "price": 137.95,
+   "volume": 146979282,
+   "change": -1.54
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 86.18,
-   "volume": 47748089,
-   "change": -0.39
+   "price": 86.66,
+   "volume": 48683781,
+   "change": 0.16
   },
   {
    "symbol": "INTC",
    "name": "Intel",
-   "price": 56.88,
-   "volume": 15314151,
-   "change": -1.08
+   "price": 57.11,
+   "volume": 16045861,
+   "change": -0.68
   }
  ],
  "lists": {
@@ -40,49 +40,49 @@
     "symbol": "OKTA",
     "name": "Okta, Inc.",
     "sector": "Information Technology",
-    "price": 261.62,
-    "change": 7.89,
+    "price": 262.2,
+    "change": 8.12,
     "gap": 2.27,
-    "relvol": 3.5,
-    "volume": 2014394,
+    "relvol": 3.45,
+    "volume": 2053192,
     "avg_volume": 4129198,
-    "off_high": -0.6
+    "off_high": -0.4
    },
    {
     "symbol": "GEN",
     "name": "Gen Digital",
     "sector": "Information Technology",
-    "price": 34.71,
-    "change": 4.14,
+    "price": 34.81,
+    "change": 4.43,
     "gap": 1.95,
-    "relvol": 3.15,
-    "volume": 2403908,
+    "relvol": 3.04,
+    "volume": 2466722,
     "avg_volume": 7957120,
-    "off_high": -1.4
+    "off_high": -1.1
    },
    {
     "symbol": "ABT",
     "name": "Abbott Laboratories",
     "sector": "Health Care",
-    "price": 111.86,
-    "change": 4.56,
+    "price": 111.5,
+    "change": 4.23,
     "gap": 3.31,
     "relvol": 2.67,
-    "volume": 2879769,
+    "volume": 3013359,
     "avg_volume": 7966488,
-    "off_high": -4.7
+    "off_high": -5.0
    },
    {
     "symbol": "DDOG",
     "name": "Datadog",
     "sector": "Information Technology",
-    "price": 208.16,
-    "change": 6.73,
+    "price": 208.65,
+    "change": 6.98,
     "gap": 1.6,
-    "relvol": 2.45,
-    "volume": 1478221,
+    "relvol": 2.48,
+    "volume": 1566435,
     "avg_volume": 4928382,
-    "off_high": -30.8
+    "off_high": -30.6
    },
    {
     "symbol": "NRG",
@@ -91,8 +91,8 @@
     "price": 108.64,
     "change": 0.96,
     "gap": 2.83,
-    "relvol": 2.22,
-    "volume": 895749,
+    "relvol": 2.21,
+    "volume": 928614,
     "avg_volume": 3671612,
     "off_high": -24.9
    },
@@ -100,61 +100,61 @@
     "symbol": "AKAM",
     "name": "Akamai Technologies",
     "sector": "Information Technology",
-    "price": 128.04,
-    "change": 4.95,
+    "price": 128.18,
+    "change": 5.07,
     "gap": 3.14,
-    "relvol": 1.84,
-    "volume": 2073814,
+    "relvol": 1.86,
+    "volume": 2094648,
     "avg_volume": 6072890,
-    "off_high": -2.3
+    "off_high": -2.2
    },
    {
     "symbol": "UAL",
     "name": "United Airlines Holdings",
     "sector": "Industrials",
-    "price": 110.87,
-    "change": 2.77,
+    "price": 110.79,
+    "change": 2.7,
     "gap": 2.19,
-    "relvol": 1.82,
-    "volume": 1072804,
+    "relvol": 1.79,
+    "volume": 1089565,
     "avg_volume": 4679066,
     "off_high": -20.0
-   },
-   {
-    "symbol": "PANW",
-    "name": "Palo Alto Networks",
-    "sector": "Information Technology",
-    "price": 533.71,
-    "change": 5.12,
-    "gap": 1.8,
-    "relvol": 1.65,
-    "volume": 2914851,
-    "avg_volume": 7589760,
-    "off_high": -0.4
    },
    {
     "symbol": "CRWD",
     "name": "CrowdStrike",
     "sector": "Information Technology",
-    "price": 279.24,
-    "change": 6.12,
+    "price": 279.46,
+    "change": 6.21,
     "gap": 3.37,
-    "relvol": 1.64,
-    "volume": 4388017,
+    "relvol": 1.66,
+    "volume": 4572161,
     "avg_volume": 10877780,
-    "off_high": -2.7
+    "off_high": -2.6
+   },
+   {
+    "symbol": "PANW",
+    "name": "Palo Alto Networks",
+    "sector": "Information Technology",
+    "price": 533.02,
+    "change": 4.99,
+    "gap": 1.8,
+    "relvol": 1.65,
+    "volume": 2999013,
+    "avg_volume": 7589760,
+    "off_high": -0.5
    },
    {
     "symbol": "PLTR",
     "name": "Palantir Technologies",
     "sector": "Information Technology",
-    "price": 214.35,
-    "change": 2.79,
+    "price": 214.96,
+    "change": 3.08,
     "gap": 0.83,
-    "relvol": 1.57,
-    "volume": 7957382,
+    "relvol": 1.55,
+    "volume": 8142842,
     "avg_volume": 21614210,
-    "off_high": -0.8
+    "off_high": -0.6
    }
   ],
   "down_busy": [
@@ -162,35 +162,47 @@
     "symbol": "GE",
     "name": "GE Aerospace",
     "sector": "Industrials",
-    "price": 351.8,
-    "change": -0.75,
+    "price": 352.15,
+    "change": -0.65,
     "gap": 0.14,
-    "relvol": 1.84,
-    "volume": 1254363,
+    "relvol": 1.79,
+    "volume": 1275110,
     "avg_volume": 4821508,
-    "off_high": -9.5
+    "off_high": -9.4
    },
    {
     "symbol": "AIG",
     "name": "American International Group",
     "sector": "Financials",
-    "price": 77.41,
-    "change": -0.27,
+    "price": 77.43,
+    "change": -0.24,
     "gap": -0.18,
-    "relvol": 1.82,
-    "volume": 657624,
+    "relvol": 1.78,
+    "volume": 669830,
     "avg_volume": 3600518,
     "off_high": -7.7
+   },
+   {
+    "symbol": "TGT",
+    "name": "Target Corporation",
+    "sector": "Consumer Staples",
+    "price": 159.81,
+    "change": -1.33,
+    "gap": -0.17,
+    "relvol": 1.65,
+    "volume": 1274447,
+    "avg_volume": 4175530,
+    "off_high": -11.6
    },
    {
     "symbol": "WAB",
     "name": "Wabtec",
     "sector": "Industrials",
-    "price": 287.58,
-    "change": -0.81,
+    "price": 287.64,
+    "change": -0.79,
     "gap": -0.3,
-    "relvol": 1.63,
-    "volume": 165145,
+    "relvol": 1.57,
+    "volume": 166516,
     "avg_volume": 989626,
     "off_high": -6.6
    }
@@ -200,13 +212,13 @@
     "symbol": "DDOG",
     "name": "Datadog",
     "sector": "Information Technology",
-    "price": 208.16,
-    "change": 6.73,
+    "price": 208.65,
+    "change": 6.98,
     "gap": 1.6,
-    "relvol": 2.45,
-    "volume": 1478221,
+    "relvol": 2.48,
+    "volume": 1566435,
     "avg_volume": 4928382,
-    "off_high": -30.8
+    "off_high": -30.6
    },
    {
     "symbol": "NRG",
@@ -215,8 +227,8 @@
     "price": 108.64,
     "change": 0.96,
     "gap": 2.83,
-    "relvol": 2.22,
-    "volume": 895749,
+    "relvol": 2.21,
+    "volume": 928614,
     "avg_volume": 3671612,
     "off_high": -24.9
    },
@@ -224,11 +236,11 @@
     "symbol": "UAL",
     "name": "United Airlines Holdings",
     "sector": "Industrials",
-    "price": 110.87,
-    "change": 2.77,
+    "price": 110.79,
+    "change": 2.7,
     "gap": 2.19,
-    "relvol": 1.82,
-    "volume": 1072804,
+    "relvol": 1.79,
+    "volume": 1089565,
     "avg_volume": 4679066,
     "off_high": -20.0
    }
@@ -238,37 +250,37 @@
     "symbol": "CRWD",
     "name": "CrowdStrike",
     "sector": "Information Technology",
-    "price": 279.24,
-    "change": 6.12,
+    "price": 279.46,
+    "change": 6.21,
     "gap": 3.37,
-    "relvol": 1.64,
-    "volume": 4388017,
+    "relvol": 1.66,
+    "volume": 4572161,
     "avg_volume": 10877780,
-    "off_high": -2.7
+    "off_high": -2.6
    },
    {
     "symbol": "ABT",
     "name": "Abbott Laboratories",
     "sector": "Health Care",
-    "price": 111.86,
-    "change": 4.56,
+    "price": 111.5,
+    "change": 4.23,
     "gap": 3.31,
     "relvol": 2.67,
-    "volume": 2879769,
+    "volume": 3013359,
     "avg_volume": 7966488,
-    "off_high": -4.7
+    "off_high": -5.0
    },
    {
     "symbol": "AKAM",
     "name": "Akamai Technologies",
     "sector": "Information Technology",
-    "price": 128.04,
-    "change": 4.95,
+    "price": 128.18,
+    "change": 5.07,
     "gap": 3.14,
-    "relvol": 1.84,
-    "volume": 2073814,
+    "relvol": 1.86,
+    "volume": 2094648,
     "avg_volume": 6072890,
-    "off_high": -2.3
+    "off_high": -2.2
    }
   ]
  }
