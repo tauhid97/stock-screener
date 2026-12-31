@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31 12:05 ET",
+ "updated": "2026-12-31 12:10 ET",
  "session": "2026-12-31",
- "data_time": "12:05",
+ "data_time": "12:10",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 134.82,
-   "volume": 150076019,
-   "change": -1.35
+   "price": 134.81,
+   "volume": 150952440,
+   "change": -1.36
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 84.39,
-   "volume": 55067436,
-   "change": -1.36
+   "price": 84.11,
+   "volume": 55722600,
+   "change": -1.68
   },
   {
    "symbol": "FCX",
    "name": "Freeport-McMoRan",
-   "price": 56.46,
-   "volume": 23810628,
-   "change": 12.84
+   "price": 56.52,
+   "volume": 23958766,
+   "change": 12.97
   }
  ],
  "lists": {
@@ -40,37 +40,13 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 56.46,
-    "change": 12.84,
+    "price": 56.52,
+    "change": 12.97,
     "gap": 11.53,
-    "relvol": 7.06,
-    "volume": 23810628,
+    "relvol": 6.97,
+    "volume": 23958766,
     "avg_volume": 13846692,
     "off_high": -29.6
-   },
-   {
-    "symbol": "DDOG",
-    "name": "Datadog",
-    "sector": "Information Technology",
-    "price": 203.14,
-    "change": 0.35,
-    "gap": 1.04,
-    "relvol": 1.67,
-    "volume": 1655228,
-    "avg_volume": 4952166,
-    "off_high": -32.4
-   },
-   {
-    "symbol": "CHRW",
-    "name": "C.H. Robinson",
-    "sector": "Industrials",
-    "price": 150.13,
-    "change": 3.24,
-    "gap": 0.83,
-    "relvol": 1.5,
-    "volume": 585105,
-    "avg_volume": 1875260,
-    "off_high": -28.6
    }
   ],
   "down_busy": [
@@ -78,37 +54,49 @@
     "symbol": "PYPL",
     "name": "PayPal",
     "sector": "Financials",
-    "price": 54.19,
-    "change": -2.95,
+    "price": 54.15,
+    "change": -3.03,
     "gap": -0.2,
     "relvol": 1.73,
-    "volume": 3771492,
+    "volume": 3844061,
     "avg_volume": 9649608,
-    "off_high": -13.6
+    "off_high": -13.7
    },
    {
     "symbol": "XEL",
     "name": "Xcel Energy",
     "sector": "Utilities",
-    "price": 78.61,
-    "change": -0.29,
+    "price": 78.53,
+    "change": -0.4,
     "gap": 0.16,
-    "relvol": 1.67,
-    "volume": 2380351,
+    "relvol": 1.66,
+    "volume": 2401963,
     "avg_volume": 8276998,
-    "off_high": -5.2
+    "off_high": -5.3
+   },
+   {
+    "symbol": "DDOG",
+    "name": "Datadog",
+    "sector": "Information Technology",
+    "price": 202.39,
+    "change": -0.02,
+    "gap": 1.04,
+    "relvol": 1.65,
+    "volume": 1671237,
+    "avg_volume": 4952166,
+    "off_high": -32.7
    },
    {
     "symbol": "GEN",
     "name": "Gen Digital",
     "sector": "Information Technology",
-    "price": 34.11,
-    "change": -2.15,
+    "price": 34.04,
+    "change": -2.34,
     "gap": 0.79,
-    "relvol": 1.6,
-    "volume": 2517561,
+    "relvol": 1.58,
+    "volume": 2551592,
     "avg_volume": 8037978,
-    "off_high": -3.1
+    "off_high": -3.3
    }
   ],
   "beaten_down": [
@@ -116,11 +104,11 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 56.46,
-    "change": 12.84,
+    "price": 56.52,
+    "change": 12.97,
     "gap": 11.53,
-    "relvol": 7.06,
-    "volume": 23810628,
+    "relvol": 6.97,
+    "volume": 23958766,
     "avg_volume": 13846692,
     "off_high": -29.6
    },
@@ -128,25 +116,13 @@
     "symbol": "DDOG",
     "name": "Datadog",
     "sector": "Information Technology",
-    "price": 203.14,
-    "change": 0.35,
+    "price": 202.39,
+    "change": -0.02,
     "gap": 1.04,
-    "relvol": 1.67,
-    "volume": 1655228,
+    "relvol": 1.65,
+    "volume": 1671237,
     "avg_volume": 4952166,
-    "off_high": -32.4
-   },
-   {
-    "symbol": "CHRW",
-    "name": "C.H. Robinson",
-    "sector": "Industrials",
-    "price": 150.13,
-    "change": 3.24,
-    "gap": 0.83,
-    "relvol": 1.5,
-    "volume": 585105,
-    "avg_volume": 1875260,
-    "off_high": -28.6
+    "off_high": -32.7
    }
   ],
   "big_gap": [
@@ -154,11 +130,11 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 56.46,
-    "change": 12.84,
+    "price": 56.52,
+    "change": 12.97,
     "gap": 11.53,
-    "relvol": 7.06,
-    "volume": 23810628,
+    "relvol": 6.97,
+    "volume": 23958766,
     "avg_volume": 13846692,
     "off_high": -29.6
    },
@@ -166,25 +142,25 @@
     "symbol": "COIN",
     "name": "Coinbase",
     "sector": "Financials",
-    "price": 94.51,
-    "change": 1.3,
+    "price": 94.35,
+    "change": 1.13,
     "gap": 3.43,
-    "relvol": 1.11,
-    "volume": 3932568,
+    "relvol": 1.1,
+    "volume": 3966622,
     "avg_volume": 9241724,
-    "off_high": -54.6
+    "off_high": -54.7
    },
    {
     "symbol": "UAL",
     "name": "United Airlines Holdings",
     "sector": "Industrials",
-    "price": 105.07,
-    "change": -4.43,
+    "price": 104.92,
+    "change": -4.57,
     "gap": -3.2,
     "relvol": 1.23,
-    "volume": 1220369,
+    "volume": 1238052,
     "avg_volume": 4661134,
-    "off_high": -23.9
+    "off_high": -24.0
    }
   ]
  }
