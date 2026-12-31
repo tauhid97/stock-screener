@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31 11:55 ET",
+ "updated": "2026-12-31 12:00 ET",
  "session": "2026-12-31",
- "data_time": "11:55",
+ "data_time": "12:00",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 134.79,
-   "volume": 147721695,
-   "change": -1.38
+   "price": 134.85,
+   "volume": 149188386,
+   "change": -1.33
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 84.2,
-   "volume": 54044366,
-   "change": -1.58
+   "price": 84.42,
+   "volume": 54604065,
+   "change": -1.32
   },
   {
    "symbol": "FCX",
    "name": "Freeport-McMoRan",
-   "price": 56.24,
-   "volume": 22853176,
-   "change": 12.4
+   "price": 56.35,
+   "volume": 23541994,
+   "change": 12.62
   }
  ],
  "lists": {
@@ -40,25 +40,49 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 56.24,
-    "change": 12.4,
+    "price": 56.35,
+    "change": 12.62,
     "gap": 11.53,
-    "relvol": 7.07,
-    "volume": 22853176,
+    "relvol": 7.12,
+    "volume": 23541994,
     "avg_volume": 13846692,
-    "off_high": -29.9
+    "off_high": -29.8
+   },
+   {
+    "symbol": "DDOG",
+    "name": "Datadog",
+    "sector": "Information Technology",
+    "price": 202.9,
+    "change": 0.23,
+    "gap": 1.04,
+    "relvol": 1.62,
+    "volume": 1612084,
+    "avg_volume": 4952166,
+    "off_high": -32.5
    },
    {
     "symbol": "CBOE",
     "name": "Cboe Global Markets",
     "sector": "Financials",
-    "price": 383.36,
-    "change": 0.26,
+    "price": 383.33,
+    "change": 0.25,
     "gap": 0.0,
-    "relvol": 1.55,
-    "volume": 278084,
+    "relvol": 1.53,
+    "volume": 285765,
     "avg_volume": 1041682,
-    "off_high": -2.0
+    "off_high": -2.1
+   },
+   {
+    "symbol": "CHRW",
+    "name": "C.H. Robinson",
+    "sector": "Industrials",
+    "price": 150.09,
+    "change": 3.21,
+    "gap": 0.83,
+    "relvol": 1.51,
+    "volume": 573517,
+    "avg_volume": 1875260,
+    "off_high": -28.6
    }
   ],
   "down_busy": [
@@ -66,11 +90,11 @@
     "symbol": "PYPL",
     "name": "PayPal",
     "sector": "Financials",
-    "price": 54.17,
-    "change": -2.99,
+    "price": 54.21,
+    "change": -2.93,
     "gap": -0.2,
-    "relvol": 1.77,
-    "volume": 3692239,
+    "relvol": 1.74,
+    "volume": 3717852,
     "avg_volume": 9649608,
     "off_high": -13.6
    },
@@ -78,49 +102,37 @@
     "symbol": "XEL",
     "name": "Xcel Energy",
     "sector": "Utilities",
-    "price": 78.7,
-    "change": -0.18,
+    "price": 78.68,
+    "change": -0.2,
     "gap": 0.16,
-    "relvol": 1.71,
-    "volume": 2329439,
+    "relvol": 1.69,
+    "volume": 2355367,
     "avg_volume": 8276998,
-    "off_high": -5.1
-   },
-   {
-    "symbol": "DDOG",
-    "name": "Datadog",
-    "sector": "Information Technology",
-    "price": 202.3,
-    "change": -0.07,
-    "gap": 1.04,
-    "relvol": 1.63,
-    "volume": 1585644,
-    "avg_volume": 4952166,
-    "off_high": -32.7
+    "off_high": -5.2
    },
    {
     "symbol": "GEN",
     "name": "Gen Digital",
     "sector": "Information Technology",
-    "price": 33.93,
-    "change": -2.67,
+    "price": 34.03,
+    "change": -2.37,
     "gap": 0.79,
-    "relvol": 1.54,
-    "volume": 2308116,
+    "relvol": 1.56,
+    "volume": 2401855,
     "avg_volume": 8037978,
-    "off_high": -3.6
+    "off_high": -3.3
    },
    {
     "symbol": "WDC",
     "name": "Western Digital",
     "sector": "Information Technology",
-    "price": 346.9,
-    "change": -1.68,
+    "price": 347.99,
+    "change": -1.37,
     "gap": -1.13,
     "relvol": 1.51,
-    "volume": 3243066,
+    "volume": 3306284,
     "avg_volume": 7386020,
-    "off_high": -42.3
+    "off_high": -42.1
    }
   ],
   "beaten_down": [
@@ -128,37 +140,49 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 56.24,
-    "change": 12.4,
+    "price": 56.35,
+    "change": 12.62,
     "gap": 11.53,
-    "relvol": 7.07,
-    "volume": 22853176,
+    "relvol": 7.12,
+    "volume": 23541994,
     "avg_volume": 13846692,
-    "off_high": -29.9
+    "off_high": -29.8
    },
    {
     "symbol": "DDOG",
     "name": "Datadog",
     "sector": "Information Technology",
-    "price": 202.3,
-    "change": -0.07,
+    "price": 202.9,
+    "change": 0.23,
     "gap": 1.04,
-    "relvol": 1.63,
-    "volume": 1585644,
+    "relvol": 1.62,
+    "volume": 1612084,
     "avg_volume": 4952166,
-    "off_high": -32.7
+    "off_high": -32.5
+   },
+   {
+    "symbol": "CHRW",
+    "name": "C.H. Robinson",
+    "sector": "Industrials",
+    "price": 150.09,
+    "change": 3.21,
+    "gap": 0.83,
+    "relvol": 1.51,
+    "volume": 573517,
+    "avg_volume": 1875260,
+    "off_high": -28.6
    },
    {
     "symbol": "WDC",
     "name": "Western Digital",
     "sector": "Information Technology",
-    "price": 346.9,
-    "change": -1.68,
+    "price": 347.99,
+    "change": -1.37,
     "gap": -1.13,
     "relvol": 1.51,
-    "volume": 3243066,
+    "volume": 3306284,
     "avg_volume": 7386020,
-    "off_high": -42.3
+    "off_high": -42.1
    }
   ],
   "big_gap": [
@@ -166,37 +190,37 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 56.24,
-    "change": 12.4,
+    "price": 56.35,
+    "change": 12.62,
     "gap": 11.53,
-    "relvol": 7.07,
-    "volume": 22853176,
+    "relvol": 7.12,
+    "volume": 23541994,
     "avg_volume": 13846692,
-    "off_high": -29.9
+    "off_high": -29.8
    },
    {
     "symbol": "COIN",
     "name": "Coinbase",
     "sector": "Financials",
-    "price": 94.44,
-    "change": 1.22,
+    "price": 94.69,
+    "change": 1.49,
     "gap": 3.43,
     "relvol": 1.12,
-    "volume": 3842880,
+    "volume": 3890470,
     "avg_volume": 9241724,
-    "off_high": -54.7
+    "off_high": -54.5
    },
    {
     "symbol": "UAL",
     "name": "United Airlines Holdings",
     "sector": "Industrials",
-    "price": 104.81,
-    "change": -4.67,
+    "price": 104.96,
+    "change": -4.53,
     "gap": -3.2,
-    "relvol": 1.25,
-    "volume": 1194937,
+    "relvol": 1.24,
+    "volume": 1208717,
     "avg_volume": 4661134,
-    "off_high": -24.1
+    "off_high": -24.0
    }
   ]
  }
