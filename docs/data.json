@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31 09:30 ET",
+ "updated": "2026-12-31 09:35 ET",
  "session": "2026-12-31",
- "data_time": "09:30",
- "checked": 467,
+ "data_time": "09:35",
+ "checked": 498,
  "missing": 2,
  "settings": {
   "busy_relvol": 1.5,
@@ -13,67 +13,93 @@
  },
  "most_traded": [
   {
-   "symbol": "MMM",
-   "name": "3M",
-   "price": 187.45,
-   "volume": 0,
-   "change": -0.53
+   "symbol": "NVDA",
+   "name": "Nvidia",
+   "price": 135.76,
+   "volume": 9984316,
+   "change": -0.66
   },
   {
-   "symbol": "AOS",
-   "name": "A. O. Smith",
-   "price": 60.4,
-   "volume": 0,
-   "change": -0.62
+   "symbol": "FCX",
+   "name": "Freeport-McMoRan",
+   "price": 56.97,
+   "volume": 6542692,
+   "change": 13.88
   },
   {
-   "symbol": "ABT",
-   "name": "Abbott Laboratories",
-   "price": 110.9,
-   "volume": 0,
-   "change": -0.48
+   "symbol": "SNDK",
+   "name": "Sandisk",
+   "price": 85.4,
+   "volume": 5028698,
+   "change": -0.18
   }
  ],
  "lists": {
-  "up_busy": [],
+  "up_busy": [
+   {
+    "symbol": "FCX",
+    "name": "Freeport-McMoRan",
+    "sector": "Materials",
+    "price": 56.97,
+    "change": 13.88,
+    "gap": 11.95,
+    "relvol": 11.07,
+    "volume": 6542692,
+    "avg_volume": 13846692,
+    "off_high": -29.0
+   }
+  ],
   "down_busy": [],
-  "beaten_down": [],
+  "beaten_down": [
+   {
+    "symbol": "FCX",
+    "name": "Freeport-McMoRan",
+    "sector": "Materials",
+    "price": 56.97,
+    "change": 13.88,
+    "gap": 11.95,
+    "relvol": 11.07,
+    "volume": 6542692,
+    "avg_volume": 13846692,
+    "off_high": -29.0
+   }
+  ],
   "big_gap": [
    {
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 55.89,
-    "change": 11.71,
-    "gap": 11.71,
-    "relvol": 0.0,
-    "volume": 0,
+    "price": 56.97,
+    "change": 13.88,
+    "gap": 11.95,
+    "relvol": 11.07,
+    "volume": 6542692,
     "avg_volume": 13846692,
-    "off_high": -30.3
+    "off_high": -29.0
    },
    {
     "symbol": "COIN",
     "name": "Coinbase",
     "sector": "Financials",
-    "price": 97.65,
-    "change": 4.66,
-    "gap": 4.66,
-    "relvol": 0.0,
-    "volume": 0,
+    "price": 97.52,
+    "change": 4.52,
+    "gap": 3.43,
+    "relvol": 1.08,
+    "volume": 986400,
     "avg_volume": 9241724,
-    "off_high": -53.1
+    "off_high": -53.2
    },
    {
-    "symbol": "CHRW",
-    "name": "C.H. Robinson",
+    "symbol": "UAL",
+    "name": "United Airlines Holdings",
     "sector": "Industrials",
-    "price": 152.05,
-    "change": 4.56,
-    "gap": 4.56,
-    "relvol": 0.0,
-    "volume": 0,
-    "avg_volume": 1875260,
-    "off_high": -27.7
+    "price": 105.1,
+    "change": -4.41,
+    "gap": -3.2,
+    "relvol": 1.37,
+    "volume": 257476,
+    "avg_volume": 4661134,
+    "off_high": -23.9
    }
   ]
  }
