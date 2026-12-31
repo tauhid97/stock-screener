@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31 15:25 ET",
+ "updated": "2026-12-31 15:30 ET",
  "session": "2026-12-31",
- "data_time": "15:25",
+ "data_time": "15:30",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 135.04,
-   "volume": 262330533,
-   "change": -1.2
+   "price": 134.87,
+   "volume": 263511929,
+   "change": -1.32
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 84.12,
-   "volume": 76152641,
-   "change": -1.67
+   "price": 84.06,
+   "volume": 76772220,
+   "change": -1.75
   },
   {
    "symbol": "INTC",
    "name": "Intel",
-   "price": 55.4,
-   "volume": 33631248,
-   "change": -2.06
+   "price": 55.35,
+   "volume": 34007428,
+   "change": -2.17
   }
  ],
  "lists": {
@@ -40,37 +40,37 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 56.66,
-    "change": 13.25,
+    "price": 56.78,
+    "change": 13.49,
     "gap": 11.53,
-    "relvol": 5.5,
-    "volume": 33067141,
+    "relvol": 5.43,
+    "volume": 33410158,
     "avg_volume": 13846692,
-    "off_high": -29.4
+    "off_high": -29.2
    },
    {
     "symbol": "CBOE",
     "name": "Cboe Global Markets",
     "sector": "Financials",
-    "price": 384.54,
-    "change": 0.57,
+    "price": 384.38,
+    "change": 0.53,
     "gap": 0.0,
-    "relvol": 2.5,
-    "volume": 953864,
+    "relvol": 2.47,
+    "volume": 956822,
     "avg_volume": 1041682,
-    "off_high": -1.7
+    "off_high": -1.8
    },
    {
     "symbol": "CVX",
     "name": "Chevron Corporation",
     "sector": "Energy",
-    "price": 214.97,
-    "change": 0.87,
+    "price": 214.76,
+    "change": 0.77,
     "gap": 0.91,
-    "relvol": 1.52,
-    "volume": 5245428,
+    "relvol": 1.5,
+    "volume": 5299345,
     "avg_volume": 8044326,
-    "off_high": -9.1
+    "off_high": -9.2
    }
   ],
   "down_busy": [
@@ -78,37 +78,25 @@
     "symbol": "DDOG",
     "name": "Datadog",
     "sector": "Information Technology",
-    "price": 201.21,
-    "change": -0.61,
+    "price": 201.68,
+    "change": -0.38,
     "gap": 1.04,
-    "relvol": 2.28,
-    "volume": 4226534,
+    "relvol": 2.27,
+    "volume": 4302618,
     "avg_volume": 4952166,
-    "off_high": -33.1
+    "off_high": -32.9
    },
    {
     "symbol": "NCLH",
     "name": "Norwegian Cruise Line Holdings",
     "sector": "Consumer Discretionary",
     "price": 16.99,
-    "change": -5.48,
+    "change": -5.45,
     "gap": -2.11,
-    "relvol": 1.74,
-    "volume": 18752405,
+    "relvol": 1.69,
+    "volume": 18984137,
     "avg_volume": 18022534,
     "off_high": -20.1
-   },
-   {
-    "symbol": "UAL",
-    "name": "United Airlines Holdings",
-    "sector": "Industrials",
-    "price": 105.15,
-    "change": -4.36,
-    "gap": -3.2,
-    "relvol": 1.5,
-    "volume": 2515600,
-    "avg_volume": 4661134,
-    "off_high": -23.9
    }
   ],
   "beaten_down": [
@@ -116,49 +104,37 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 56.66,
-    "change": 13.25,
+    "price": 56.78,
+    "change": 13.49,
     "gap": 11.53,
-    "relvol": 5.5,
-    "volume": 33067141,
+    "relvol": 5.43,
+    "volume": 33410158,
     "avg_volume": 13846692,
-    "off_high": -29.4
+    "off_high": -29.2
    },
    {
     "symbol": "DDOG",
     "name": "Datadog",
     "sector": "Information Technology",
-    "price": 201.21,
-    "change": -0.61,
+    "price": 201.68,
+    "change": -0.38,
     "gap": 1.04,
-    "relvol": 2.28,
-    "volume": 4226534,
+    "relvol": 2.27,
+    "volume": 4302618,
     "avg_volume": 4952166,
-    "off_high": -33.1
+    "off_high": -32.9
    },
    {
     "symbol": "NCLH",
     "name": "Norwegian Cruise Line Holdings",
     "sector": "Consumer Discretionary",
     "price": 16.99,
-    "change": -5.48,
+    "change": -5.45,
     "gap": -2.11,
-    "relvol": 1.74,
-    "volume": 18752405,
+    "relvol": 1.69,
+    "volume": 18984137,
     "avg_volume": 18022534,
     "off_high": -20.1
-   },
-   {
-    "symbol": "UAL",
-    "name": "United Airlines Holdings",
-    "sector": "Industrials",
-    "price": 105.15,
-    "change": -4.36,
-    "gap": -3.2,
-    "relvol": 1.5,
-    "volume": 2515600,
-    "avg_volume": 4661134,
-    "off_high": -23.9
    }
   ],
   "big_gap": [
@@ -166,37 +142,37 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 56.66,
-    "change": 13.25,
+    "price": 56.78,
+    "change": 13.49,
     "gap": 11.53,
-    "relvol": 5.5,
-    "volume": 33067141,
+    "relvol": 5.43,
+    "volume": 33410158,
     "avg_volume": 13846692,
-    "off_high": -29.4
+    "off_high": -29.2
    },
    {
     "symbol": "COIN",
     "name": "Coinbase",
     "sector": "Financials",
-    "price": 94.36,
-    "change": 1.13,
+    "price": 94.57,
+    "change": 1.36,
     "gap": 3.43,
-    "relvol": 1.03,
-    "volume": 5737373,
+    "relvol": 1.02,
+    "volume": 5800657,
     "avg_volume": 9244540,
-    "off_high": -54.7
+    "off_high": -54.6
    },
    {
     "symbol": "UAL",
     "name": "United Airlines Holdings",
     "sector": "Industrials",
-    "price": 105.15,
-    "change": -4.36,
+    "price": 105.46,
+    "change": -4.07,
     "gap": -3.2,
-    "relvol": 1.5,
-    "volume": 2515600,
+    "relvol": 1.49,
+    "volume": 2547440,
     "avg_volume": 4661134,
-    "off_high": -23.9
+    "off_high": -23.6
    }
   ]
  }
