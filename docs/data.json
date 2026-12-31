@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31 12:10 ET",
+ "updated": "2026-12-31 12:15 ET",
  "session": "2026-12-31",
- "data_time": "12:10",
+ "data_time": "12:15",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 134.81,
-   "volume": 150952440,
-   "change": -1.36
+   "price": 134.68,
+   "volume": 151733069,
+   "change": -1.46
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 84.11,
-   "volume": 55722600,
-   "change": -1.68
+   "price": 83.72,
+   "volume": 56719550,
+   "change": -2.13
   },
   {
    "symbol": "FCX",
    "name": "Freeport-McMoRan",
-   "price": 56.52,
-   "volume": 23958766,
-   "change": 12.97
+   "price": 56.49,
+   "volume": 24243644,
+   "change": 12.92
   }
  ],
  "lists": {
@@ -40,11 +40,11 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 56.52,
-    "change": 12.97,
+    "price": 56.49,
+    "change": 12.92,
     "gap": 11.53,
-    "relvol": 6.97,
-    "volume": 23958766,
+    "relvol": 6.91,
+    "volume": 24243644,
     "avg_volume": 13846692,
     "off_high": -29.6
    }
@@ -54,11 +54,11 @@
     "symbol": "PYPL",
     "name": "PayPal",
     "sector": "Financials",
-    "price": 54.15,
-    "change": -3.03,
+    "price": 54.14,
+    "change": -3.04,
     "gap": -0.2,
     "relvol": 1.73,
-    "volume": 3844061,
+    "volume": 3897633,
     "avg_volume": 9649608,
     "off_high": -13.7
    },
@@ -66,37 +66,37 @@
     "symbol": "XEL",
     "name": "Xcel Energy",
     "sector": "Utilities",
-    "price": 78.53,
-    "change": -0.4,
+    "price": 78.47,
+    "change": -0.46,
     "gap": 0.16,
-    "relvol": 1.66,
-    "volume": 2401963,
+    "relvol": 1.64,
+    "volume": 2426530,
     "avg_volume": 8276998,
-    "off_high": -5.3
+    "off_high": -5.4
    },
    {
     "symbol": "DDOG",
     "name": "Datadog",
     "sector": "Information Technology",
-    "price": 202.39,
-    "change": -0.02,
+    "price": 202.14,
+    "change": -0.15,
     "gap": 1.04,
-    "relvol": 1.65,
-    "volume": 1671237,
+    "relvol": 1.61,
+    "volume": 1694891,
     "avg_volume": 4952166,
-    "off_high": -32.7
+    "off_high": -32.8
    },
    {
     "symbol": "GEN",
     "name": "Gen Digital",
     "sector": "Information Technology",
-    "price": 34.04,
-    "change": -2.34,
+    "price": 33.97,
+    "change": -2.54,
     "gap": 0.79,
-    "relvol": 1.58,
-    "volume": 2551592,
+    "relvol": 1.57,
+    "volume": 2575748,
     "avg_volume": 8037978,
-    "off_high": -3.3
+    "off_high": -3.5
    }
   ],
   "beaten_down": [
@@ -104,11 +104,11 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 56.52,
-    "change": 12.97,
+    "price": 56.49,
+    "change": 12.92,
     "gap": 11.53,
-    "relvol": 6.97,
-    "volume": 23958766,
+    "relvol": 6.91,
+    "volume": 24243644,
     "avg_volume": 13846692,
     "off_high": -29.6
    },
@@ -116,13 +116,13 @@
     "symbol": "DDOG",
     "name": "Datadog",
     "sector": "Information Technology",
-    "price": 202.39,
-    "change": -0.02,
+    "price": 202.14,
+    "change": -0.15,
     "gap": 1.04,
-    "relvol": 1.65,
-    "volume": 1671237,
+    "relvol": 1.61,
+    "volume": 1694891,
     "avg_volume": 4952166,
-    "off_high": -32.7
+    "off_high": -32.8
    }
   ],
   "big_gap": [
@@ -130,11 +130,11 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 56.52,
-    "change": 12.97,
+    "price": 56.49,
+    "change": 12.92,
     "gap": 11.53,
-    "relvol": 6.97,
-    "volume": 23958766,
+    "relvol": 6.91,
+    "volume": 24243644,
     "avg_volume": 13846692,
     "off_high": -29.6
    },
@@ -142,11 +142,11 @@
     "symbol": "COIN",
     "name": "Coinbase",
     "sector": "Financials",
-    "price": 94.35,
-    "change": 1.13,
+    "price": 94.28,
+    "change": 1.05,
     "gap": 3.43,
     "relvol": 1.1,
-    "volume": 3966622,
+    "volume": 4006340,
     "avg_volume": 9241724,
     "off_high": -54.7
    },
@@ -154,13 +154,13 @@
     "symbol": "UAL",
     "name": "United Airlines Holdings",
     "sector": "Industrials",
-    "price": 104.92,
-    "change": -4.57,
+    "price": 104.71,
+    "change": -4.76,
     "gap": -3.2,
-    "relvol": 1.23,
-    "volume": 1238052,
+    "relvol": 1.24,
+    "volume": 1250424,
     "avg_volume": 4661134,
-    "off_high": -24.0
+    "off_high": -24.2
    }
   ]
  }
