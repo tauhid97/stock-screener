@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31 10:25 ET",
+ "updated": "2026-12-31 10:30 ET",
  "session": "2026-12-31",
- "data_time": "10:25",
+ "data_time": "10:30",
  "checked": 501,
  "missing": 2,
  "settings": {
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 135.62,
-   "volume": 28849202,
-   "change": -0.77
+   "price": 135.68,
+   "volume": 30389196,
+   "change": -0.73
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 85.29,
-   "volume": 22822361,
-   "change": -0.3
+   "price": 85.18,
+   "volume": 23892365,
+   "change": -0.44
   },
   {
    "symbol": "FCX",
    "name": "Freeport-McMoRan",
-   "price": 56.96,
-   "volume": 16042128,
-   "change": 13.85
+   "price": 56.92,
+   "volume": 16495098,
+   "change": 13.78
   }
  ],
  "lists": {
@@ -40,61 +40,49 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 56.96,
-    "change": 13.85,
+    "price": 56.92,
+    "change": 13.78,
     "gap": 11.53,
-    "relvol": 9.42,
-    "volume": 16042128,
+    "relvol": 9.69,
+    "volume": 16495098,
     "avg_volume": 13846692,
-    "off_high": -29.0
+    "off_high": -29.1
    },
    {
     "symbol": "CHRW",
     "name": "C.H. Robinson",
     "sector": "Industrials",
-    "price": 150.48,
-    "change": 3.48,
+    "price": 150.78,
+    "change": 3.69,
     "gap": 0.83,
-    "relvol": 2.13,
-    "volume": 346367,
+    "relvol": 2.0,
+    "volume": 364111,
     "avg_volume": 1875260,
-    "off_high": -28.5
-   },
-   {
-    "symbol": "XEL",
-    "name": "Xcel Energy",
-    "sector": "Utilities",
-    "price": 79.22,
-    "change": 0.49,
-    "gap": 0.16,
-    "relvol": 1.73,
-    "volume": 1300389,
-    "avg_volume": 8276998,
-    "off_high": -4.5
+    "off_high": -28.3
    },
    {
     "symbol": "DDOG",
     "name": "Datadog",
     "sector": "Information Technology",
-    "price": 206.4,
-    "change": 1.96,
+    "price": 207.13,
+    "change": 2.32,
     "gap": 1.04,
-    "relvol": 1.65,
-    "volume": 867360,
+    "relvol": 1.73,
+    "volume": 952880,
     "avg_volume": 4952166,
-    "off_high": -31.4
+    "off_high": -31.1
    },
    {
-    "symbol": "BG",
-    "name": "Bunge Global",
-    "sector": "Consumer Staples",
-    "price": 90.4,
-    "change": 2.87,
-    "gap": 0.89,
-    "relvol": 1.5,
-    "volume": 156262,
-    "avg_volume": 1569118,
-    "off_high": -29.1
+    "symbol": "XEL",
+    "name": "Xcel Energy",
+    "sector": "Utilities",
+    "price": 79.17,
+    "change": 0.42,
+    "gap": 0.16,
+    "relvol": 1.71,
+    "volume": 1362298,
+    "avg_volume": 8276998,
+    "off_high": -4.6
    }
   ],
   "down_busy": [
@@ -102,37 +90,13 @@
     "symbol": "PYPL",
     "name": "PayPal",
     "sector": "Financials",
-    "price": 54.69,
-    "change": -2.06,
+    "price": 54.71,
+    "change": -2.02,
     "gap": -0.2,
-    "relvol": 2.32,
-    "volume": 2559974,
+    "relvol": 2.33,
+    "volume": 2716421,
     "avg_volume": 9649608,
     "off_high": -12.8
-   },
-   {
-    "symbol": "COO",
-    "name": "Cooper Companies (The)",
-    "sector": "Health Care",
-    "price": 57.88,
-    "change": -0.75,
-    "gap": -0.48,
-    "relvol": 1.62,
-    "volume": 288614,
-    "avg_volume": 2971778,
-    "off_high": -25.9
-   },
-   {
-    "symbol": "LII",
-    "name": "Lennox International",
-    "sector": "Industrials",
-    "price": 331.88,
-    "change": -3.51,
-    "gap": -1.65,
-    "relvol": 1.56,
-    "volume": 98051,
-    "avg_volume": 752060,
-    "off_high": -42.2
    }
   ],
   "beaten_down": [
@@ -140,73 +104,37 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 56.96,
-    "change": 13.85,
+    "price": 56.92,
+    "change": 13.78,
     "gap": 11.53,
-    "relvol": 9.42,
-    "volume": 16042128,
+    "relvol": 9.69,
+    "volume": 16495098,
     "avg_volume": 13846692,
-    "off_high": -29.0
+    "off_high": -29.1
    },
    {
     "symbol": "CHRW",
     "name": "C.H. Robinson",
     "sector": "Industrials",
-    "price": 150.48,
-    "change": 3.48,
+    "price": 150.78,
+    "change": 3.69,
     "gap": 0.83,
-    "relvol": 2.13,
-    "volume": 346367,
+    "relvol": 2.0,
+    "volume": 364111,
     "avg_volume": 1875260,
-    "off_high": -28.5
+    "off_high": -28.3
    },
    {
     "symbol": "DDOG",
     "name": "Datadog",
     "sector": "Information Technology",
-    "price": 206.4,
-    "change": 1.96,
+    "price": 207.13,
+    "change": 2.32,
     "gap": 1.04,
-    "relvol": 1.65,
-    "volume": 867360,
+    "relvol": 1.73,
+    "volume": 952880,
     "avg_volume": 4952166,
-    "off_high": -31.4
-   },
-   {
-    "symbol": "COO",
-    "name": "Cooper Companies (The)",
-    "sector": "Health Care",
-    "price": 57.88,
-    "change": -0.75,
-    "gap": -0.48,
-    "relvol": 1.62,
-    "volume": 288614,
-    "avg_volume": 2971778,
-    "off_high": -25.9
-   },
-   {
-    "symbol": "LII",
-    "name": "Lennox International",
-    "sector": "Industrials",
-    "price": 331.88,
-    "change": -3.51,
-    "gap": -1.65,
-    "relvol": 1.56,
-    "volume": 98051,
-    "avg_volume": 752060,
-    "off_high": -42.2
-   },
-   {
-    "symbol": "BG",
-    "name": "Bunge Global",
-    "sector": "Consumer Staples",
-    "price": 90.4,
-    "change": 2.87,
-    "gap": 0.89,
-    "relvol": 1.5,
-    "volume": 156262,
-    "avg_volume": 1569118,
-    "off_high": -29.1
+    "off_high": -31.1
    }
   ],
   "big_gap": [
@@ -214,23 +142,23 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 56.96,
-    "change": 13.85,
+    "price": 56.92,
+    "change": 13.78,
     "gap": 11.53,
-    "relvol": 9.42,
-    "volume": 16042128,
+    "relvol": 9.69,
+    "volume": 16495098,
     "avg_volume": 13846692,
-    "off_high": -29.0
+    "off_high": -29.1
    },
    {
     "symbol": "COIN",
     "name": "Coinbase",
     "sector": "Financials",
-    "price": 96.56,
-    "change": 3.49,
+    "price": 96.51,
+    "change": 3.44,
     "gap": 3.43,
-    "relvol": 1.29,
-    "volume": 2630777,
+    "relvol": 1.27,
+    "volume": 2691604,
     "avg_volume": 9241724,
     "off_high": -53.7
    },
@@ -238,13 +166,13 @@
     "symbol": "UAL",
     "name": "United Airlines Holdings",
     "sector": "Industrials",
-    "price": 105.67,
-    "change": -3.88,
+    "price": 105.85,
+    "change": -3.72,
     "gap": -3.2,
-    "relvol": 1.24,
-    "volume": 660800,
+    "relvol": 1.22,
+    "volume": 678066,
     "avg_volume": 4661134,
-    "off_high": -23.5
+    "off_high": -23.4
    }
   ]
  }
