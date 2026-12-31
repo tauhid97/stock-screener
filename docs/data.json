@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 16:05 ET",
+ "updated": "2026-12-31 16:10 ET",
  "session": "2026-12-31",
  "data_time": "15:55",
  "checked": 501,
@@ -43,8 +43,8 @@
     "price": 56.28,
     "change": 12.49,
     "gap": 11.53,
-    "relvol": 5.2,
-    "volume": 38420653,
+    "relvol": 5.18,
+    "volume": 38281670,
     "avg_volume": 13846692,
     "off_high": -29.9
    },
@@ -55,8 +55,8 @@
     "price": 385.06,
     "change": 0.71,
     "gap": 0.0,
-    "relvol": 2.2,
-    "volume": 1137414,
+    "relvol": 2.19,
+    "volume": 1128905,
     "avg_volume": 1041682,
     "off_high": -1.6
    },
@@ -68,7 +68,7 @@
     "change": 1.21,
     "gap": 0.91,
     "relvol": 1.54,
-    "volume": 6786808,
+    "volume": 6810762,
     "avg_volume": 8044326,
     "off_high": -8.8
    },
@@ -106,7 +106,7 @@
     "change": -0.9,
     "gap": -0.06,
     "relvol": 1.87,
-    "volume": 15814628,
+    "volume": 15788628,
     "avg_volume": 18643442,
     "off_high": -7.3
    },
@@ -130,7 +130,7 @@
     "change": -5.06,
     "gap": -2.11,
     "relvol": 1.59,
-    "volume": 21839370,
+    "volume": 21950911,
     "avg_volume": 18022534,
     "off_high": -19.8
    },
@@ -155,8 +155,8 @@
     "price": 56.28,
     "change": 12.49,
     "gap": 11.53,
-    "relvol": 5.2,
-    "volume": 38420653,
+    "relvol": 5.18,
+    "volume": 38281670,
     "avg_volume": 13846692,
     "off_high": -29.9
    },
@@ -193,8 +193,8 @@
     "price": 56.28,
     "change": 12.49,
     "gap": 11.53,
-    "relvol": 5.2,
-    "volume": 38420653,
+    "relvol": 5.18,
+    "volume": 38281670,
     "avg_volume": 13846692,
     "off_high": -29.9
    },
