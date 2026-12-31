@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31 09:35 ET",
+ "updated": "2026-12-31 09:40 ET",
  "session": "2026-12-31",
- "data_time": "09:35",
- "checked": 498,
+ "data_time": "09:40",
+ "checked": 501,
  "missing": 2,
  "settings": {
   "busy_relvol": 1.5,
@@ -15,23 +15,23 @@
   {
    "symbol": "NVDA",
    "name": "Nvidia",
-   "price": 135.76,
-   "volume": 9984316,
-   "change": -0.66
-  },
-  {
-   "symbol": "FCX",
-   "name": "Freeport-McMoRan",
-   "price": 56.97,
-   "volume": 6542692,
-   "change": 13.88
+   "price": 135.81,
+   "volume": 12108985,
+   "change": -0.63
   },
   {
    "symbol": "SNDK",
    "name": "Sandisk",
-   "price": 85.4,
-   "volume": 5028698,
-   "change": -0.18
+   "price": 85.84,
+   "volume": 11932439,
+   "change": 0.34
+  },
+  {
+   "symbol": "FCX",
+   "name": "Freeport-McMoRan",
+   "price": 56.47,
+   "volume": 8243139,
+   "change": 12.86
   }
  ],
  "lists": {
@@ -40,28 +40,89 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 56.97,
-    "change": 13.88,
+    "price": 56.47,
+    "change": 12.86,
     "gap": 11.95,
-    "relvol": 11.07,
-    "volume": 6542692,
+    "relvol": 11.87,
+    "volume": 8243139,
     "avg_volume": 13846692,
-    "off_high": -29.0
+    "off_high": -29.6
+   },
+   {
+    "symbol": "CHRW",
+    "name": "C.H. Robinson",
+    "sector": "Industrials",
+    "price": 151.84,
+    "change": 4.41,
+    "gap": 0.83,
+    "relvol": 3.44,
+    "volume": 188779,
+    "avg_volume": 1875260,
+    "off_high": -27.8
+   },
+   {
+    "symbol": "XEL",
+    "name": "Xcel Energy",
+    "sector": "Utilities",
+    "price": 79.41,
+    "change": 0.72,
+    "gap": 0.16,
+    "relvol": 1.85,
+    "volume": 506956,
+    "avg_volume": 8276998,
+    "off_high": -4.3
    }
   ],
-  "down_busy": [],
+  "down_busy": [
+   {
+    "symbol": "CARR",
+    "name": "Carrier Global",
+    "sector": "Industrials",
+    "price": 48.12,
+    "change": -2.59,
+    "gap": -1.07,
+    "relvol": 1.81,
+    "volume": 397839,
+    "avg_volume": 7469282,
+    "off_high": -32.1
+   }
+  ],
   "beaten_down": [
    {
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 56.97,
-    "change": 13.88,
+    "price": 56.47,
+    "change": 12.86,
     "gap": 11.95,
-    "relvol": 11.07,
-    "volume": 6542692,
+    "relvol": 11.87,
+    "volume": 8243139,
     "avg_volume": 13846692,
-    "off_high": -29.0
+    "off_high": -29.6
+   },
+   {
+    "symbol": "CHRW",
+    "name": "C.H. Robinson",
+    "sector": "Industrials",
+    "price": 151.84,
+    "change": 4.41,
+    "gap": 0.83,
+    "relvol": 3.44,
+    "volume": 188779,
+    "avg_volume": 1875260,
+    "off_high": -27.8
+   },
+   {
+    "symbol": "CARR",
+    "name": "Carrier Global",
+    "sector": "Industrials",
+    "price": 48.12,
+    "change": -2.59,
+    "gap": -1.07,
+    "relvol": 1.81,
+    "volume": 397839,
+    "avg_volume": 7469282,
+    "off_high": -32.1
    }
   ],
   "big_gap": [
@@ -69,37 +130,37 @@
     "symbol": "FCX",
     "name": "Freeport-McMoRan",
     "sector": "Materials",
-    "price": 56.97,
-    "change": 13.88,
+    "price": 56.47,
+    "change": 12.86,
     "gap": 11.95,
-    "relvol": 11.07,
-    "volume": 6542692,
+    "relvol": 11.87,
+    "volume": 8243139,
     "avg_volume": 13846692,
-    "off_high": -29.0
+    "off_high": -29.6
    },
    {
     "symbol": "COIN",
     "name": "Coinbase",
     "sector": "Financials",
-    "price": 97.52,
-    "change": 4.52,
+    "price": 97.86,
+    "change": 4.89,
     "gap": 3.43,
-    "relvol": 1.08,
-    "volume": 986400,
+    "relvol": 1.23,
+    "volume": 1266804,
     "avg_volume": 9241724,
-    "off_high": -53.2
+    "off_high": -53.0
    },
    {
     "symbol": "UAL",
     "name": "United Airlines Holdings",
     "sector": "Industrials",
-    "price": 105.1,
-    "change": -4.41,
+    "price": 105.94,
+    "change": -3.64,
     "gap": -3.2,
-    "relvol": 1.37,
-    "volume": 257476,
+    "relvol": 1.46,
+    "volume": 336281,
     "avg_volume": 4661134,
-    "off_high": -23.9
+    "off_high": -23.3
    }
   ]
  }
